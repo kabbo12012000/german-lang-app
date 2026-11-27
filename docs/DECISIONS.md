@@ -1,0 +1,99 @@
+# Decisions & Requirements Summary
+
+## Requirements summary
+
+Build a distraction-free, mobile-first A1 learning app for a Bengali-speaking learner who is fluent in English and is preparing for everyday life, study, or work in Austria. The 30-day intensive roadmap should build a strong recognition base and practical survival ability, not promise certification or full A1 mastery; explain that full A1 commonly involves about 100 hours of instruction. Teach standard German grammar with Austrian vocabulary, greetings, culture, and etiquette (including Sie/du and title culture) clearly identified. Use frequent words, ready-to-use survival phrases, comprehensible input, English and Bengali scaffolding, production practice, and spaced review.
+
+Organize all 30 topics into four weeks, with navigation to every day and a Quick Reference Drawer for pronunciation, basic noun-gender guidance, and Austria/Germany vocabulary differences. Provide a completion button, progress bar, and saved progress. Show noun articles and plurals, der=blue, die=red/rose, das=green (always show the article too), Austrian-term badges, English and Bengali meanings/explanations with usage context, and 2–3 survival chunks per topic. Include short, realistic A1 dialogues or passages set in places such as Vienna, Graz, or Linz, line-by-line and full-dialogue speech, independently controllable translations (German only initially), clickable word/grammar breakdowns, and concise bilingual micro-grammar. Each topic includes a spaced-review warm-up, contextual multiple choice, article matching, sentence ordering, typed German production (including fill-in-the-blank and translating a chunk) with feedback on small errors such as articles/endings, and an optional speaking check that compares speech to a target and identifies unclear words rather than scoring.
+
+Build a single-file HTML5 app using Tailwind CSS via CDN and vanilla JavaScript, with no build step, backend, or other runtime dependency beyond the browser APIs. Provide browser speech synthesis with de-AT preferred over de-DE, 1.0x/0.75x controls on every playback control, and—if only de-DE or de-CH voices are found—the notice: “এই ভয়েসটি Deutschland-Deutsch; অস্ট্রিয়ান উচ্চারণ (বিশেষ করে ei/ai ও vowel-length-এর পার্থক্য) আলাদা হতে পারে।” Use speech recognition in de-AT with de-DE fallback; hide or explain the speaking feature if unsupported without affecting the rest of the app. Keep content, navigation, and saved progress usable offline; audio may depend on installed voices and must not be advertised as fully offline. Save completed days/progress in localStorage and tolerate storage failures. The interface must work at 360px and desktop widths, be keyboard-accessible with visible focus, use semantic markup and adequate contrast, and not use color alone to convey gender.
+
+The curriculum progresses through introductions and core grammar; shopping, food, and café life; transport, directions, dative, and city life; then housing, health, work/study, official tasks, communication, and emergencies. Review days are 7, 14, 21, and 30 and add no new grammar. Keep German accurate, Bengali natural and simple, and English the meaning reference. Do not add accounts, analytics, ads, third-party API calls, personal data, or unsupported cultural claims. Document limitations and the honest learning scope.
+
+## Day titles
+
+### Week 1: Foundations & Core Grammar
+1. Begrüßung & Vorstellung
+2. Herkunft & Wohnort
+3. Zahlen, Uhrzeit & Termine
+4. Fragen & Antworten
+5. Familie & Possessive
+6. Tagesablauf: Trennbare Verben, Reflexiv & Perfekt
+7. Week 1 Review & Roleplay
+
+### Week 2: Shopping, Food & Café Culture
+8. Im Supermarkt (Billa, Spar, Hofer)
+9. Mengen, Preise & Bezahlen
+10. Bäckerei & Greißler
+11. Kaffeehaus & Beisl
+12. Vorlieben & Abneigungen
+13. Kleidung & Einkaufen
+14. Week 2 Review & Shopping Simulation
+
+### Week 3: Transport, Dative & City Life
+15. In der Stadt & Dativ-Einführung
+16. Nach dem Weg fragen
+17. Am Bahnhof (ÖBB) & Fahrkarten
+18. Bim, U-Bahn & Bus
+19. Wetter & Jahreszeiten
+20. Freizeit & Verabredungen
+21. Week 3 Review & Travel Simulation
+
+### Week 4: Housing, Health & Practical Life
+22. Meine Wohnung & Miete
+23. Probleme in der Wohnung
+24. Körper & Gesundheit
+25. Beim Arzt & Apotheke
+26. Arbeit, Studium & Behörden
+27. Telefonieren & E-Mails
+28. Gefühle, Entschuldigungen & Höflichkeit
+29. Notfälle & Hilfe
+30. Grand Finale
+
+## German accuracy rules
+
+1. A Deka is 10 g, so zehn Deka is 100 g; never equate one Deka with 100 g.
+2. Translate *Topfen* as quark/curd cheese and *Frischkäse* as cream cheese; keep them distinct.
+3. *Halb drei* means 2:30 (“half before three”), not 3:30. Day 3 must explicitly warn learners about this.
+4. Use no article for professions after *sein* (*Ich bin Student / Ich bin Ärztin*); teach this on Day 26.
+5. Present Mag., DI, BSc/MSc, and Dr. as dependent on qualification and institutional practice; state that the correct title depends on both.
+6. On Day 2, use *die Schweiz* and *die USA*, but no article with *Österreich* or *Bangladesch*.
+7. Introduce *können* on Day 4, *möchten* on Day 12, and *wollen* and *müssen* on Day 20. Do not use a modal in dialogue before its introduction.
+8. Introduce Perfekt on Day 6 and explain that Austrian spoken German generally prefers Perfekt for past events over Präteritum.
+9. Teach dative explicitly on Day 15 with *mit, bei, von, nach, aus,* and *zu*.
+10. Give the emergency numbers and services correctly: 112 EU-wide, 133 police, 144 ambulance, 122 fire brigade. Do not assign German 110 or 112 to Austrian police or fire services.
+11. Use exactly *Sehr geehrte Damen und Herren* / *Mit freundlichen Grüßen* for formal email examples and *Hallo* / *Liebe Grüße* for informal ones.
+12. Show *die E-Mail* as the default and note *das E-Mail* as an Austrian variant.
+13. Do not guess quantity expressions or conversions. Use only supported forms: 1 Deka = 10 g, zehn Deka = 100 g, ein Kilo = 1000 g, and ein Pfund = 500 g. Treat *Stück* and *Packung* as units unless a form or amount is explicitly supported.
+
+## Ambiguities and contradictions
+
+### Direct contradictions
+
+- None identified in the requirements.
+
+### Ambiguities
+
+- **Spaced-review timing and size:** The learning-method section says each session begins with a quick review of 3–5 important words from the previous day, while the practice specification places a Quick Warm-up at each topic’s end and specifies 1–2 questions. These could be separate activities or the same review at the day/session boundary. **Proposed resolution:** Treat the prior-day review as the start-of-session warm-up, with 1–2 questions covering 3–5 review items where practical.
+- **Translation controls:** “English and Bengali on/off” does not say whether both translations toggle together or separately. **Proposed resolution:** Use independent English and Bengali controls, both off initially, consistent with the builder acceptance criterion; German remains visible.
+- **Day 3 “Dreiviertel”:** The curriculum names this time expression but gives no explicit clock-time examples or convention. **Proposed resolution:** Add reviewed, explicit time equivalents and identify the convention used; do not make unsupported claims about regional usage.
+
+The builder instructions are not treated as conflicting requirements.
+
+## Suggested additions
+
+- Add a printable or downloadable vocabulary and survival-phrase review sheet.
+- Offer an optional learner-controlled review schedule beyond the fixed 30-day sequence.
+- Provide a human-reviewed audio/text pronunciation reference where browser voices are unavailable or unsuitable.
+
+## Confirmed resolutions
+
+1. The prior-day review is a start-of-session warm-up, with 1–2 questions covering 3–5 review items where practical. Each topic still ends with its own Quick Warm-up as specified.
+2. English and Bengali translations have independent toggles, both off initially; German remains visible at all times.
+3. Day 3 includes explicit clock-time examples for *Dreiviertel*. Mark an example `needsReview` unless it matches a standard convention that can be stated; make no claims about regional usage.
+
+## Step 2 schema decisions
+
+- The curriculum titles and week groupings in the day data follow the list above. `grammarFocus` contains concise English topic labels only; German lesson text is deferred. Vocabulary, survival-chunk, dialogue, micro-grammar, and practice arrays remain empty until content is written.
+- Each `practice` value remains an object matching the required schema, with `warmupFromDay` set to `0` on Day 1 and the prior day number thereafter; its practice arrays are empty.
+- `data/wordlist.json` is an empty array until the Austria/Germany reference entries are prepared.

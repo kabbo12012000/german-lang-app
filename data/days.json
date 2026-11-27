@@ -1,0 +1,602 @@
+[
+  {
+    "day": 1,
+    "week": 1,
+    "title": "Begrüßung & Vorstellung",
+    "titleBn": "অভিবাদন ও পরিচয়",
+    "grammarFocus": ["Greetings and introductions", "Formal and informal address"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 0,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 2,
+    "week": 1,
+    "title": "Herkunft & Wohnort",
+    "titleBn": "উৎপত্তি ও বাসস্থান",
+    "grammarFocus": ["Origin and residence", "Country articles", "Present-tense verbs"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 1,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 3,
+    "week": 1,
+    "title": "Zahlen, Uhrzeit & Termine",
+    "titleBn": "সংখ্যা, সময় ও সাক্ষাৎ",
+    "grammarFocus": ["Numbers and clock time", "Appointments", "Half-hour and quarter-hour expressions"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 2,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 4,
+    "week": 1,
+    "title": "Fragen & Antworten",
+    "titleBn": "প্রশ্ন ও উত্তর",
+    "grammarFocus": ["Question forms", "Verb-second word order", "Ability and polite requests"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 3,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 5,
+    "week": 1,
+    "title": "Familie & Possessive",
+    "titleBn": "পরিবার ও অধিকারসূচক শব্দ",
+    "grammarFocus": ["Family relationships", "Possessive words", "Negation"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 4,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 6,
+    "week": 1,
+    "title": "Tagesablauf: Trennbare Verben, Reflexiv & Perfekt",
+    "titleBn": "দৈনন্দিন রুটিন: বিভাজ্য ক্রিয়া, আত্মবাচক ক্রিয়া ও অতীত কাল",
+    "grammarFocus": ["Daily routines", "Separable and reflexive verbs", "Conversational past tense"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 5,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 7,
+    "week": 1,
+    "title": "Week 1 Review & Roleplay",
+    "titleBn": "সপ্তাহ ১ পুনরালোচনা ও ভূমিকাভিনয়",
+    "grammarFocus": ["Review of Week 1", "Greeting and introduction roleplay"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 6,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": true
+  },
+  {
+    "day": 8,
+    "week": 2,
+    "title": "Im Supermarkt (Billa, Spar, Hofer)",
+    "titleBn": "সুপারমার্কেটে (Billa, Spar, Hofer)",
+    "grammarFocus": ["Groceries and Austrian food words", "Accusative objects"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 7,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 9,
+    "week": 2,
+    "title": "Mengen, Preise & Bezahlen",
+    "titleBn": "পরিমাণ, দাম ও অর্থ পরিশোধ",
+    "grammarFocus": ["Weights and quantities", "Prices and payment"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 8,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 10,
+    "week": 2,
+    "title": "Bäckerei & Greißler",
+    "titleBn": "বেকারি ও পাড়ার মুদি দোকান",
+    "grammarFocus": ["Bakery and neighborhood shop vocabulary", "Polite requests"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 9,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 11,
+    "week": 2,
+    "title": "Kaffeehaus & Beisl",
+    "titleBn": "কফিহাউস ও ছোট পানশালা",
+    "grammarFocus": ["Café and restaurant vocabulary", "Ordering and paying"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 10,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 12,
+    "week": 2,
+    "title": "Vorlieben & Abneigungen",
+    "titleBn": "পছন্দ ও অপছন্দ",
+    "grammarFocus": ["Likes and dislikes", "Preferences and polite wishes"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 11,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 13,
+    "week": 2,
+    "title": "Kleidung & Einkaufen",
+    "titleBn": "পোশাক ও কেনাকাটা",
+    "grammarFocus": ["Clothing, sizes, and colors", "Polite commands for trying items on"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 12,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 14,
+    "week": 2,
+    "title": "Week 2 Review & Shopping Simulation",
+    "titleBn": "সপ্তাহ ২ পুনরালোচনা ও কেনাকাটার অনুশীলন",
+    "grammarFocus": ["Review of Week 2", "Shopping simulation"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 13,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": true
+  },
+  {
+    "day": 15,
+    "week": 3,
+    "title": "In der Stadt & Dativ-Einführung",
+    "titleBn": "শহরে ও Dativ-এর পরিচিতি",
+    "grammarFocus": ["City services and places", "Dative case and prepositions"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 14,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 16,
+    "week": 3,
+    "title": "Nach dem Weg fragen",
+    "titleBn": "পথ জিজ্ঞাসা করা",
+    "grammarFocus": ["Directions and route questions", "Polite commands"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 15,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 17,
+    "week": 3,
+    "title": "Am Bahnhof (ÖBB) & Fahrkarten",
+    "titleBn": "রেলস্টেশনে (ÖBB) ও টিকিট",
+    "grammarFocus": ["Railway and ticket vocabulary", "Departure information"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 16,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 18,
+    "week": 3,
+    "title": "Bim, U-Bahn & Bus",
+    "titleBn": "ট্রাম, ইউ-বান ও বাস",
+    "grammarFocus": ["Public transport vocabulary", "Getting on, off, and changing"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 17,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 19,
+    "week": 3,
+    "title": "Wetter & Jahreszeiten",
+    "titleBn": "আবহাওয়া ও ঋতু",
+    "grammarFocus": ["Weather and seasons", "Small talk"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 18,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 20,
+    "week": 3,
+    "title": "Freizeit & Verabredungen",
+    "titleBn": "অবসর ও দেখা করার পরিকল্পনা",
+    "grammarFocus": ["Free-time activities and plans", "Intention and necessity"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 19,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 21,
+    "week": 3,
+    "title": "Week 3 Review & Travel Simulation",
+    "titleBn": "সপ্তাহ ৩ পুনরালোচনা ও ভ্রমণ অনুশীলন",
+    "grammarFocus": ["Review of Week 3", "Travel simulation"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 20,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": true
+  },
+  {
+    "day": 22,
+    "week": 4,
+    "title": "Meine Wohnung & Miete",
+    "titleBn": "আমার বাসা ও ভাড়া",
+    "grammarFocus": ["Housing and furnishings", "Rent and housing costs"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 21,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 23,
+    "week": 4,
+    "title": "Probleme in der Wohnung",
+    "titleBn": "বাসার সমস্যা",
+    "grammarFocus": ["Describing household problems", "Contacting a landlord"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 22,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 24,
+    "week": 4,
+    "title": "Körper & Gesundheit",
+    "titleBn": "শরীর ও স্বাস্থ্য",
+    "grammarFocus": ["Body parts and symptoms", "Describing pain"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 23,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 25,
+    "week": 4,
+    "title": "Beim Arzt & Apotheke",
+    "titleBn": "ডাক্তার ও ফার্মেসিতে",
+    "grammarFocus": ["Medical appointments and pharmacy", "Expressing necessity"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 24,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 26,
+    "week": 4,
+    "title": "Arbeit, Studium & Behörden",
+    "titleBn": "কাজ, পড়াশোনা ও সরকারি দপ্তর",
+    "grammarFocus": ["Work, study, and official forms", "Academic titles", "Professions without articles"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 25,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 27,
+    "week": 4,
+    "title": "Telefonieren & E-Mails",
+    "titleBn": "ফোন করা ও ইমেইল",
+    "grammarFocus": ["Phone calls", "Formal and informal email conventions"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 26,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 28,
+    "week": 4,
+    "title": "Gefühle, Entschuldigungen & Höflichkeit",
+    "titleBn": "অনুভূতি, ক্ষমা চাওয়া ও ভদ্রতা",
+    "grammarFocus": ["Feelings and apologies", "Polite expressions and context"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 27,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 29,
+    "week": 4,
+    "title": "Notfälle & Hilfe",
+    "titleBn": "জরুরি অবস্থা ও সাহায্য",
+    "grammarFocus": ["Emergency services", "Asking for urgent help"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 28,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": false
+  },
+  {
+    "day": 30,
+    "week": 4,
+    "title": "Grand Finale",
+    "titleBn": "চূড়ান্ত সমন্বিত অনুশীলন",
+    "grammarFocus": ["Review of the full roadmap", "Mixed survival challenge"],
+    "vocabulary": [],
+    "survivalChunks": [],
+    "dialogue": [],
+    "microGrammar": [],
+    "practice": {
+      "warmupFromDay": 29,
+      "mcq": [],
+      "articleMatch": [],
+      "sentenceBuilder": [],
+      "typedProduction": [],
+      "speakingPrompts": []
+    },
+    "review": true
+  }
+]
