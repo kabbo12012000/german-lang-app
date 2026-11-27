@@ -5,9 +5,247 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#b91c1c">
     <title>Everyday German for Austria (A1)</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #202b36;
+        background: #f5f7fa;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; min-width: 320px; min-height: 100vh; }
+      button { font: inherit; }
+      button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
+        outline: 3px solid #2563eb;
+        outline-offset: 3px;
+      }
+
+      .topbar {
+        position: sticky;
+        z-index: 5;
+        top: 0;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        min-height: 68px;
+        padding: .75rem clamp(1rem, 3vw, 2.5rem);
+        color: #fff;
+        background: #9f1d24;
+        box-shadow: 0 2px 8px #17202a22;
+      }
+      .brand { margin: 0 auto 0 0; font-size: 1.05rem; font-weight: 750; }
+      .top-action, .menu-button, .close-button {
+        min-height: 42px;
+        padding: .55rem .9rem;
+        border: 1px solid #ffffff80;
+        border-radius: .55rem;
+        color: #fff;
+        background: #ffffff12;
+        cursor: pointer;
+      }
+      .top-action:hover, .menu-button:hover, .close-button:hover { background: #ffffff28; }
+      .menu-button { display: none; }
+      .progress-wrap {
+        position: sticky;
+        z-index: 4;
+        top: 68px;
+        display: flex;
+        align-items: center;
+        gap: .85rem;
+        padding: .75rem clamp(1rem, 3vw, 2.5rem);
+        background: #fff;
+        border-bottom: 1px solid #e4e9ef;
+      }
+      .progress-label { flex: 0 0 auto; font-size: .9rem; font-weight: 650; }
+      .progress-track { flex: 1; height: 10px; overflow: hidden; border-radius: 999px; background: #e7edf3; }
+      .progress-fill { width: 0; height: 100%; border-radius: inherit; background: #26815d; transition: width .2s ease; }
+      .app-layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); min-height: calc(100vh - 124px); }
+      .sidebar {
+        padding: 1.25rem 1rem 2rem;
+        border-right: 1px solid #e2e8ef;
+        background: #fff;
+      }
+      .sidebar h2 { margin: .25rem .55rem 1rem; font-size: 1rem; }
+      .week-group { margin: 0 0 1.15rem; }
+      .week-group h3 { margin: 0 .55rem .35rem; color: #667383; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+      .day-list { display: grid; gap: .2rem; }
+      .day-link {
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+        width: 100%;
+        min-height: 42px;
+        padding: .55rem;
+        border: 0;
+        border-radius: .5rem;
+        color: inherit;
+        background: transparent;
+        text-align: left;
+        cursor: pointer;
+      }
+      .day-link:hover { background: #f0f3f7; }
+      .day-link[aria-current="page"] { color: #7d171d; background: #fbe9e9; font-weight: 700; }
+      .day-number { flex: 0 0 auto; width: 1.65rem; color: #687687; font-size: .8rem; font-variant-numeric: tabular-nums; }
+      .day-title { flex: 1; font-size: .85rem; line-height: 1.3; }
+      .completion-state { display: inline-flex; flex: 0 0 auto; align-items: center; gap: .25rem; color: #17613e; font-size: .7rem; font-weight: 700; }
+      .completion-state[hidden] { display: none; }
+      .check-icon { font-size: 1rem; line-height: 1; }
+      .main-content { width: min(100%, 1040px); margin: 0 auto; padding: clamp(1.25rem, 4vw, 3rem); }
+      .lesson-card { padding: clamp(1.1rem, 3vw, 2rem); border: 1px solid #e2e8ef; border-radius: 1rem; background: #fff; box-shadow: 0 8px 26px #17202a0a; }
+      .eyebrow { margin: 0 0 .55rem; color: #9f1d24; font-size: .8rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+      .lesson-title { margin: 0; color: #202b36; font-size: clamp(1.65rem, 5vw, 2.6rem); line-height: 1.15; }
+      .lesson-title-bn { margin: .45rem 0 1.5rem; color: #536171; font-size: 1.15rem; }
+      .review-badge { display: inline-block; margin: 0 0 1.25rem; padding: .3rem .6rem; border-radius: 999px; color: #754d00; background: #fff1c2; font-size: .78rem; font-weight: 700; }
+      .lesson-section { margin: 1.5rem 0; }
+      .lesson-section h2 { margin: 0 0 .65rem; font-size: 1.1rem; }
+      .focus-list { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+      .focus-list li { padding: .45rem .65rem; border-radius: .45rem; color: #35485b; background: #eef3f8; font-size: .9rem; }
+      .lesson-placeholder { padding: 1rem; border-left: 4px solid #d59b23; border-radius: .35rem; background: #fff9e9; line-height: 1.6; }
+      .lesson-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #e6ebf0; }
+      .button {
+        min-height: 44px;
+        padding: .65rem 1rem;
+        border: 1px solid #bdc7d2;
+        border-radius: .55rem;
+        color: #273747;
+        background: #fff;
+        font-weight: 650;
+        cursor: pointer;
+      }
+      .button:hover:not(:disabled) { background: #f2f5f8; }
+      .button-primary { border-color: #9f1d24; color: #fff; background: #9f1d24; }
+      .button-primary:hover:not(:disabled) { background: #81161c; }
+      .button:disabled { color: #8a95a2; background: #edf0f3; cursor: not-allowed; }
+      .nav-actions { display: flex; gap: .6rem; margin-left: auto; }
+      .storage-notice {
+        position: fixed;
+        z-index: 20;
+        right: 1rem;
+        bottom: 1rem;
+        max-width: min(28rem, calc(100vw - 2rem));
+        padding: .8rem 1rem;
+        border: 1px solid #e6c46e;
+        border-radius: .6rem;
+        color: #513c07;
+        background: #fff7da;
+        box-shadow: 0 6px 24px #17202a22;
+      }
+      .drawer-backdrop {
+        position: fixed;
+        z-index: 10;
+        inset: 0;
+        display: grid;
+        justify-items: end;
+        background: #11182780;
+      }
+      .drawer-backdrop[hidden] { display: none; }
+      .reference-drawer {
+        width: min(100%, 480px);
+        height: 100%;
+        overflow-y: auto;
+        padding: 1.25rem clamp(1.1rem, 4vw, 2rem) 2rem;
+        background: #fff;
+        box-shadow: -8px 0 28px #11182724;
+      }
+      .drawer-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #e1e7ed; }
+      .drawer-header h2 { margin: .15rem 0; font-size: 1.45rem; }
+      .close-button { border-color: #bdc7d2; color: #243444; background: #fff; }
+      .close-button:hover { background: #eef2f6; }
+      .reference-section { padding: 1.25rem 0; border-bottom: 1px solid #e8edf2; }
+      .reference-section h3 { margin: 0 0 .5rem; font-size: 1rem; }
+      .reference-section p { margin: 0; color: #5c6978; line-height: 1.55; }
+      .gender-list { display: grid; gap: .55rem; margin: .85rem 0 0; padding: 0; list-style: none; }
+      .gender-list li { display: flex; align-items: center; gap: .65rem; }
+      .gender-chip { display: inline-block; min-width: 3.8rem; padding: .2rem .45rem; border-radius: .35rem; text-align: center; font-weight: 750; }
+      .gender-der { color: #124a96; background: #dceaff; }
+      .gender-die { color: #9d243b; background: #ffe0e6; }
+      .gender-das { color: #17613e; background: #dff4e8; }
+      .mobile-scrim { display: none; padding: 0; border: 0; cursor: pointer; }
+
+      @media (max-width: 767px) {
+        .topbar { gap: .55rem; min-height: 60px; padding: .55rem .75rem; }
+        .brand { font-size: .92rem; }
+        .menu-button { display: inline-block; padding: .5rem .65rem; }
+        .top-action { min-height: 40px; padding: .5rem .6rem; font-size: .8rem; }
+        .progress-wrap { top: 60px; gap: .55rem; padding: .65rem .8rem; }
+        .progress-label { font-size: .78rem; }
+        .app-layout { display: block; min-height: calc(100vh - 110px); }
+        .sidebar {
+          position: fixed;
+          z-index: 12;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          width: min(86vw, 330px);
+          overflow-y: auto;
+          transform: translateX(-105%);
+          transition: transform .2s ease;
+          box-shadow: 8px 0 24px #1118271f;
+        }
+        .sidebar.is-open { transform: translateX(0); }
+        .mobile-scrim.is-open { position: fixed; z-index: 11; inset: 0; display: block; background: #11182770; }
+        .main-content { padding: 1rem .75rem 2rem; }
+        .lesson-card { border-radius: .75rem; }
+        .lesson-actions { display: grid; }
+        .nav-actions { justify-content: space-between; margin-left: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+      }
+    </style>
   </head>
   <body>
-    <main id="app"></main>
+    <header class="topbar">
+      <button class="menu-button" id="menu-button" type="button" aria-controls="day-sidebar" aria-expanded="false">Menu</button>
+      <p class="brand">Everyday German for Austria (A1)</p>
+      <button class="top-action" id="reference-button" type="button" aria-haspopup="dialog" aria-controls="reference-drawer">Quick Reference</button>
+    </header>
+    <section class="progress-wrap" aria-label="Course progress">
+      <span class="progress-label" id="progress-label" aria-live="polite">0 of 30 days completed</span>
+      <div class="progress-track" id="progress-track" role="progressbar" aria-label="Completed days" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0" aria-valuetext="0 of 30 days completed">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </section>
+    <button class="mobile-scrim" id="mobile-scrim" type="button" aria-label="Close day menu"></button>
+    <div class="app-layout">
+      <nav class="sidebar" id="day-sidebar" aria-label="30-day roadmap"></nav>
+      <main class="main-content" id="lesson-main" tabindex="-1">
+        <article class="lesson-card" aria-live="polite">
+          <div id="day-view"></div>
+        </article>
+      </main>
+    </div>
+    <div class="storage-notice" id="storage-notice" role="status" aria-live="polite" hidden>
+      Progress is available for this visit, but could not be saved in this browser.
+    </div>
+    <div class="drawer-backdrop" id="reference-backdrop" hidden>
+      <section class="reference-drawer" id="reference-drawer" role="dialog" aria-modal="true" aria-labelledby="reference-title" tabindex="-1">
+        <div class="drawer-header">
+          <h2 id="reference-title">Quick Reference</h2>
+          <button class="close-button" id="reference-close" type="button" aria-label="Close quick reference">Close</button>
+        </div>
+        <section class="reference-section">
+          <h3>German Pronunciation Rules</h3>
+          <p>Reference notes will be added with the relevant lesson content.</p>
+        </section>
+        <section class="reference-section">
+          <h3>Basic Gender Rules</h3>
+          <p>Gender hints will be added with the relevant lesson content.</p>
+          <ul class="gender-list" aria-label="Noun article colors">
+            <li><span class="gender-chip gender-der">der</span><span>Blue</span></li>
+            <li><span class="gender-chip gender-die">die</span><span>Red / rose</span></li>
+            <li><span class="gender-chip gender-das">das</span><span>Green</span></li>
+          </ul>
+        </section>
+        <section class="reference-section">
+          <h3>Austria vs. Germany Wordlist</h3>
+          <p>Wordlist entries will be added with the relevant lesson content.</p>
+        </section>
+      </section>
+    </div>
+    <script src="js/app.js"></script>
   </body>
 </html>

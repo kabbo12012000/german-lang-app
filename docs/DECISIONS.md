@@ -97,3 +97,10 @@ The builder instructions are not treated as conflicting requirements.
 - The curriculum titles and week groupings in the day data follow the list above. `grammarFocus` contains concise English topic labels only; German lesson text is deferred. Vocabulary, survival-chunk, dialogue, micro-grammar, and practice arrays remain empty until content is written.
 - Each `practice` value remains an object matching the required schema, with `warmupFromDay` set to `0` on Day 1 and the prior day number thereafter; its practice arrays are empty.
 - `data/wordlist.json` is an empty array until the Austria/Germany reference entries are prepared.
+
+## Build Step 3 decisions
+
+- The page attempts to load `data/days.json` relative to `index.html`; because browsers can block `fetch()` from `file://`, `js/app.js` includes a compact fallback containing only day number, week, title, titleBn, grammarFocus, and review status. The JSON remains the source of truth when the app is served normally.
+- Week groups use the curriculum's established 7/7/7/9-day split, so Days 22–30 remain together in Week 4.
+- Completed-day persistence is one JSON array of unique day numbers at `austriaA1.completed`. Invalid saved entries are ignored; storage errors leave the current session's in-memory progress usable and trigger a transient notice.
+- Lesson body content and all non-gender reference guidance remain placeholders until their later build steps; this shell only renders the existing title, Bengali title, grammar-focus fields, review flag, and the specified article-color legend.
