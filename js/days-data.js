@@ -12355,17 +12355,672 @@ window.AustriaA1Days = [
       "Housing and furnishings",
       "Rent and housing costs"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Wohnung",
+        "article": "die",
+        "plural": "die Wohnungen",
+        "en": "flat; apartment",
+        "bnNote": "ফ্ল্যাট; বাসা",
+        "austrianNote": null
+      },
+      {
+        "de": "Zimmer",
+        "article": "das",
+        "plural": "die Zimmer",
+        "en": "room",
+        "bnNote": "ঘর; রুম",
+        "austrianNote": null
+      },
+      {
+        "de": "WG",
+        "article": "die",
+        "plural": "die WGs",
+        "en": "shared flat (short for Wohngemeinschaft)",
+        "bnNote": "কয়েকজন মিলে শেয়ার করা বাসা",
+        "austrianNote": null
+      },
+      {
+        "de": "Miete",
+        "article": "die",
+        "plural": "die Mieten",
+        "en": "rent",
+        "bnNote": "ভাড়া",
+        "austrianNote": null
+      },
+      {
+        "de": "Betriebskosten",
+        "article": "die",
+        "plural": "die Betriebskosten (plural only)",
+        "en": "running costs of the building, paid on top of the rent",
+        "bnNote": "ভাড়ার সাথে দেওয়া বিল্ডিংয়ের অন্যান্য খরচ",
+        "austrianNote": "In Austria „die Betriebskosten“; in Germany usually „die Nebenkosten“.",
+        "germanyTerm": "die Nebenkosten"
+      },
+      {
+        "de": "Möbel",
+        "article": "die",
+        "plural": "die Möbel (plural noun)",
+        "en": "furniture",
+        "bnNote": "আসবাবপত্র",
+        "austrianNote": null
+      },
+      {
+        "de": "Küche",
+        "article": "die",
+        "plural": "die Küchen",
+        "en": "kitchen",
+        "bnNote": "রান্নাঘর",
+        "austrianNote": null
+      },
+      {
+        "de": "Bad",
+        "article": "das",
+        "plural": "die Bäder",
+        "en": "bathroom",
+        "bnNote": "বাথরুম; গোসলখানা",
+        "austrianNote": null
+      },
+      {
+        "de": "Mitbewohner",
+        "article": "der",
+        "plural": "die Mitbewohner",
+        "en": "flatmate (male); female: die Mitbewohnerin",
+        "bnNote": "একই বাসার সঙ্গী (ছেলে); মেয়ে হলে Mitbewohnerin",
+        "austrianNote": null
+      },
+      {
+        "de": "mieten",
+        "article": null,
+        "plural": null,
+        "en": "to rent",
+        "bnNote": "ভাড়া নেওয়া",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Ist das Zimmer noch frei?",
+        "en": "Is the room still available?",
+        "bn": "রুমটা কি এখনও খালি আছে?"
+      },
+      {
+        "de": "Wie hoch ist die Miete?",
+        "en": "How much is the rent?",
+        "bn": "ভাড়া কত?"
+      },
+      {
+        "de": "Sind die Betriebskosten inklusive?",
+        "en": "Are the running costs included?",
+        "bn": "বিল্ডিংয়ের অন্যান্য খরচ কি ভাড়ার মধ্যে ধরা আছে?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Hallo! Bist du Rafi?",
+        "en": "Hi! Are you Rafi?",
+        "bn": "হ্যালো! তুমি কি রাফি?",
+        "breakdown": [
+          {
+            "word": "Hallo",
+            "en": "hello",
+            "grammar": "greeting"
+          },
+          {
+            "word": "Bist",
+            "en": "are",
+            "grammar": "verb sein, du form"
+          },
+          {
+            "word": "du",
+            "en": "you (informal)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "Rafi",
+            "en": "Rafi",
+            "grammar": "first name"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, hallo! Ist das Zimmer noch frei?",
+        "en": "Yes, hi! Is the room still available?",
+        "bn": "হ্যাঁ, হ্যালো! রুমটা কি এখনও খালি আছে?",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "hallo",
+            "en": "hello",
+            "grammar": "greeting"
+          },
+          {
+            "word": "Ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or demonstrative pronoun"
+          },
+          {
+            "word": "Zimmer",
+            "article": "das",
+            "en": "room",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "noch",
+            "en": "still",
+            "grammar": "adverb"
+          },
+          {
+            "word": "frei",
+            "en": "free; available",
+            "grammar": "adjective"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja. Das Zimmer hat zwanzig Quadratmeter und einen Balkon.",
+        "en": "Yes. The room is twenty square metres and has a balcony.",
+        "bn": "হ্যাঁ। রুমটা বিশ বর্গমিটার, আর একটা বারান্দা আছে।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "Das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or demonstrative pronoun"
+          },
+          {
+            "word": "Zimmer",
+            "article": "das",
+            "en": "room",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "hat",
+            "en": "has",
+            "grammar": "verb haben, er/sie/es form"
+          },
+          {
+            "word": "zwanzig",
+            "en": "twenty",
+            "grammar": "number"
+          },
+          {
+            "word": "Quadratmeter",
+            "article": "der",
+            "en": "square metres",
+            "grammar": "masculine noun (plural here)"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "einen",
+            "en": "a",
+            "grammar": "indefinite article, masculine accusative"
+          },
+          {
+            "word": "Balkon",
+            "article": "der",
+            "en": "balcony",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Super! Wie hoch ist die Miete?",
+        "en": "Great! How much is the rent?",
+        "bn": "দারুণ! ভাড়া কত?",
+        "breakdown": [
+          {
+            "word": "Super",
+            "en": "great",
+            "grammar": "colloquial adjective"
+          },
+          {
+            "word": "Wie",
+            "en": "how",
+            "grammar": "question word"
+          },
+          {
+            "word": "hoch",
+            "en": "high (Wie hoch …? = How much …?)",
+            "grammar": "adjective"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine / plural)"
+          },
+          {
+            "word": "Miete",
+            "article": "die",
+            "en": "rent",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Die Miete ist 450 Euro im Monat. Die Betriebskosten sind inklusive.",
+        "en": "The rent is 450 euros a month. The running costs are included.",
+        "bn": "ভাড়া মাসে ৪৫০ ইউরো। বিল্ডিংয়ের অন্যান্য খরচ এর মধ্যেই ধরা আছে।",
+        "breakdown": [
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine / plural)"
+          },
+          {
+            "word": "Miete",
+            "article": "die",
+            "en": "rent",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "Euro",
+            "article": "der",
+            "en": "euro(s)",
+            "grammar": "masculine noun (currency)"
+          },
+          {
+            "word": "im",
+            "en": "in the; per (im Monat)",
+            "grammar": "in + dem (dative)"
+          },
+          {
+            "word": "Monat",
+            "article": "der",
+            "en": "month",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Betriebskosten",
+            "article": "die",
+            "en": "running costs of the building",
+            "grammar": "plural-only noun"
+          },
+          {
+            "word": "sind",
+            "en": "are",
+            "grammar": "verb sein, wir/Sie/plural form"
+          },
+          {
+            "word": "inklusive",
+            "en": "included",
+            "grammar": "adverb / preposition"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Und gibt es Möbel im Zimmer?",
+        "en": "And is there furniture in the room?",
+        "bn": "আর রুমে কি আসবাবপত্র আছে?",
+        "breakdown": [
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "gibt",
+            "en": "gives; es gibt = there is",
+            "grammar": "verb geben in „es gibt“"
+          },
+          {
+            "word": "es",
+            "en": "it; there (es gibt)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "Möbel",
+            "article": "die",
+            "en": "furniture",
+            "grammar": "plural noun"
+          },
+          {
+            "word": "im",
+            "en": "in the; per (im Monat)",
+            "grammar": "in + dem (dative)"
+          },
+          {
+            "word": "Zimmer",
+            "article": "das",
+            "en": "room",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja, ein Bett, einen Tisch und einen Schrank. Die Küche und das Bad teilen wir.",
+        "en": "Yes, a bed, a table and a wardrobe. We share the kitchen and the bathroom.",
+        "bn": "হ্যাঁ, একটা খাট, একটা টেবিল আর একটা আলমারি। রান্নাঘর আর বাথরুম আমরা ভাগ করে ব্যবহার করি।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "ein",
+            "en": "a",
+            "grammar": "indefinite article (masculine / neuter)"
+          },
+          {
+            "word": "Bett",
+            "article": "das",
+            "en": "bed",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "einen",
+            "en": "a",
+            "grammar": "indefinite article, masculine accusative"
+          },
+          {
+            "word": "Tisch",
+            "article": "der",
+            "en": "table",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "Schrank",
+            "article": "der",
+            "en": "wardrobe; cupboard",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine / plural)"
+          },
+          {
+            "word": "Küche",
+            "article": "die",
+            "en": "kitchen",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or demonstrative pronoun"
+          },
+          {
+            "word": "Bad",
+            "article": "das",
+            "en": "bathroom",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "teilen",
+            "en": "share",
+            "grammar": "verb, wir form"
+          },
+          {
+            "word": "wir",
+            "en": "we",
+            "grammar": "personal pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Das klingt gut. Ich möchte das Zimmer mieten!",
+        "en": "That sounds good. I would like to rent the room!",
+        "bn": "শুনতে ভালো লাগছে। আমি রুমটা ভাড়া নিতে চাই!",
+        "breakdown": [
+          {
+            "word": "Das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or demonstrative pronoun"
+          },
+          {
+            "word": "klingt",
+            "en": "sounds",
+            "grammar": "verb klingen, es form"
+          },
+          {
+            "word": "gut",
+            "en": "good; well",
+            "grammar": "adjective / adverb"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "möchte",
+            "en": "would like",
+            "grammar": "modal verb möchten, ich form"
+          },
+          {
+            "word": "das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or demonstrative pronoun"
+          },
+          {
+            "word": "Zimmer",
+            "article": "das",
+            "en": "room",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "mieten",
+            "en": "rent",
+            "grammar": "verb, infinitive"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "es gibt + Akkusativ",
+        "en": "„Es gibt“ means “there is / there are” and is followed by the accusative (der → einen).",
+        "example": "Gibt es einen Balkon? – Ja, es gibt einen Balkon.",
+        "bnExplanation": "„Es gibt“ মানে “আছে”। এর পরে Akkusativ বসে, তাই der Balkon → einen Balkon।"
+      },
+      {
+        "point": "Kosten: im Monat / pro Monat",
+        "en": "To say how much something costs per month, use „im Monat“ or „pro Monat“.",
+        "example": "Die Miete ist 450 Euro im Monat.",
+        "bnExplanation": "মাসিক খরচ বলতে „im Monat“ বা „pro Monat“ বলা হয়।"
+      },
+      {
+        "point": "WG = Wohngemeinschaft",
+        "en": "A WG is a shared flat: everyone has their own room and the kitchen and bathroom are shared. Very common for students in Austria.",
+        "example": "Ich wohne in einer WG.",
+        "bnExplanation": "WG মানে কয়েকজন মিলে একটা বাসায় থাকা; প্রত্যেকের নিজের রুম, রান্নাঘর আর বাথরুম সবাই মিলে ব্যবহার করে।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 21,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "You see a room advert in Graz and want to know if the room is still available. What do you ask?",
+          "options": [
+            "Ist das Zimmer noch frei?",
+            "Wie heißt das Zimmer?",
+            "Wo ist das Zimmer frei?"
+          ],
+          "answer": 0,
+          "explanation": "„Ist das Zimmer noch frei?“ asks whether the room is still available."
+        },
+        {
+          "question": "What does „WG“ mean?",
+          "options": [
+            "a shared flat (Wohngemeinschaft)",
+            "a bathroom",
+            "the monthly rent"
+          ],
+          "answer": 0,
+          "explanation": "WG is short for Wohngemeinschaft, a shared flat."
+        },
+        {
+          "question": "Which word means “the rent”?",
+          "options": [
+            "die Miete",
+            "die Möbel",
+            "die Küche"
+          ],
+          "answer": 0,
+          "explanation": "„die Miete“ is the rent. „die Möbel“ = furniture, „die Küche“ = kitchen."
+        },
+        {
+          "question": "The landlord writes: „Die Betriebskosten sind inklusive.“ What does this mean?",
+          "options": [
+            "The running costs are included in the price.",
+            "The room has no furniture.",
+            "The kitchen is shared."
+          ],
+          "answer": 0,
+          "explanation": "„inklusive“ = included. The Betriebskosten are part of the price."
+        },
+        {
+          "question": "Complete: Gibt es ___ Balkon?",
+          "options": [
+            "einen",
+            "ein",
+            "eine"
+          ],
+          "answer": 0,
+          "explanation": "Balkon is masculine (der Balkon). After „es gibt“ the accusative is used: einen Balkon."
+        },
+        {
+          "question": "What is the plural of „das Zimmer“?",
+          "options": [
+            "die Zimmer",
+            "die Zimmers",
+            "die Zimmern"
+          ],
+          "answer": 0,
+          "explanation": "The plural does not change: das Zimmer → die Zimmer."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Wohnung",
+          "article": "die"
+        },
+        {
+          "noun": "Zimmer",
+          "article": "das"
+        },
+        {
+          "noun": "Miete",
+          "article": "die"
+        },
+        {
+          "noun": "Küche",
+          "article": "die"
+        },
+        {
+          "noun": "Bad",
+          "article": "das"
+        },
+        {
+          "noun": "Mitbewohner",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ist",
+            "das",
+            "Zimmer",
+            "noch",
+            "frei"
+          ],
+          "answer": "Ist das Zimmer noch frei?"
+        },
+        {
+          "words": [
+            "Die",
+            "Miete",
+            "ist",
+            "450",
+            "Euro",
+            "im",
+            "Monat"
+          ],
+          "answer": "Die Miete ist 450 Euro im Monat."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: How much is the rent?",
+          "promptBn": "অনুবাদ করুন: ভাড়া কত?",
+          "answer": "Wie hoch ist die Miete?",
+          "acceptable": [
+            "Was kostet die Miete?",
+            "Wie viel kostet die Miete?"
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Ist das Zimmer noch ___? (available)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Ist das Zimmer noch ___? (খালি)",
+          "answer": "frei",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: kitchen",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: রান্নাঘর",
+          "answer": "die Küche",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: I live in a WG.",
+          "promptBn": "অনুবাদ করুন: আমি একটা WG-তে থাকি।",
+          "answer": "Ich wohne in einer WG.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: bathroom",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: বাথরুম",
+          "answer": "das Bad",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Ist das Zimmer noch frei?",
+        "Wie hoch ist die Miete?"
+      ]
     },
     "review": false
   },
@@ -12378,17 +13033,673 @@ window.AustriaA1Days = [
       "Describing household problems",
       "Contacting a landlord"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Vermieter",
+        "article": "der",
+        "plural": "die Vermieter",
+        "en": "landlord; female: die Vermieterin",
+        "bnNote": "বাড়িওয়ালা; নারী হলে Vermieterin",
+        "austrianNote": null
+      },
+      {
+        "de": "Heizung",
+        "article": "die",
+        "plural": "die Heizungen",
+        "en": "heating",
+        "bnNote": "ঘর গরম রাখার ব্যবস্থা; হিটার",
+        "austrianNote": null
+      },
+      {
+        "de": "Fenster",
+        "article": "das",
+        "plural": "die Fenster",
+        "en": "window",
+        "bnNote": "জানালা",
+        "austrianNote": null
+      },
+      {
+        "de": "Dusche",
+        "article": "die",
+        "plural": "die Duschen",
+        "en": "shower",
+        "bnNote": "শাওয়ার",
+        "austrianNote": null
+      },
+      {
+        "de": "Kühlschrank",
+        "article": "der",
+        "plural": "die Kühlschränke",
+        "en": "fridge",
+        "bnNote": "ফ্রিজ",
+        "austrianNote": null
+      },
+      {
+        "de": "Schlüssel",
+        "article": "der",
+        "plural": "die Schlüssel",
+        "en": "key",
+        "bnNote": "চাবি",
+        "austrianNote": null
+      },
+      {
+        "de": "Installateur",
+        "article": "der",
+        "plural": "die Installateure",
+        "en": "plumber (also heating installer)",
+        "bnNote": "প্লাম্বার; পানি-গ্যাস-হিটারের মিস্ত্রি",
+        "austrianNote": "In Austria a plumber is „der Installateur“; in Germany „der Klempner“ is common.",
+        "germanyTerm": "der Klempner",
+        "needsReview": true,
+        "reviewNote": "Confirm „der Klempner“ as the usual Germany equivalent (regional terms in Germany vary, e.g. Installateur, Flaschner)."
+      },
+      {
+        "de": "kaputt",
+        "article": null,
+        "plural": null,
+        "en": "broken",
+        "bnNote": "ভাঙা; নষ্ট",
+        "austrianNote": null
+      },
+      {
+        "de": "funktionieren",
+        "article": null,
+        "plural": null,
+        "en": "to work; to function",
+        "bnNote": "কাজ করা; চলা",
+        "austrianNote": null
+      },
+      {
+        "de": "reparieren",
+        "article": null,
+        "plural": null,
+        "en": "to repair",
+        "bnNote": "মেরামত করা",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Die Heizung funktioniert nicht.",
+        "en": "The heating doesn't work.",
+        "bn": "হিটার কাজ করছে না।"
+      },
+      {
+        "de": "Der Kühlschrank ist kaputt.",
+        "en": "The fridge is broken.",
+        "bn": "ফ্রিজটা নষ্ট হয়ে গেছে।"
+      },
+      {
+        "de": "Können Sie bitte jemanden schicken?",
+        "en": "Can you please send someone?",
+        "bn": "আপনি কি দয়া করে কাউকে পাঠাতে পারবেন?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Gruber, guten Tag.",
+        "en": "Gruber speaking, good day.",
+        "bn": "গ্রুবার বলছি, শুভদিন।",
+        "breakdown": [
+          {
+            "word": "Gruber",
+            "en": "Gruber",
+            "grammar": "family name"
+          },
+          {
+            "word": "guten",
+            "en": "good",
+            "grammar": "adjective in the greeting „Guten Tag“"
+          },
+          {
+            "word": "Tag",
+            "article": "der",
+            "en": "day",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Guten Tag, Frau Gruber. Hier spricht Mehedi Hasan, Wohnung Nummer 5.",
+        "en": "Good day, Ms Gruber. This is Mehedi Hasan, flat number 5.",
+        "bn": "শুভদিন, মিসেস গ্রুবার। আমি মেহেদী হাসান বলছি, ফ্ল্যাট নম্বর ৫।",
+        "breakdown": [
+          {
+            "word": "Guten",
+            "en": "good",
+            "grammar": "adjective in the greeting „Guten Tag“"
+          },
+          {
+            "word": "Tag",
+            "article": "der",
+            "en": "day",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Frau",
+            "article": "die",
+            "en": "Ms; Mrs",
+            "grammar": "feminine noun, used as a title"
+          },
+          {
+            "word": "Gruber",
+            "en": "Gruber",
+            "grammar": "family name"
+          },
+          {
+            "word": "Hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "spricht",
+            "en": "speaks (Hier spricht … = This is …)",
+            "grammar": "verb sprechen, er form"
+          },
+          {
+            "word": "Mehedi",
+            "en": "Mehedi",
+            "grammar": "first name"
+          },
+          {
+            "word": "Hasan",
+            "en": "Hasan",
+            "grammar": "family name"
+          },
+          {
+            "word": "Wohnung",
+            "article": "die",
+            "en": "flat; apartment",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Nummer",
+            "article": "die",
+            "en": "number",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Grüß Gott, Herr Hasan. Was ist los?",
+        "en": "Hello, Mr Hasan. What's wrong?",
+        "bn": "নমস্কার, মিস্টার হাসান। কী সমস্যা?",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "part of the greeting „Grüß Gott“"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "part of the greeting „Grüß Gott“"
+          },
+          {
+            "word": "Herr",
+            "article": "der",
+            "en": "Mr",
+            "grammar": "masculine noun, used as a title"
+          },
+          {
+            "word": "Hasan",
+            "en": "Hasan",
+            "grammar": "family name"
+          },
+          {
+            "word": "Was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "los",
+            "en": "Was ist los? = What's wrong?",
+            "grammar": "fixed question"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Die Heizung funktioniert nicht, und die Dusche ist kalt.",
+        "en": "The heating doesn't work, and the shower is cold.",
+        "bn": "হিটার কাজ করছে না, আর শাওয়ারের পানি ঠান্ডা।",
+        "breakdown": [
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine / plural)"
+          },
+          {
+            "word": "Heizung",
+            "article": "die",
+            "en": "heating",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "funktioniert",
+            "en": "works; functions",
+            "grammar": "verb funktionieren, er/sie/es form"
+          },
+          {
+            "word": "nicht",
+            "en": "not",
+            "grammar": "negation"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine / plural)"
+          },
+          {
+            "word": "Dusche",
+            "article": "die",
+            "en": "shower",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "kalt",
+            "en": "cold",
+            "grammar": "adjective"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Oh! Seit wann ist die Heizung kaputt?",
+        "en": "Oh! Since when has the heating been broken?",
+        "bn": "ওহ! হিটার কবে থেকে নষ্ট?",
+        "breakdown": [
+          {
+            "word": "Oh",
+            "en": "oh",
+            "grammar": "interjection"
+          },
+          {
+            "word": "Seit",
+            "en": "since; for",
+            "grammar": "preposition with dative"
+          },
+          {
+            "word": "wann",
+            "en": "when",
+            "grammar": "question word"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine / plural)"
+          },
+          {
+            "word": "Heizung",
+            "article": "die",
+            "en": "heating",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "kaputt",
+            "en": "broken",
+            "grammar": "adjective"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Seit gestern Abend. Können Sie bitte einen Installateur schicken?",
+        "en": "Since yesterday evening. Can you please send a plumber?",
+        "bn": "গতকাল সন্ধ্যা থেকে। আপনি কি দয়া করে একজন মিস্ত্রি পাঠাতে পারবেন?",
+        "breakdown": [
+          {
+            "word": "Seit",
+            "en": "since; for",
+            "grammar": "preposition with dative"
+          },
+          {
+            "word": "gestern",
+            "en": "yesterday",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "Abend",
+            "article": "der",
+            "en": "evening",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Können",
+            "en": "can",
+            "grammar": "modal verb können, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "bitte",
+            "en": "please",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "einen",
+            "en": "a",
+            "grammar": "indefinite article, masculine accusative"
+          },
+          {
+            "word": "Installateur",
+            "article": "der",
+            "en": "plumber (Austria)",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "schicken",
+            "en": "send",
+            "grammar": "verb, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja, natürlich. Der Installateur kommt morgen um neun Uhr.",
+        "en": "Yes, of course. The plumber is coming tomorrow at nine o'clock.",
+        "bn": "হ্যাঁ, অবশ্যই। মিস্ত্রি কাল সকাল নয়টায় আসবে।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "natürlich",
+            "en": "of course",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative; feminine dative)"
+          },
+          {
+            "word": "Installateur",
+            "article": "der",
+            "en": "plumber (Austria)",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "kommt",
+            "en": "comes",
+            "grammar": "verb kommen, er/sie/es form"
+          },
+          {
+            "word": "morgen",
+            "en": "tomorrow",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "um",
+            "en": "at (time)",
+            "grammar": "preposition for clock times"
+          },
+          {
+            "word": "neun",
+            "en": "nine",
+            "grammar": "number"
+          },
+          {
+            "word": "Uhr",
+            "article": "die",
+            "en": "o'clock",
+            "grammar": "feminine noun (time)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Vielen Dank! Ich bin morgen zu Hause.",
+        "en": "Thank you very much! I'm at home tomorrow.",
+        "bn": "অনেক ধন্যবাদ! আমি কাল বাসায় থাকব।",
+        "breakdown": [
+          {
+            "word": "Vielen",
+            "en": "many (vielen Dank = thank you very much)",
+            "grammar": "fixed phrase"
+          },
+          {
+            "word": "Dank",
+            "article": "der",
+            "en": "thanks",
+            "grammar": "noun in „Vielen Dank“"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "bin",
+            "en": "am",
+            "grammar": "verb sein, ich form"
+          },
+          {
+            "word": "morgen",
+            "en": "tomorrow",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "zu",
+            "en": "to; at (zu Hause); too (zu spät)",
+            "grammar": "preposition (dative) / adverb"
+          },
+          {
+            "word": "Hause",
+            "en": "home (zu Hause = at home)",
+            "grammar": "fixed phrase „zu Hause“"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "… funktioniert nicht / … ist kaputt",
+        "en": "To describe a problem, say „X funktioniert nicht.“ (doesn't work) or „X ist kaputt.“ (is broken).",
+        "example": "Das Fenster ist kaputt. Die Dusche funktioniert nicht.",
+        "bnExplanation": "কোনো জিনিস কাজ না করলে „funktioniert nicht“, আর ভেঙে গেলে „ist kaputt“ বলুন।"
+      },
+      {
+        "point": "seit + Dativ + Präsens",
+        "en": "„Seit“ (since / for) takes the dative. German uses the present tense here, where English uses “has been”.",
+        "example": "Die Heizung ist seit einer Woche kaputt.",
+        "bnExplanation": "কোনো কিছু কবে থেকে চলছে বলতে „seit“ ব্যবহার করুন; জার্মানে এখানে present tense বসে।"
+      },
+      {
+        "point": "Höflich bitten: Können Sie bitte …?",
+        "en": "Ask the landlord politely with „Können Sie bitte …?“; the infinitive goes to the end.",
+        "example": "Können Sie bitte die Heizung reparieren?",
+        "bnExplanation": "ভদ্রভাবে অনুরোধ করতে „Können Sie bitte …?“ বলুন; মূল ক্রিয়া বাক্যের শেষে যায়।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 22,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "Your heating has stopped working in winter. What do you tell the landlord?",
+          "options": [
+            "Die Heizung funktioniert nicht.",
+            "Die Heizung ist sehr schön.",
+            "Die Heizung heißt Gruber."
+          ],
+          "answer": 0,
+          "explanation": "„Die Heizung funktioniert nicht.“ = The heating doesn't work."
+        },
+        {
+          "question": "Which word means “broken”?",
+          "options": [
+            "kaputt",
+            "frei",
+            "inklusive"
+          ],
+          "answer": 0,
+          "explanation": "„kaputt“ = broken. „frei“ = available, „inklusive“ = included."
+        },
+        {
+          "question": "In Austria, who usually repairs a broken shower?",
+          "options": [
+            "der Installateur",
+            "der Mitbewohner",
+            "der Schlüssel"
+          ],
+          "answer": 0,
+          "explanation": "In Austria a plumber is called „der Installateur“."
+        },
+        {
+          "question": "Complete politely: ___ Sie bitte einen Installateur schicken?",
+          "options": [
+            "Können",
+            "Kann",
+            "Könnt"
+          ],
+          "answer": 0,
+          "explanation": "With Sie the form is „können“: „Können Sie bitte …?“"
+        },
+        {
+          "question": "„Seit gestern“ means …",
+          "options": [
+            "since yesterday",
+            "until tomorrow",
+            "every day"
+          ],
+          "answer": 0,
+          "explanation": "„seit“ = since / for; „gestern“ = yesterday."
+        },
+        {
+          "question": "What is the plural of „der Schlüssel“?",
+          "options": [
+            "die Schlüssel",
+            "die Schlüsseln",
+            "die Schlüssels"
+          ],
+          "answer": 0,
+          "explanation": "The plural does not change: der Schlüssel → die Schlüssel."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Vermieter",
+          "article": "der"
+        },
+        {
+          "noun": "Heizung",
+          "article": "die"
+        },
+        {
+          "noun": "Fenster",
+          "article": "das"
+        },
+        {
+          "noun": "Dusche",
+          "article": "die"
+        },
+        {
+          "noun": "Kühlschrank",
+          "article": "der"
+        },
+        {
+          "noun": "Schlüssel",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Die",
+            "Heizung",
+            "funktioniert",
+            "nicht"
+          ],
+          "answer": "Die Heizung funktioniert nicht."
+        },
+        {
+          "words": [
+            "Der",
+            "Kühlschrank",
+            "ist",
+            "kaputt"
+          ],
+          "answer": "Der Kühlschrank ist kaputt."
+        },
+        {
+          "words": [
+            "Können",
+            "Sie",
+            "bitte",
+            "die",
+            "Dusche",
+            "reparieren"
+          ],
+          "answer": "Können Sie bitte die Dusche reparieren?"
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: The window is broken.",
+          "promptBn": "অনুবাদ করুন: জানালাটা ভাঙা।",
+          "answer": "Das Fenster ist kaputt.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Fill in the blank: Die Dusche ___ nicht. (works)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Die Dusche ___ nicht. (কাজ করে)",
+          "answer": "funktioniert",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: landlord",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: বাড়িওয়ালা",
+          "answer": "der Vermieter",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate (formal): Can you please repair the heating?",
+          "promptBn": "অনুবাদ করুন (আনুষ্ঠানিক): আপনি কি দয়া করে হিটারটা মেরামত করতে পারবেন?",
+          "answer": "Können Sie bitte die Heizung reparieren?",
+          "acceptable": [
+            "Können Sie die Heizung bitte reparieren?"
+          ]
+        },
+        {
+          "prompt": "Write the noun with its article: key",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: চাবি",
+          "answer": "der Schlüssel",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Die Heizung funktioniert nicht.",
+        "Können Sie bitte einen Installateur schicken?"
+      ]
     },
     "review": false
   },
@@ -12401,17 +13712,609 @@ window.AustriaA1Days = [
       "Body parts and symptoms",
       "Describing pain"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Kopf",
+        "article": "der",
+        "plural": "die Köpfe",
+        "en": "head",
+        "bnNote": "মাথা",
+        "austrianNote": null
+      },
+      {
+        "de": "Bauch",
+        "article": "der",
+        "plural": "die Bäuche",
+        "en": "belly; stomach",
+        "bnNote": "পেট",
+        "austrianNote": null
+      },
+      {
+        "de": "Rücken",
+        "article": "der",
+        "plural": "die Rücken",
+        "en": "back (body)",
+        "bnNote": "পিঠ",
+        "austrianNote": null
+      },
+      {
+        "de": "Hals",
+        "article": "der",
+        "plural": "die Hälse",
+        "en": "throat; neck",
+        "bnNote": "গলা",
+        "austrianNote": null
+      },
+      {
+        "de": "Arm",
+        "article": "der",
+        "plural": "die Arme",
+        "en": "arm",
+        "bnNote": "বাহু",
+        "austrianNote": null
+      },
+      {
+        "de": "Hand",
+        "article": "die",
+        "plural": "die Hände",
+        "en": "hand",
+        "bnNote": "হাত (কবজি থেকে আঙুল)",
+        "austrianNote": null
+      },
+      {
+        "de": "Bein",
+        "article": "das",
+        "plural": "die Beine",
+        "en": "leg",
+        "bnNote": "পা",
+        "austrianNote": null
+      },
+      {
+        "de": "Auge",
+        "article": "das",
+        "plural": "die Augen",
+        "en": "eye",
+        "bnNote": "চোখ",
+        "austrianNote": null
+      },
+      {
+        "de": "Zahn",
+        "article": "der",
+        "plural": "die Zähne",
+        "en": "tooth",
+        "bnNote": "দাঁত",
+        "austrianNote": null
+      },
+      {
+        "de": "wehtun",
+        "article": null,
+        "plural": null,
+        "en": "to hurt (Mir tut … weh.)",
+        "bnNote": "ব্যথা করা",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Mir tut der Kopf weh.",
+        "en": "I have a headache. (My head hurts.)",
+        "bn": "আমার মাথা ব্যথা করছে।"
+      },
+      {
+        "de": "Ich habe Fieber.",
+        "en": "I have a fever.",
+        "bn": "আমার জ্বর হয়েছে।"
+      },
+      {
+        "de": "Mir geht es nicht gut.",
+        "en": "I'm not feeling well.",
+        "bn": "আমার শরীরটা ভালো লাগছে না।"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Hallo Sara! Wie geht es dir?",
+        "en": "Hi Sara! How are you?",
+        "bn": "হ্যালো সারা! কেমন আছ?",
+        "breakdown": [
+          {
+            "word": "Hallo",
+            "en": "hello",
+            "grammar": "greeting"
+          },
+          {
+            "word": "Sara",
+            "en": "Sara",
+            "grammar": "first name"
+          },
+          {
+            "word": "Wie",
+            "en": "how",
+            "grammar": "question word"
+          },
+          {
+            "word": "geht",
+            "en": "goes (Wie geht es …? = How are you?)",
+            "grammar": "verb gehen, es form"
+          },
+          {
+            "word": "es",
+            "en": "it; there (es gibt)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "dir",
+            "en": "(to) you (informal)",
+            "grammar": "personal pronoun, dative"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Nicht so gut. Mir tut der Kopf weh.",
+        "en": "Not so good. I have a headache.",
+        "bn": "খুব একটা ভালো না। আমার মাথা ব্যথা করছে।",
+        "breakdown": [
+          {
+            "word": "Nicht",
+            "en": "not",
+            "grammar": "negation"
+          },
+          {
+            "word": "so",
+            "en": "so",
+            "grammar": "adverb"
+          },
+          {
+            "word": "gut",
+            "en": "good; well",
+            "grammar": "adjective / adverb"
+          },
+          {
+            "word": "Mir",
+            "en": "(to) me",
+            "grammar": "personal pronoun, dative"
+          },
+          {
+            "word": "tut",
+            "en": "does; tut weh = hurts",
+            "grammar": "verb tun, er/sie/es form"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative; feminine dative)"
+          },
+          {
+            "word": "Kopf",
+            "article": "der",
+            "en": "head",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "weh",
+            "en": "sore (wehtun = to hurt)",
+            "grammar": "separable part of wehtun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Oh nein! Hast du auch Fieber?",
+        "en": "Oh no! Do you also have a fever?",
+        "bn": "ওহ না! তোমার কি জ্বরও আছে?",
+        "breakdown": [
+          {
+            "word": "Oh",
+            "en": "oh",
+            "grammar": "interjection"
+          },
+          {
+            "word": "nein",
+            "en": "no",
+            "grammar": "answer word"
+          },
+          {
+            "word": "Hast",
+            "en": "have",
+            "grammar": "verb haben, du form"
+          },
+          {
+            "word": "du",
+            "en": "you (informal)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "auch",
+            "en": "also; too",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Fieber",
+            "article": "das",
+            "en": "fever",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, ein bisschen. Und der Hals tut auch weh.",
+        "en": "Yes, a little. And my throat hurts too.",
+        "bn": "হ্যাঁ, একটু। আর গলাও ব্যথা করছে।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "ein",
+            "en": "a",
+            "grammar": "indefinite article (masculine / neuter)"
+          },
+          {
+            "word": "bisschen",
+            "en": "bit (ein bisschen = a little)",
+            "grammar": "fixed phrase"
+          },
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative; feminine dative)"
+          },
+          {
+            "word": "Hals",
+            "article": "der",
+            "en": "throat; neck",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "tut",
+            "en": "does; tut weh = hurts",
+            "grammar": "verb tun, er/sie/es form"
+          },
+          {
+            "word": "auch",
+            "en": "also; too",
+            "grammar": "adverb"
+          },
+          {
+            "word": "weh",
+            "en": "sore (wehtun = to hurt)",
+            "grammar": "separable part of wehtun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Vielleicht hast du eine Erkältung. Du musst zum Arzt gehen.",
+        "en": "Maybe you have a cold. You have to go to the doctor.",
+        "bn": "হয়তো তোমার ঠান্ডা লেগেছে। তোমাকে ডাক্তারের কাছে যেতে হবে।",
+        "breakdown": [
+          {
+            "word": "Vielleicht",
+            "en": "maybe",
+            "grammar": "adverb"
+          },
+          {
+            "word": "hast",
+            "en": "have",
+            "grammar": "verb haben, du form"
+          },
+          {
+            "word": "du",
+            "en": "you (informal)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "eine",
+            "en": "a",
+            "grammar": "indefinite article, feminine"
+          },
+          {
+            "word": "Erkältung",
+            "article": "die",
+            "en": "cold (illness)",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Du",
+            "en": "you (informal)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "musst",
+            "en": "must; have to",
+            "grammar": "modal verb müssen, du form"
+          },
+          {
+            "word": "zum",
+            "en": "to the",
+            "grammar": "zu + dem (dative)"
+          },
+          {
+            "word": "Arzt",
+            "article": "der",
+            "en": "doctor",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "gehen",
+            "en": "go",
+            "grammar": "verb, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, du hast recht. Ich gehe morgen zum Arzt.",
+        "en": "Yes, you're right. I'll go to the doctor tomorrow.",
+        "bn": "হ্যাঁ, ঠিক বলেছ। আমি কাল ডাক্তারের কাছে যাব।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "du",
+            "en": "you (informal)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "hast",
+            "en": "have",
+            "grammar": "verb haben, du form"
+          },
+          {
+            "word": "recht",
+            "en": "right (du hast recht = you're right)",
+            "grammar": "fixed phrase „recht haben“"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "gehe",
+            "en": "go",
+            "grammar": "verb gehen, ich form"
+          },
+          {
+            "word": "morgen",
+            "en": "tomorrow",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "zum",
+            "en": "to the",
+            "grammar": "zu + dem (dative)"
+          },
+          {
+            "word": "Arzt",
+            "article": "der",
+            "en": "doctor",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Gute Besserung, Sara!",
+        "en": "Get well soon, Sara!",
+        "bn": "তাড়াতাড়ি সুস্থ হয়ে ওঠো, সারা!",
+        "breakdown": [
+          {
+            "word": "Gute",
+            "en": "good",
+            "grammar": "adjective in „Gute Besserung“"
+          },
+          {
+            "word": "Besserung",
+            "article": "die",
+            "en": "recovery (Gute Besserung = get well soon)",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Sara",
+            "en": "Sara",
+            "grammar": "first name"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Danke!",
+        "en": "Thanks!",
+        "bn": "ধন্যবাদ!",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Mir tut … weh",
+        "en": "Say what hurts with „Mir tut + der/die/das + body part + weh.“ „Mir“ is dative: literally “to me … hurts”.",
+        "example": "Mir tut der Rücken weh.",
+        "bnExplanation": "কোথায় ব্যথা তা বলতে „Mir tut … weh“ বলুন। „mir“ হলো Dativ, মানে “আমার … ব্যথা করছে”।"
+      },
+      {
+        "point": "Plural: Mir tun … weh",
+        "en": "With a plural body part, the verb is „tun“ instead of „tut“.",
+        "example": "Mir tun die Augen weh.",
+        "bnExplanation": "অঙ্গটি বহুবচন হলে „tut“ নয়, „tun“ বসে: „Mir tun die Augen weh.“"
+      },
+      {
+        "point": "Ich habe Kopfschmerzen",
+        "en": "Another common way: „Ich habe Kopfschmerzen / Bauchschmerzen / Halsschmerzen.“",
+        "example": "Ich habe Bauchschmerzen.",
+        "bnExplanation": "আরেকভাবে বলা যায়: „Ich habe Kopfschmerzen“ (আমার মাথাব্যথা আছে)।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 23,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "Your head hurts. What do you say?",
+          "options": [
+            "Mir tut der Kopf weh.",
+            "Ich tut der Kopf weh.",
+            "Mir tun der Kopf weh."
+          ],
+          "answer": 0,
+          "explanation": "„Mir tut der Kopf weh.“ – mir (dative) + tut (one body part) + weh."
+        },
+        {
+          "question": "Which word means “back” (part of the body)?",
+          "options": [
+            "der Rücken",
+            "der Bauch",
+            "der Hals"
+          ],
+          "answer": 0,
+          "explanation": "„der Rücken“ = back. „der Bauch“ = belly, „der Hals“ = throat / neck."
+        },
+        {
+          "question": "Your eyes hurt. Complete: Mir ___ die Augen weh.",
+          "options": [
+            "tun",
+            "tut",
+            "tue"
+          ],
+          "answer": 0,
+          "explanation": "„die Augen“ is plural, so the verb is „tun“."
+        },
+        {
+          "question": "A colleague says „Mir geht es nicht gut.“ A kind reply is:",
+          "options": [
+            "Gute Besserung!",
+            "Guten Appetit!",
+            "Viel Spaß!"
+          ],
+          "answer": 0,
+          "explanation": "„Gute Besserung!“ = Get well soon!"
+        },
+        {
+          "question": "What is the plural of „der Zahn“?",
+          "options": [
+            "die Zähne",
+            "die Zahne",
+            "die Zähnen"
+          ],
+          "answer": 0,
+          "explanation": "der Zahn → die Zähne (umlaut + -e)."
+        },
+        {
+          "question": "„Ich habe Fieber“ means …",
+          "options": [
+            "I have a fever.",
+            "I have a cold drink.",
+            "I am hungry."
+          ],
+          "answer": 0,
+          "explanation": "„das Fieber“ = fever."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Kopf",
+          "article": "der"
+        },
+        {
+          "noun": "Hand",
+          "article": "die"
+        },
+        {
+          "noun": "Bein",
+          "article": "das"
+        },
+        {
+          "noun": "Auge",
+          "article": "das"
+        },
+        {
+          "noun": "Rücken",
+          "article": "der"
+        },
+        {
+          "noun": "Zahn",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Mir",
+            "tut",
+            "der",
+            "Kopf",
+            "weh"
+          ],
+          "answer": "Mir tut der Kopf weh."
+        },
+        {
+          "words": [
+            "Ich",
+            "habe",
+            "seit",
+            "gestern",
+            "Fieber"
+          ],
+          "answer": "Ich habe seit gestern Fieber."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: My back hurts.",
+          "promptBn": "অনুবাদ করুন: আমার পিঠ ব্যথা করছে।",
+          "answer": "Mir tut der Rücken weh.",
+          "acceptable": [
+            "Der Rücken tut mir weh.",
+            "Ich habe Rückenschmerzen."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Mir ___ der Bauch weh.",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Mir ___ der Bauch weh.",
+          "answer": "tut",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: hand",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: হাত",
+          "answer": "die Hand",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: I have a fever.",
+          "promptBn": "অনুবাদ করুন: আমার জ্বর হয়েছে।",
+          "answer": "Ich habe Fieber.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: eye",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: চোখ",
+          "answer": "das Auge",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Mir tut der Kopf weh.",
+        "Mir geht es nicht gut."
+      ]
     },
     "review": false
   },
@@ -12424,17 +14327,709 @@ window.AustriaA1Days = [
       "Medical appointments and pharmacy",
       "Expressing necessity"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Arzt",
+        "article": "der",
+        "plural": "die Ärzte",
+        "en": "doctor (male); female: die Ärztin",
+        "bnNote": "ডাক্তার (পুরুষ); নারী হলে Ärztin",
+        "austrianNote": null
+      },
+      {
+        "de": "Ordination",
+        "article": "die",
+        "plural": "die Ordinationen",
+        "en": "doctor's practice / surgery",
+        "bnNote": "ডাক্তারের চেম্বার",
+        "austrianNote": "In Austria a doctor's practice is often called „die Ordination“; in Germany „die Arztpraxis“.",
+        "germanyTerm": "die Arztpraxis"
+      },
+      {
+        "de": "E-Card",
+        "article": "die",
+        "plural": "die E-Cards",
+        "en": "Austrian social insurance card (officially written „e-card“)",
+        "bnNote": "অস্ট্রিয়ার স্বাস্থ্য বীমা কার্ড",
+        "austrianNote": "The e-card is the Austrian social insurance card you show at the doctor."
+      },
+      {
+        "de": "Rezept",
+        "article": "das",
+        "plural": "die Rezepte",
+        "en": "prescription (also: recipe)",
+        "bnNote": "প্রেসক্রিপশন (রান্নার রেসিপিও)",
+        "austrianNote": null
+      },
+      {
+        "de": "Termin",
+        "article": "der",
+        "plural": "die Termine",
+        "en": "appointment",
+        "bnNote": "অ্যাপয়েন্টমেন্ট; সাক্ষাতের সময়",
+        "austrianNote": null
+      },
+      {
+        "de": "Apotheke",
+        "article": "die",
+        "plural": "die Apotheken",
+        "en": "pharmacy",
+        "bnNote": "ফার্মেসি; ওষুধের দোকান",
+        "austrianNote": null
+      },
+      {
+        "de": "Medikament",
+        "article": "das",
+        "plural": "die Medikamente",
+        "en": "medicine; medication",
+        "bnNote": "ওষুধ",
+        "austrianNote": null
+      },
+      {
+        "de": "Tablette",
+        "article": "die",
+        "plural": "die Tabletten",
+        "en": "tablet; pill",
+        "bnNote": "ট্যাবলেট; বড়ি",
+        "austrianNote": null
+      },
+      {
+        "de": "Schmerz",
+        "article": "der",
+        "plural": "die Schmerzen",
+        "en": "pain (often plural: Schmerzen)",
+        "bnNote": "ব্যথা",
+        "austrianNote": null
+      },
+      {
+        "de": "müssen",
+        "article": null,
+        "plural": null,
+        "en": "must; to have to",
+        "bnNote": "করতে হবে; বাধ্য হওয়া",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Ich möchte einen Termin, bitte.",
+        "en": "I'd like an appointment, please.",
+        "bn": "আমি একটা অ্যাপয়েন্টমেন্ট চাই।"
+      },
+      {
+        "de": "Hier ist meine E-Card.",
+        "en": "Here is my e-card.",
+        "bn": "এই যে আমার ই-কার্ড।"
+      },
+      {
+        "de": "Wie oft muss ich die Tabletten nehmen?",
+        "en": "How often do I have to take the tablets?",
+        "bn": "ট্যাবলেটগুলো কতবার খেতে হবে?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Grüß Gott! Was fehlt Ihnen?",
+        "en": "Hello! What seems to be the problem?",
+        "bn": "নমস্কার! আপনার কী সমস্যা?",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "part of the greeting „Grüß Gott“"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "part of the greeting „Grüß Gott“"
+          },
+          {
+            "word": "Was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "fehlt",
+            "en": "is missing (Was fehlt Ihnen? = What's wrong?)",
+            "grammar": "verb fehlen, es form"
+          },
+          {
+            "word": "Ihnen",
+            "en": "(to) you (formal)",
+            "grammar": "personal pronoun, dative"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Grüß Gott, Frau Doktor. Ich habe seit drei Tagen Halsschmerzen und Fieber.",
+        "en": "Hello, doctor. I've had a sore throat and a fever for three days.",
+        "bn": "নমস্কার, ডাক্তার। তিন দিন ধরে আমার গলা ব্যথা আর জ্বর।",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "part of the greeting „Grüß Gott“"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "part of the greeting „Grüß Gott“"
+          },
+          {
+            "word": "Frau",
+            "article": "die",
+            "en": "Ms; Mrs",
+            "grammar": "feminine noun, used as a title"
+          },
+          {
+            "word": "Doktor",
+            "article": "der",
+            "en": "doctor (Frau/Herr Doktor = form of address)",
+            "grammar": "masculine noun, title"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "habe",
+            "en": "have",
+            "grammar": "verb haben, ich form"
+          },
+          {
+            "word": "seit",
+            "en": "since; for",
+            "grammar": "preposition with dative"
+          },
+          {
+            "word": "drei",
+            "en": "three",
+            "grammar": "number"
+          },
+          {
+            "word": "Tagen",
+            "article": "die",
+            "en": "days",
+            "grammar": "plural noun, dative (seit drei Tagen)"
+          },
+          {
+            "word": "Halsschmerzen",
+            "article": "die",
+            "en": "sore throat",
+            "grammar": "plural noun"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "Fieber",
+            "article": "das",
+            "en": "fever",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Machen Sie bitte den Mund auf.",
+        "en": "Please open your mouth.",
+        "bn": "দয়া করে মুখটা খুলুন।",
+        "breakdown": [
+          {
+            "word": "Machen",
+            "en": "make; do (aufmachen = open)",
+            "grammar": "verb, Sie imperative"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "bitte",
+            "en": "please",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "den",
+            "en": "the",
+            "grammar": "definite article, masculine accusative"
+          },
+          {
+            "word": "Mund",
+            "article": "der",
+            "en": "mouth",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "auf",
+            "en": "on; open (aufmachen); Auf Wiedersehen = goodbye",
+            "grammar": "preposition / separable prefix"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ist es schlimm?",
+        "en": "Is it serious?",
+        "bn": "এটা কি গুরুতর কিছু?",
+        "breakdown": [
+          {
+            "word": "Ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "es",
+            "en": "it; there (es gibt)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "schlimm",
+            "en": "bad; serious",
+            "grammar": "adjective"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Nein, das ist eine Halsentzündung. Sie müssen viel Tee trinken und zu Hause bleiben.",
+        "en": "No, it's a throat infection. You must drink a lot of tea and stay at home.",
+        "bn": "না, এটা গলার প্রদাহ। আপনাকে বেশি করে চা খেতে হবে আর বাসায় থাকতে হবে।",
+        "breakdown": [
+          {
+            "word": "Nein",
+            "en": "no",
+            "grammar": "answer word"
+          },
+          {
+            "word": "das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or demonstrative pronoun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "eine",
+            "en": "a",
+            "grammar": "indefinite article, feminine"
+          },
+          {
+            "word": "Halsentzündung",
+            "article": "die",
+            "en": "throat infection",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "müssen",
+            "en": "must; have to",
+            "grammar": "modal verb müssen, Sie form"
+          },
+          {
+            "word": "viel",
+            "en": "a lot; much",
+            "grammar": "quantity word"
+          },
+          {
+            "word": "Tee",
+            "article": "der",
+            "en": "tea",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "trinken",
+            "en": "drink",
+            "grammar": "verb, infinitive"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "zu",
+            "en": "to; at (zu Hause); too (zu spät)",
+            "grammar": "preposition (dative) / adverb"
+          },
+          {
+            "word": "Hause",
+            "en": "home (zu Hause = at home)",
+            "grammar": "fixed phrase „zu Hause“"
+          },
+          {
+            "word": "bleiben",
+            "en": "stay",
+            "grammar": "verb, infinitive / Sie imperative"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Muss ich Medikamente nehmen?",
+        "en": "Do I have to take medicine?",
+        "bn": "আমাকে কি ওষুধ খেতে হবে?",
+        "breakdown": [
+          {
+            "word": "Muss",
+            "en": "must; have to",
+            "grammar": "modal verb müssen, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "Medikamente",
+            "article": "die",
+            "en": "medicines",
+            "grammar": "plural noun (das Medikament)"
+          },
+          {
+            "word": "nehmen",
+            "en": "take",
+            "grammar": "verb, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja, hier ist ein Rezept. Sie müssen die Tabletten dreimal am Tag nehmen.",
+        "en": "Yes, here is a prescription. You must take the tablets three times a day.",
+        "bn": "হ্যাঁ, এই যে প্রেসক্রিপশন। ট্যাবলেটগুলো দিনে তিনবার খেতে হবে।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "ein",
+            "en": "a",
+            "grammar": "indefinite article (masculine / neuter)"
+          },
+          {
+            "word": "Rezept",
+            "article": "das",
+            "en": "prescription",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "müssen",
+            "en": "must; have to",
+            "grammar": "modal verb müssen, Sie form"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine / plural)"
+          },
+          {
+            "word": "Tabletten",
+            "article": "die",
+            "en": "tablets; pills",
+            "grammar": "plural noun (die Tablette)"
+          },
+          {
+            "word": "dreimal",
+            "en": "three times",
+            "grammar": "adverb"
+          },
+          {
+            "word": "am",
+            "en": "on the; per (am Tag)",
+            "grammar": "an + dem (dative)"
+          },
+          {
+            "word": "Tag",
+            "article": "der",
+            "en": "day",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "nehmen",
+            "en": "take",
+            "grammar": "verb, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Danke, Frau Doktor. Ich gehe gleich in die Apotheke.",
+        "en": "Thank you, doctor. I'll go to the pharmacy right away.",
+        "bn": "ধন্যবাদ, ডাক্তার। আমি এখনই ফার্মেসিতে যাচ্ছি।",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Frau",
+            "article": "die",
+            "en": "Ms; Mrs",
+            "grammar": "feminine noun, used as a title"
+          },
+          {
+            "word": "Doktor",
+            "article": "der",
+            "en": "doctor (Frau/Herr Doktor = form of address)",
+            "grammar": "masculine noun, title"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "gehe",
+            "en": "go",
+            "grammar": "verb gehen, ich form"
+          },
+          {
+            "word": "gleich",
+            "en": "right away",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "in",
+            "en": "in; into",
+            "grammar": "preposition (dative for place, accusative for direction)"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine / plural)"
+          },
+          {
+            "word": "Apotheke",
+            "article": "die",
+            "en": "pharmacy",
+            "grammar": "feminine noun"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "müssen + Infinitiv am Ende",
+        "en": "„müssen“ (must / have to) is a modal verb: its conjugated form is in position 2 and the infinitive goes to the end.",
+        "example": "Sie müssen die Tabletten dreimal am Tag nehmen.",
+        "bnExplanation": "„müssen“ মানে “করতে হবে”। এর রূপ বাক্যের দ্বিতীয় স্থানে, আর মূল ক্রিয়া বাক্যের শেষে বসে।"
+      },
+      {
+        "point": "ich muss, du musst, er/sie muss, wir/Sie müssen",
+        "en": "„ich“ and „er/sie/es“ have the same form without an ending: „muss“.",
+        "example": "Ich muss heute zum Arzt gehen. Sie muss zu Hause bleiben.",
+        "bnExplanation": "ich আর er/sie/es-এর রূপ একই: „muss“ (কোনো শেষাংশ নেই)।"
+      },
+      {
+        "point": "In Österreich: Ordination und e-card",
+        "en": "In Austria a doctor's practice is often called „die Ordination“. Bring your e-card to the appointment.",
+        "example": "Hier ist meine E-Card.",
+        "bnExplanation": "অস্ট্রিয়ায় ডাক্তারের চেম্বারকে প্রায়ই „Ordination“ বলা হয়। ডাক্তারের কাছে গেলে ই-কার্ড সঙ্গে নিন।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 24,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "At a doctor's reception in Vienna you are asked for your insurance card. What do you hand over?",
+          "options": [
+            "die E-Card",
+            "das Rezept",
+            "die Tablette"
+          ],
+          "answer": 0,
+          "explanation": "In Austria you show your e-card (social insurance card) at the doctor."
+        },
+        {
+          "question": "The doctor says: „Sie müssen viel Tee trinken.“ What does it mean?",
+          "options": [
+            "You must drink a lot of tea.",
+            "You may drink a little tea.",
+            "You want to drink tea."
+          ],
+          "answer": 0,
+          "explanation": "„müssen“ = must / have to."
+        },
+        {
+          "question": "Complete: Ich ___ die Tabletten nehmen.",
+          "options": [
+            "muss",
+            "müssen",
+            "musst"
+          ],
+          "answer": 0,
+          "explanation": "ich muss – the ich form has no ending."
+        },
+        {
+          "question": "Where do you take a prescription (Rezept)?",
+          "options": [
+            "in die Apotheke",
+            "in die Küche",
+            "in die WG"
+          ],
+          "answer": 0,
+          "explanation": "You get the medicine at the pharmacy: die Apotheke."
+        },
+        {
+          "question": "In Austria, „die Ordination“ means …",
+          "options": [
+            "the doctor's practice",
+            "the prescription",
+            "the pharmacy"
+          ],
+          "answer": 0,
+          "explanation": "„die Ordination“ is the Austrian word for a doctor's practice (Germany: Arztpraxis)."
+        },
+        {
+          "question": "Which word means “appointment”?",
+          "options": [
+            "der Termin",
+            "der Schmerz",
+            "das Medikament"
+          ],
+          "answer": 0,
+          "explanation": "„der Termin“ = appointment."
+        },
+        {
+          "question": "Complete: Sie müssen zu Hause ___.",
+          "options": [
+            "bleiben",
+            "bleibt",
+            "bleibe"
+          ],
+          "answer": 0,
+          "explanation": "After a modal verb the infinitive goes to the end: bleiben."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Arzt",
+          "article": "der"
+        },
+        {
+          "noun": "Rezept",
+          "article": "das"
+        },
+        {
+          "noun": "Apotheke",
+          "article": "die"
+        },
+        {
+          "noun": "Medikament",
+          "article": "das"
+        },
+        {
+          "noun": "Tablette",
+          "article": "die"
+        },
+        {
+          "noun": "Ordination",
+          "article": "die"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Sie",
+            "müssen",
+            "viel",
+            "Tee",
+            "trinken"
+          ],
+          "answer": "Sie müssen viel Tee trinken."
+        },
+        {
+          "words": [
+            "Ich",
+            "möchte",
+            "einen",
+            "Termin",
+            "bitte"
+          ],
+          "answer": "Ich möchte einen Termin, bitte."
+        },
+        {
+          "words": [
+            "Muss",
+            "ich",
+            "Medikamente",
+            "nehmen"
+          ],
+          "answer": "Muss ich Medikamente nehmen?"
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: I have to go to the doctor.",
+          "promptBn": "অনুবাদ করুন: আমাকে ডাক্তারের কাছে যেতে হবে।",
+          "answer": "Ich muss zum Arzt gehen.",
+          "acceptable": [
+            "Ich muss zur Ärztin gehen.",
+            "Ich muss zum Arzt."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Sie ___ die Tabletten dreimal am Tag nehmen. (must)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Sie ___ die Tabletten dreimal am Tag nehmen. (করতে হবে)",
+          "answer": "müssen",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: prescription",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: প্রেসক্রিপশন",
+          "answer": "das Rezept",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: Here is my e-card.",
+          "promptBn": "অনুবাদ করুন: এই যে আমার ই-কার্ড।",
+          "answer": "Hier ist meine E-Card.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: pharmacy",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: ফার্মেসি",
+          "answer": "die Apotheke",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Ich möchte einen Termin, bitte.",
+        "Wie oft muss ich die Tabletten nehmen?"
+      ]
     },
     "review": false
   },
@@ -12448,17 +15043,653 @@ window.AustriaA1Days = [
       "Academic titles",
       "Professions without articles"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Meldezettel",
+        "article": "der",
+        "plural": "die Meldezettel",
+        "en": "residence registration form",
+        "bnNote": "ঠিকানা নিবন্ধনের ফর্ম",
+        "austrianNote": "Austrian term: you register your address with a „Meldezettel“."
+      },
+      {
+        "de": "Student",
+        "article": "der",
+        "plural": "die Studenten",
+        "en": "student (male); female: die Studentin, die Studentinnen",
+        "bnNote": "ছাত্র; নারী হলে Studentin (ছাত্রী)",
+        "austrianNote": null
+      },
+      {
+        "de": "Ärztin",
+        "article": "die",
+        "plural": "die Ärztinnen",
+        "en": "doctor (female)",
+        "bnNote": "ডাক্তার (নারী)",
+        "austrianNote": null
+      },
+      {
+        "de": "Arbeit",
+        "article": "die",
+        "plural": "die Arbeiten",
+        "en": "work; job",
+        "bnNote": "কাজ; চাকরি",
+        "austrianNote": null
+      },
+      {
+        "de": "Studium",
+        "article": "das",
+        "plural": "die Studien",
+        "en": "university studies; degree course",
+        "bnNote": "বিশ্ববিদ্যালয়ের পড়াশোনা",
+        "austrianNote": null
+      },
+      {
+        "de": "Abschluss",
+        "article": "der",
+        "plural": "die Abschlüsse",
+        "en": "degree; qualification",
+        "bnNote": "ডিগ্রি; শিক্ষাগত যোগ্যতা",
+        "austrianNote": null
+      },
+      {
+        "de": "Titel",
+        "article": "der",
+        "plural": "die Titel",
+        "en": "(academic) title",
+        "bnNote": "উপাধি",
+        "austrianNote": null
+      },
+      {
+        "de": "Behörde",
+        "article": "die",
+        "plural": "die Behörden",
+        "en": "public authority; government office",
+        "bnNote": "সরকারি দপ্তর",
+        "austrianNote": null
+      },
+      {
+        "de": "Formular",
+        "article": "das",
+        "plural": "die Formulare",
+        "en": "form (document)",
+        "bnNote": "ফর্ম",
+        "austrianNote": null
+      },
+      {
+        "de": "arbeiten",
+        "article": null,
+        "plural": null,
+        "en": "to work",
+        "bnNote": "কাজ করা",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Ich bin Student.",
+        "en": "I'm a student. (woman: Ich bin Studentin.)",
+        "bn": "আমি ছাত্র। (নারী হলে: Ich bin Studentin.)"
+      },
+      {
+        "de": "Ich möchte mich anmelden.",
+        "en": "I'd like to register (my address).",
+        "bn": "আমি ঠিকানা নিবন্ধন করতে চাই।"
+      },
+      {
+        "de": "Welches Formular brauche ich?",
+        "en": "Which form do I need?",
+        "bn": "কোন ফর্মটা লাগবে?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Grüß Gott! Was kann ich für Sie tun?",
+        "en": "Hello! What can I do for you?",
+        "bn": "নমস্কার! আমি আপনার জন্য কী করতে পারি?",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "part of the greeting „Grüß Gott“"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "part of the greeting „Grüß Gott“"
+          },
+          {
+            "word": "Was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "kann",
+            "en": "can",
+            "grammar": "modal verb können, ich/er form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "für",
+            "en": "for",
+            "grammar": "preposition with accusative"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "tun",
+            "en": "do",
+            "grammar": "verb, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Grüß Gott! Ich möchte mich anmelden. Ich wohne seit Montag in Wien.",
+        "en": "Hello! I'd like to register my address. I've been living in Vienna since Monday.",
+        "bn": "নমস্কার! আমি ঠিকানা নিবন্ধন করতে চাই। আমি সোমবার থেকে ভিয়েনায় থাকি।",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "part of the greeting „Grüß Gott“"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "part of the greeting „Grüß Gott“"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "möchte",
+            "en": "would like",
+            "grammar": "modal verb möchten, ich form"
+          },
+          {
+            "word": "mich",
+            "en": "myself; me",
+            "grammar": "reflexive / personal pronoun, accusative"
+          },
+          {
+            "word": "anmelden",
+            "en": "register (address)",
+            "grammar": "separable verb (sich anmelden), infinitive"
+          },
+          {
+            "word": "wohne",
+            "en": "live",
+            "grammar": "verb wohnen, ich form"
+          },
+          {
+            "word": "seit",
+            "en": "since; for",
+            "grammar": "preposition with dative"
+          },
+          {
+            "word": "Montag",
+            "article": "der",
+            "en": "Monday",
+            "grammar": "masculine noun (day)"
+          },
+          {
+            "word": "in",
+            "en": "in; into",
+            "grammar": "preposition (dative for place, accusative for direction)"
+          },
+          {
+            "word": "Wien",
+            "en": "Vienna",
+            "grammar": "city name (no article)"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Haben Sie den Meldezettel?",
+        "en": "Do you have the registration form (Meldezettel)?",
+        "bn": "আপনার কাছে কি মেলডেৎসেটেল (নিবন্ধন ফর্ম) আছে?",
+        "breakdown": [
+          {
+            "word": "Haben",
+            "en": "have",
+            "grammar": "verb haben, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "den",
+            "en": "the",
+            "grammar": "definite article, masculine accusative"
+          },
+          {
+            "word": "Meldezettel",
+            "article": "der",
+            "en": "residence registration form (Austria)",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, hier ist das Formular. Mein Vermieter hat auch unterschrieben.",
+        "en": "Yes, here is the form. My landlord has signed it too.",
+        "bn": "হ্যাঁ, এই যে ফর্ম। আমার বাড়িওয়ালাও সই করেছেন।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or demonstrative pronoun"
+          },
+          {
+            "word": "Formular",
+            "article": "das",
+            "en": "form",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "Mein",
+            "en": "my",
+            "grammar": "possessive (masculine / neuter)"
+          },
+          {
+            "word": "Vermieter",
+            "article": "der",
+            "en": "landlord",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "hat",
+            "en": "has",
+            "grammar": "verb haben, er/sie/es form"
+          },
+          {
+            "word": "auch",
+            "en": "also; too",
+            "grammar": "adverb"
+          },
+          {
+            "word": "unterschrieben",
+            "en": "signed",
+            "grammar": "past participle of unterschreiben (Perfekt)"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Danke. Sind Sie Student?",
+        "en": "Thank you. Are you a student?",
+        "bn": "ধন্যবাদ। আপনি কি ছাত্র?",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Sind",
+            "en": "are",
+            "grammar": "verb sein, wir/Sie/plural form"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "Student",
+            "article": "der",
+            "en": "student (male)",
+            "grammar": "masculine noun; no article after sein"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, ich bin Student an der TU Wien. Ich studiere Informatik.",
+        "en": "Yes, I'm a student at TU Wien. I study computer science.",
+        "bn": "হ্যাঁ, আমি টিইউ ভিয়েনার ছাত্র। আমি কম্পিউটার সায়েন্স পড়ি।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "bin",
+            "en": "am",
+            "grammar": "verb sein, ich form"
+          },
+          {
+            "word": "Student",
+            "article": "der",
+            "en": "student (male)",
+            "grammar": "masculine noun; no article after sein"
+          },
+          {
+            "word": "an",
+            "en": "at",
+            "grammar": "preposition (an der TU = at the TU)"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative; feminine dative)"
+          },
+          {
+            "word": "TU",
+            "article": "die",
+            "en": "Technical University (Technische Universität)",
+            "grammar": "abbreviation, feminine"
+          },
+          {
+            "word": "Wien",
+            "en": "Vienna",
+            "grammar": "city name (no article)"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "studiere",
+            "en": "study (at university)",
+            "grammar": "verb studieren, ich form"
+          },
+          {
+            "word": "Informatik",
+            "article": "die",
+            "en": "computer science",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Gut. Hier ist Ihre Meldebestätigung.",
+        "en": "Good. Here is your registration confirmation.",
+        "bn": "ঠিক আছে। এই যে আপনার নিবন্ধনের নিশ্চিতকরণ।",
+        "breakdown": [
+          {
+            "word": "Gut",
+            "en": "good; well",
+            "grammar": "adjective / adverb"
+          },
+          {
+            "word": "Hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "Ihre",
+            "en": "your (formal)",
+            "grammar": "possessive, feminine"
+          },
+          {
+            "word": "Meldebestätigung",
+            "article": "die",
+            "en": "registration confirmation",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Vielen Dank! Auf Wiedersehen!",
+        "en": "Thank you very much! Goodbye!",
+        "bn": "অনেক ধন্যবাদ! আবার দেখা হবে!",
+        "breakdown": [
+          {
+            "word": "Vielen",
+            "en": "many (vielen Dank = thank you very much)",
+            "grammar": "fixed phrase"
+          },
+          {
+            "word": "Dank",
+            "article": "der",
+            "en": "thanks",
+            "grammar": "noun in „Vielen Dank“"
+          },
+          {
+            "word": "Auf",
+            "en": "on; open (aufmachen); Auf Wiedersehen = goodbye",
+            "grammar": "preposition / separable prefix"
+          },
+          {
+            "word": "Wiedersehen",
+            "en": "goodbye (Auf Wiedersehen)",
+            "grammar": "fixed farewell"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Berufe ohne Artikel: Ich bin Student / Ich bin Ärztin",
+        "en": "After „sein“, professions and roles take no article: „Ich bin Student.“, „Sie ist Ärztin.“ (not „ein Student“ / „eine Ärztin“). Women use the feminine form with -in: Studentin, Ärztin.",
+        "example": "Ich bin Studentin. Mein Bruder ist Arzt.",
+        "bnExplanation": "„sein“-এর পরে পেশার আগে কোনো article বসে না: „Ich bin Student“ বলুন, „ein Student“ নয়। নারীদের জন্য -in যোগ হয়: Studentin, Ärztin।"
+      },
+      {
+        "point": "Titel-Kultur in Österreich",
+        "en": "Academic titles are used a lot in Austria, e.g. in letters and on door signs: Mag. (Magister/Magistra), DI (Diplomingenieur/in), BSc/MSc (Bachelor/Master of Science), Dr. (doctorate). Which title applies depends on the degree; if in doubt, ask the institution.",
+        "example": "Welcher Titel gilt, hängt vom Abschluss ab; im Zweifel bei der Institution nachfragen.",
+        "bnExplanation": "অস্ট্রিয়ায় একাডেমিক উপাধি (Mag., DI, BSc/MSc, Dr.) অনেক ব্যবহার হয়। কোন উপাধি প্রযোজ্য তা ডিগ্রির ওপর নির্ভর করে; সন্দেহ থাকলে প্রতিষ্ঠানকে জিজ্ঞেস করুন।"
+      },
+      {
+        "point": "Meldezettel: den Wohnsitz anmelden",
+        "en": "When you move into a new address in Austria, you register it with a Meldezettel at the registration office; the landlord (accommodation provider) signs the form. This must be done within three days of moving in.",
+        "example": "Ich möchte mich anmelden. Hier ist mein Meldezettel.",
+        "bnExplanation": "অস্ট্রিয়ায় নতুন ঠিকানায় উঠলে Meldezettel দিয়ে ঠিকানা নিবন্ধন করতে হয়; বাড়িওয়ালা ফর্মে সই করেন। উঠার তিন দিনের মধ্যে এটা করতে হয়।",
+        "needsReview": true,
+        "reviewNote": "Confirm the current registration deadline (three days after moving in) and that the accommodation provider signs the Meldezettel."
+      }
+    ],
     "practice": {
       "warmupFromDay": 25,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "Which sentence is correct for a woman who is a doctor?",
+          "options": [
+            "Ich bin Ärztin.",
+            "Ich Ärztin bin.",
+            "Ich ist Ärztin."
+          ],
+          "answer": 0,
+          "explanation": "After „sein“ the profession has no article (not „eine Ärztin“), and women use the feminine form „Ärztin“."
+        },
+        {
+          "question": "You introduce yourself at the university. Which sentence is correct?",
+          "options": [
+            "Ich bin Student.",
+            "Ich bin den Student.",
+            "Ich habe Student."
+          ],
+          "answer": 0,
+          "explanation": "„Ich bin Student.“ – no article after „sein“ (not „ein Student“)."
+        },
+        {
+          "question": "What do you need to register your new address in Austria?",
+          "options": [
+            "den Meldezettel",
+            "die E-Card",
+            "das Rezept"
+          ],
+          "answer": 0,
+          "explanation": "The Meldezettel is the form for registering your address."
+        },
+        {
+          "question": "On a letter you see „Mag. Eva Huber“. What is „Mag.“?",
+          "options": [
+            "an academic title (Magister/Magistra)",
+            "a street name",
+            "a company type"
+          ],
+          "answer": 0,
+          "explanation": "„Mag.“ is the academic title Magister / Magistra."
+        },
+        {
+          "question": "Which statement about Austrian academic titles is right?",
+          "options": [
+            "The correct title depends on the degree.",
+            "Everyone with a university degree is „Dr.“.",
+            "„DI“ is the title for medical doctors."
+          ],
+          "answer": 0,
+          "explanation": "Mag., DI, BSc/MSc and Dr. depend on the degree; if in doubt, ask the institution."
+        },
+        {
+          "question": "Complete: Ich ___ Informatik an der TU Wien.",
+          "options": [
+            "studiere",
+            "studierst",
+            "studieren"
+          ],
+          "answer": 0,
+          "explanation": "ich studiere – the ich form ends in -e."
+        },
+        {
+          "question": "Which word means “public authority / government office”?",
+          "options": [
+            "die Behörde",
+            "das Studium",
+            "der Abschluss"
+          ],
+          "answer": 0,
+          "explanation": "„die Behörde“ = public authority."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Meldezettel",
+          "article": "der"
+        },
+        {
+          "noun": "Studium",
+          "article": "das"
+        },
+        {
+          "noun": "Abschluss",
+          "article": "der"
+        },
+        {
+          "noun": "Behörde",
+          "article": "die"
+        },
+        {
+          "noun": "Formular",
+          "article": "das"
+        },
+        {
+          "noun": "Titel",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "bin",
+            "Student"
+          ],
+          "answer": "Ich bin Student."
+        },
+        {
+          "words": [
+            "Sie",
+            "ist",
+            "Ärztin"
+          ],
+          "answer": "Sie ist Ärztin."
+        },
+        {
+          "words": [
+            "Ich",
+            "möchte",
+            "mich",
+            "anmelden"
+          ],
+          "answer": "Ich möchte mich anmelden."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate (you are a woman): I am a student.",
+          "promptBn": "অনুবাদ করুন (আপনি নারী): আমি ছাত্রী।",
+          "answer": "Ich bin Studentin.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate (you are a man): I am a doctor.",
+          "promptBn": "অনুবাদ করুন (আপনি পুরুষ): আমি ডাক্তার।",
+          "answer": "Ich bin Arzt.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Fill in the blank: Ich möchte mich ___. (register)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Ich möchte mich ___. (নিবন্ধন করতে)",
+          "answer": "anmelden",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: form (document)",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: ফর্ম",
+          "answer": "das Formular",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: degree / qualification",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: ডিগ্রি",
+          "answer": "der Abschluss",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Ich bin Student an der TU Wien.",
+        "Ich möchte mich anmelden."
+      ]
     },
     "review": false
   },
@@ -12471,17 +15702,665 @@ window.AustriaA1Days = [
       "Phone calls",
       "Formal and informal email conventions"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "E-Mail",
+        "article": "die",
+        "plural": "die E-Mails",
+        "en": "email",
+        "bnNote": "ইমেইল",
+        "austrianNote": "Standard: „die E-Mail“. In Austria „das E-Mail“ is also common."
+      },
+      {
+        "de": "Telefon",
+        "article": "das",
+        "plural": "die Telefone",
+        "en": "telephone",
+        "bnNote": "টেলিফোন",
+        "austrianNote": null
+      },
+      {
+        "de": "Anruf",
+        "article": "der",
+        "plural": "die Anrufe",
+        "en": "phone call",
+        "bnNote": "ফোন কল",
+        "austrianNote": null
+      },
+      {
+        "de": "Nummer",
+        "article": "die",
+        "plural": "die Nummern",
+        "en": "number",
+        "bnNote": "নম্বর",
+        "austrianNote": null
+      },
+      {
+        "de": "Betreff",
+        "article": "der",
+        "plural": "die Betreffe",
+        "en": "subject (of an email)",
+        "bnNote": "ইমেইলের বিষয়",
+        "austrianNote": null
+      },
+      {
+        "de": "Nachricht",
+        "article": "die",
+        "plural": "die Nachrichten",
+        "en": "message",
+        "bnNote": "বার্তা; মেসেজ",
+        "austrianNote": null
+      },
+      {
+        "de": "anrufen",
+        "article": null,
+        "plural": null,
+        "en": "to call (on the phone); separable: Ich rufe … an.",
+        "bnNote": "ফোন করা",
+        "austrianNote": null
+      },
+      {
+        "de": "zurückrufen",
+        "article": null,
+        "plural": null,
+        "en": "to call back; separable: Er ruft … zurück.",
+        "bnNote": "ফিরতি ফোন করা",
+        "austrianNote": null
+      },
+      {
+        "de": "schreiben",
+        "article": null,
+        "plural": null,
+        "en": "to write",
+        "bnNote": "লেখা",
+        "austrianNote": null
+      },
+      {
+        "de": "erreichen",
+        "article": null,
+        "plural": null,
+        "en": "to reach (someone by phone)",
+        "bnNote": "কারও সাথে যোগাযোগ করতে পারা",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Sehr geehrte Damen und Herren, …",
+        "en": "Dear Sir or Madam, … (formal email opening)",
+        "bn": "সম্মানিত মহোদয়/মহোদয়া, … (আনুষ্ঠানিক ইমেইলের শুরু)"
+      },
+      {
+        "de": "Mit freundlichen Grüßen",
+        "en": "Kind regards (formal email closing)",
+        "bn": "শুভেচ্ছান্তে (আনুষ্ঠানিক ইমেইলের শেষে)"
+      },
+      {
+        "de": "Liebe Grüße",
+        "en": "Best wishes (informal email closing)",
+        "bn": "অনেক শুভেচ্ছা (অনানুষ্ঠানিক ইমেইলের শেষে)"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Sprachschule Linz, Huber, guten Tag.",
+        "en": "Linz language school, Huber speaking, good day.",
+        "bn": "লিনৎস ভাষা স্কুল, হুবার বলছি, শুভদিন।",
+        "breakdown": [
+          {
+            "word": "Sprachschule",
+            "article": "die",
+            "en": "language school",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Linz",
+            "en": "Linz",
+            "grammar": "city name (no article)"
+          },
+          {
+            "word": "Huber",
+            "en": "Huber",
+            "grammar": "family name"
+          },
+          {
+            "word": "guten",
+            "en": "good",
+            "grammar": "adjective in the greeting „Guten Tag“"
+          },
+          {
+            "word": "Tag",
+            "article": "der",
+            "en": "day",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Guten Tag! Hier spricht Nadia Rahman. Ich möchte Herrn Berger sprechen.",
+        "en": "Good day! This is Nadia Rahman. I'd like to speak to Mr Berger.",
+        "bn": "শুভদিন! আমি নাদিয়া রহমান বলছি। আমি মিস্টার বার্গারের সাথে কথা বলতে চাই।",
+        "breakdown": [
+          {
+            "word": "Guten",
+            "en": "good",
+            "grammar": "adjective in the greeting „Guten Tag“"
+          },
+          {
+            "word": "Tag",
+            "article": "der",
+            "en": "day",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "spricht",
+            "en": "speaks (Hier spricht … = This is …)",
+            "grammar": "verb sprechen, er form"
+          },
+          {
+            "word": "Nadia",
+            "en": "Nadia",
+            "grammar": "first name"
+          },
+          {
+            "word": "Rahman",
+            "en": "Rahman",
+            "grammar": "family name"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "möchte",
+            "en": "would like",
+            "grammar": "modal verb möchten, ich form"
+          },
+          {
+            "word": "Herrn",
+            "article": "der",
+            "en": "Mr",
+            "grammar": "masculine noun Herr, accusative form"
+          },
+          {
+            "word": "Berger",
+            "en": "Berger",
+            "grammar": "family name"
+          },
+          {
+            "word": "sprechen",
+            "en": "speak",
+            "grammar": "verb, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Herr Berger ist leider nicht da. Kann er Sie zurückrufen?",
+        "en": "Unfortunately Mr Berger isn't here. Can he call you back?",
+        "bn": "দুঃখিত, মিস্টার বার্গার এখন নেই। উনি কি আপনাকে পরে ফোন করতে পারেন?",
+        "breakdown": [
+          {
+            "word": "Herr",
+            "article": "der",
+            "en": "Mr",
+            "grammar": "masculine noun, used as a title"
+          },
+          {
+            "word": "Berger",
+            "en": "Berger",
+            "grammar": "family name"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "leider",
+            "en": "unfortunately",
+            "grammar": "adverb"
+          },
+          {
+            "word": "nicht",
+            "en": "not",
+            "grammar": "negation"
+          },
+          {
+            "word": "da",
+            "en": "there; here (present)",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Kann",
+            "en": "can",
+            "grammar": "modal verb können, ich/er form"
+          },
+          {
+            "word": "er",
+            "en": "he",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "zurückrufen",
+            "en": "call back",
+            "grammar": "separable verb, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, gern. Ich schicke meine Nummer per E-Mail.",
+        "en": "Yes, please. I'll send my number by email.",
+        "bn": "হ্যাঁ, অবশ্যই। আমি আমার নম্বর ইমেইলে পাঠিয়ে দেব।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "gern",
+            "en": "gladly",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "schicke",
+            "en": "send",
+            "grammar": "verb schicken, ich form"
+          },
+          {
+            "word": "meine",
+            "en": "my",
+            "grammar": "possessive (feminine / plural)"
+          },
+          {
+            "word": "Nummer",
+            "article": "die",
+            "en": "number",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "per",
+            "en": "by (per E-Mail)",
+            "grammar": "preposition"
+          },
+          {
+            "word": "E-Mail",
+            "article": "die",
+            "en": "email",
+            "grammar": "feminine noun (Austria also: das E-Mail)"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Gut. Wie schreibt man Ihren Namen, bitte?",
+        "en": "Good. How do you spell your name, please?",
+        "bn": "আচ্ছা। আপনার নামের বানান কী, বলবেন?",
+        "breakdown": [
+          {
+            "word": "Gut",
+            "en": "good; well",
+            "grammar": "adjective / adverb"
+          },
+          {
+            "word": "Wie",
+            "en": "how",
+            "grammar": "question word"
+          },
+          {
+            "word": "schreibt",
+            "en": "writes; spells",
+            "grammar": "verb schreiben, er/man form"
+          },
+          {
+            "word": "man",
+            "en": "one; you (general)",
+            "grammar": "indefinite pronoun"
+          },
+          {
+            "word": "Ihren",
+            "en": "your (formal)",
+            "grammar": "possessive, masculine accusative"
+          },
+          {
+            "word": "Namen",
+            "article": "der",
+            "en": "name",
+            "grammar": "masculine noun Name, accusative form"
+          },
+          {
+            "word": "bitte",
+            "en": "please",
+            "grammar": "politeness word"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "R-A-H-M-A-N. Und mein Vorname ist Nadia.",
+        "en": "R-A-H-M-A-N. And my first name is Nadia.",
+        "bn": "আর-এ-এইচ-এম-এ-এন। আর আমার নামের প্রথম অংশ নাদিয়া।",
+        "breakdown": [
+          {
+            "word": "R-A-H-M-A-N",
+            "en": "R-A-H-M-A-N (spelling the name)",
+            "grammar": "name spelled letter by letter"
+          },
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "mein",
+            "en": "my",
+            "grammar": "possessive (masculine / neuter)"
+          },
+          {
+            "word": "Vorname",
+            "article": "der",
+            "en": "first name",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "Nadia",
+            "en": "Nadia",
+            "grammar": "first name"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Perfekt. Herr Berger ruft Sie heute Nachmittag zurück.",
+        "en": "Perfect. Mr Berger will call you back this afternoon.",
+        "bn": "ঠিক আছে। মিস্টার বার্গার আজ বিকেলে আপনাকে ফোন করবেন।",
+        "breakdown": [
+          {
+            "word": "Perfekt",
+            "en": "perfect",
+            "grammar": "adjective"
+          },
+          {
+            "word": "Herr",
+            "article": "der",
+            "en": "Mr",
+            "grammar": "masculine noun, used as a title"
+          },
+          {
+            "word": "Berger",
+            "en": "Berger",
+            "grammar": "family name"
+          },
+          {
+            "word": "ruft",
+            "en": "calls",
+            "grammar": "verb rufen, er form (ruft … zurück)"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "heute",
+            "en": "today",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "Nachmittag",
+            "article": "der",
+            "en": "afternoon",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "zurück",
+            "en": "back (zurückrufen)",
+            "grammar": "separable prefix"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Vielen Dank! Auf Wiederhören!",
+        "en": "Thank you very much! Goodbye! (on the phone)",
+        "bn": "অনেক ধন্যবাদ! বিদায়! (ফোনে)",
+        "breakdown": [
+          {
+            "word": "Vielen",
+            "en": "many (vielen Dank = thank you very much)",
+            "grammar": "fixed phrase"
+          },
+          {
+            "word": "Dank",
+            "article": "der",
+            "en": "thanks",
+            "grammar": "noun in „Vielen Dank“"
+          },
+          {
+            "word": "Auf",
+            "en": "on; open (aufmachen); Auf Wiedersehen = goodbye",
+            "grammar": "preposition / separable prefix"
+          },
+          {
+            "word": "Wiederhören",
+            "en": "goodbye on the phone (Auf Wiederhören)",
+            "grammar": "fixed farewell on the phone"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Formelle E-Mail",
+        "en": "Formal email: start with „Sehr geehrte Damen und Herren,“ (or „Sehr geehrte Frau …, / Sehr geehrter Herr …,“) and end with „Mit freundlichen Grüßen“. After the opening comma, the next line starts with a small letter. The closing has no comma: write your name on the next line (shown here as „/“).",
+        "example": "Sehr geehrte Damen und Herren, ich habe eine Frage zum Deutschkurs. Mit freundlichen Grüßen / Nadia Rahman",
+        "bnExplanation": "আনুষ্ঠানিক ইমেইল „Sehr geehrte Damen und Herren,“ দিয়ে শুরু করুন, আর „Mit freundlichen Grüßen“ দিয়ে শেষ করুন।"
+      },
+      {
+        "point": "Informelle E-Mail",
+        "en": "Informal email to friends: start with „Hallo …,“ and end with „Liebe Grüße“ (no comma; your name goes on the next line, shown here as „/“).",
+        "example": "Hallo Paul, wie geht es dir? Liebe Grüße / Nadia",
+        "bnExplanation": "বন্ধুদের ইমেইল „Hallo …,“ দিয়ে শুরু করুন আর „Liebe Grüße“ দিয়ে শেষ করুন।"
+      },
+      {
+        "point": "die E-Mail / das E-Mail",
+        "en": "The standard form is „die E-Mail“. In Austria „das E-Mail“ is also common.",
+        "example": "Ich schreibe eine E-Mail. (In Österreich auch: ein E-Mail.)",
+        "bnExplanation": "সাধারণ রূপ „die E-Mail“; অস্ট্রিয়ায় „das E-Mail“ও প্রচলিত।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 26,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "You write to the Magistrat and don't know the person's name. How do you start?",
+          "options": [
+            "Sehr geehrte Damen und Herren,",
+            "Hallo Leute,",
+            "Liebe Grüße,"
+          ],
+          "answer": 0,
+          "explanation": "A formal email with an unknown reader starts with „Sehr geehrte Damen und Herren,“."
+        },
+        {
+          "question": "How do you end a formal email?",
+          "options": [
+            "Mit freundlichen Grüßen",
+            "Liebe Grüße",
+            "Servus"
+          ],
+          "answer": 0,
+          "explanation": "Formal closing: „Mit freundlichen Grüßen“."
+        },
+        {
+          "question": "How do you end an email to a friend?",
+          "options": [
+            "Liebe Grüße",
+            "Mit freundlichen Grüßen",
+            "Sehr geehrte Damen und Herren"
+          ],
+          "answer": 0,
+          "explanation": "Informal closing: „Liebe Grüße“."
+        },
+        {
+          "question": "Which article is the standard default for „E-Mail“?",
+          "options": [
+            "die E-Mail",
+            "der E-Mail",
+            "den E-Mail"
+          ],
+          "answer": 0,
+          "explanation": "Standard: die E-Mail. In Austria „das E-Mail“ is also used."
+        },
+        {
+          "question": "On the phone: „Kann er Sie zurückrufen?“ means …",
+          "options": [
+            "Can he call you back?",
+            "Can he write to you?",
+            "Can he visit you?"
+          ],
+          "answer": 0,
+          "explanation": "„zurückrufen“ = to call back."
+        },
+        {
+          "question": "How do you say goodbye at the end of a phone call?",
+          "options": [
+            "Auf Wiederhören!",
+            "Gute Besserung!",
+            "Grüß Gott!"
+          ],
+          "answer": 0,
+          "explanation": "„Auf Wiederhören!“ is the goodbye for phone calls (hören = hear)."
+        },
+        {
+          "question": "Complete: Ich ___ Herrn Berger morgen an.",
+          "options": [
+            "rufe",
+            "rufen",
+            "ruft"
+          ],
+          "answer": 0,
+          "explanation": "anrufen is separable: Ich rufe … an."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "E-Mail",
+          "article": "die"
+        },
+        {
+          "noun": "Telefon",
+          "article": "das"
+        },
+        {
+          "noun": "Anruf",
+          "article": "der"
+        },
+        {
+          "noun": "Nummer",
+          "article": "die"
+        },
+        {
+          "noun": "Nachricht",
+          "article": "die"
+        },
+        {
+          "noun": "Betreff",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "rufe",
+            "morgen",
+            "an"
+          ],
+          "answer": "Ich rufe morgen an."
+        },
+        {
+          "words": [
+            "Kann",
+            "er",
+            "Sie",
+            "zurückrufen"
+          ],
+          "answer": "Kann er Sie zurückrufen?"
+        },
+        {
+          "words": [
+            "Ich",
+            "schreibe",
+            "eine",
+            "E-Mail"
+          ],
+          "answer": "Ich schreibe eine E-Mail."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Write the formal email opening (Dear Sir or Madam):",
+          "promptBn": "আনুষ্ঠানিক ইমেইলের শুরু লিখুন (সম্মানিত মহোদয়/মহোদয়া):",
+          "answer": "Sehr geehrte Damen und Herren,",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the formal email closing (Kind regards):",
+          "promptBn": "আনুষ্ঠানিক ইমেইলের শেষ অংশ লিখুন (শুভেচ্ছান্তে):",
+          "answer": "Mit freundlichen Grüßen",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the informal email closing (Best wishes):",
+          "promptBn": "অনানুষ্ঠানিক ইমেইলের শেষ অংশ লিখুন (অনেক শুভেচ্ছা):",
+          "answer": "Liebe Grüße",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: I am writing an email.",
+          "promptBn": "অনুবাদ করুন: আমি একটা ইমেইল লিখছি।",
+          "answer": "Ich schreibe eine E-Mail.",
+          "acceptable": [
+            "Ich schreibe ein E-Mail."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Ich ___ Sie morgen an. (call)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Ich ___ Sie morgen an. (ফোন করব)",
+          "answer": "rufe",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Guten Tag! Hier spricht Nadia Rahman.",
+        "Kann er mich zurückrufen?"
+      ]
     },
     "review": false
   },
@@ -12494,17 +16373,703 @@ window.AustriaA1Days = [
       "Feelings and apologies",
       "Polite expressions and context"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Entschuldigung",
+        "article": "die",
+        "plural": "die Entschuldigungen",
+        "en": "apology; Sorry! / Excuse me!",
+        "bnNote": "ক্ষমা প্রার্থনা; দুঃখিত! / মাফ করবেন!",
+        "austrianNote": null
+      },
+      {
+        "de": "Gefühl",
+        "article": "das",
+        "plural": "die Gefühle",
+        "en": "feeling",
+        "bnNote": "অনুভূতি",
+        "austrianNote": null
+      },
+      {
+        "de": "Angst",
+        "article": "die",
+        "plural": "die Ängste",
+        "en": "fear",
+        "bnNote": "ভয়",
+        "austrianNote": null
+      },
+      {
+        "de": "Freude",
+        "article": "die",
+        "plural": "die Freuden",
+        "en": "joy",
+        "bnNote": "আনন্দ",
+        "austrianNote": null
+      },
+      {
+        "de": "Verspätung",
+        "article": "die",
+        "plural": "die Verspätungen",
+        "en": "delay; lateness",
+        "bnNote": "দেরি",
+        "austrianNote": null
+      },
+      {
+        "de": "froh",
+        "article": null,
+        "plural": null,
+        "en": "glad",
+        "bnNote": "খুশি",
+        "austrianNote": null
+      },
+      {
+        "de": "traurig",
+        "article": null,
+        "plural": null,
+        "en": "sad",
+        "bnNote": "দুঃখিত; মন খারাপ",
+        "austrianNote": null
+      },
+      {
+        "de": "müde",
+        "article": null,
+        "plural": null,
+        "en": "tired",
+        "bnNote": "ক্লান্ত",
+        "austrianNote": null
+      },
+      {
+        "de": "nervös",
+        "article": null,
+        "plural": null,
+        "en": "nervous",
+        "bnNote": "নার্ভাস; উদ্বিগ্ন",
+        "austrianNote": null
+      },
+      {
+        "de": "sich entschuldigen",
+        "article": null,
+        "plural": null,
+        "en": "to apologise",
+        "bnNote": "ক্ষমা চাওয়া",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Es tut mir leid.",
+        "en": "I'm sorry.",
+        "bn": "আমি দুঃখিত।"
+      },
+      {
+        "de": "Entschuldigung, ich bin zu spät.",
+        "en": "Sorry, I'm late.",
+        "bn": "দুঃখিত, আমার দেরি হয়ে গেছে।"
+      },
+      {
+        "de": "Kein Problem!",
+        "en": "No problem!",
+        "bn": "কোনো সমস্যা নেই!"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Entschuldigung, ich bin zu spät! Die Bim hatte Verspätung.",
+        "en": "Sorry, I'm late! The tram was delayed.",
+        "bn": "দুঃখিত, আমার দেরি হয়ে গেছে! ট্রাম দেরিতে এসেছে।",
+        "breakdown": [
+          {
+            "word": "Entschuldigung",
+            "article": "die",
+            "en": "sorry; excuse me",
+            "grammar": "feminine noun, used as an apology"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "bin",
+            "en": "am",
+            "grammar": "verb sein, ich form"
+          },
+          {
+            "word": "zu",
+            "en": "to; at (zu Hause); too (zu spät)",
+            "grammar": "preposition (dative) / adverb"
+          },
+          {
+            "word": "spät",
+            "en": "late",
+            "grammar": "adjective (zu spät = too late)"
+          },
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine / plural)"
+          },
+          {
+            "word": "Bim",
+            "article": "die",
+            "en": "tram (Vienna, colloquial)",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "hatte",
+            "en": "had",
+            "grammar": "verb haben, past (Präteritum)"
+          },
+          {
+            "word": "Verspätung",
+            "article": "die",
+            "en": "delay",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Kein Problem, Herr Alam. Wie geht es Ihnen?",
+        "en": "No problem, Mr Alam. How are you?",
+        "bn": "কোনো সমস্যা নেই, মিস্টার আলম। আপনি কেমন আছেন?",
+        "breakdown": [
+          {
+            "word": "Kein",
+            "en": "no; not a",
+            "grammar": "negative article"
+          },
+          {
+            "word": "Problem",
+            "article": "das",
+            "en": "problem",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "Herr",
+            "article": "der",
+            "en": "Mr",
+            "grammar": "masculine noun, used as a title"
+          },
+          {
+            "word": "Alam",
+            "en": "Alam",
+            "grammar": "family name"
+          },
+          {
+            "word": "Wie",
+            "en": "how",
+            "grammar": "question word"
+          },
+          {
+            "word": "geht",
+            "en": "goes (Wie geht es …? = How are you?)",
+            "grammar": "verb gehen, es form"
+          },
+          {
+            "word": "es",
+            "en": "it; there (es gibt)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "Ihnen",
+            "en": "(to) you (formal)",
+            "grammar": "personal pronoun, dative"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ehrlich gesagt bin ich ein bisschen nervös. Heute ist der Test.",
+        "en": "To be honest, I'm a bit nervous. The test is today.",
+        "bn": "সত্যি বলতে, আমি একটু নার্ভাস। আজ পরীক্ষা।",
+        "breakdown": [
+          {
+            "word": "Ehrlich",
+            "en": "honest(ly)",
+            "grammar": "adjective / adverb"
+          },
+          {
+            "word": "gesagt",
+            "en": "said (ehrlich gesagt = to be honest)",
+            "grammar": "past participle in a fixed phrase"
+          },
+          {
+            "word": "bin",
+            "en": "am",
+            "grammar": "verb sein, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "ein",
+            "en": "a",
+            "grammar": "indefinite article (masculine / neuter)"
+          },
+          {
+            "word": "bisschen",
+            "en": "bit (ein bisschen = a little)",
+            "grammar": "fixed phrase"
+          },
+          {
+            "word": "nervös",
+            "en": "nervous",
+            "grammar": "adjective"
+          },
+          {
+            "word": "Heute",
+            "en": "today",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative; feminine dative)"
+          },
+          {
+            "word": "Test",
+            "article": "der",
+            "en": "test",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Das verstehe ich. Aber Sie lernen sehr gut!",
+        "en": "I understand. But you are learning very well!",
+        "bn": "বুঝতে পারছি। কিন্তু আপনি খুব ভালো শিখছেন!",
+        "breakdown": [
+          {
+            "word": "Das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or demonstrative pronoun"
+          },
+          {
+            "word": "verstehe",
+            "en": "understand",
+            "grammar": "verb verstehen, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "Aber",
+            "en": "but",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "lernen",
+            "en": "learn",
+            "grammar": "verb, Sie form"
+          },
+          {
+            "word": "sehr",
+            "en": "very",
+            "grammar": "adverb"
+          },
+          {
+            "word": "gut",
+            "en": "good; well",
+            "grammar": "adjective / adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Danke, das freut mich sehr.",
+        "en": "Thank you, I'm very glad to hear that.",
+        "bn": "ধন্যবাদ, শুনে খুব ভালো লাগল।",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or demonstrative pronoun"
+          },
+          {
+            "word": "freut",
+            "en": "pleases (das freut mich = I'm glad)",
+            "grammar": "verb freuen, es form"
+          },
+          {
+            "word": "mich",
+            "en": "myself; me",
+            "grammar": "reflexive / personal pronoun, accusative"
+          },
+          {
+            "word": "sehr",
+            "en": "very",
+            "grammar": "adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Nach dem Test sind Sie sicher froh.",
+        "en": "After the test you'll surely be glad.",
+        "bn": "পরীক্ষার পরে নিশ্চয়ই আপনি খুশি হবেন।",
+        "breakdown": [
+          {
+            "word": "Nach",
+            "en": "after",
+            "grammar": "preposition with dative"
+          },
+          {
+            "word": "dem",
+            "en": "the",
+            "grammar": "definite article, masculine/neuter dative"
+          },
+          {
+            "word": "Test",
+            "article": "der",
+            "en": "test",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "sind",
+            "en": "are",
+            "grammar": "verb sein, wir/Sie/plural form"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "sicher",
+            "en": "surely; certainly",
+            "grammar": "adverb"
+          },
+          {
+            "word": "froh",
+            "en": "glad",
+            "grammar": "adjective"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja! Und es tut mir leid, ich habe meine Hausaufgabe vergessen.",
+        "en": "Yes! And I'm sorry, I forgot my homework.",
+        "bn": "হ্যাঁ! আর দুঃখিত, আমি আমার বাড়ির কাজ আনতে ভুলে গেছি।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "es",
+            "en": "it; there (es gibt)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "tut",
+            "en": "does; tut weh = hurts",
+            "grammar": "verb tun, er/sie/es form"
+          },
+          {
+            "word": "mir",
+            "en": "(to) me",
+            "grammar": "personal pronoun, dative"
+          },
+          {
+            "word": "leid",
+            "en": "sorry (es tut mir leid)",
+            "grammar": "fixed phrase „es tut mir leid“"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "habe",
+            "en": "have",
+            "grammar": "verb haben, ich form"
+          },
+          {
+            "word": "meine",
+            "en": "my",
+            "grammar": "possessive (feminine / plural)"
+          },
+          {
+            "word": "Hausaufgabe",
+            "article": "die",
+            "en": "homework",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "vergessen",
+            "en": "forgotten",
+            "grammar": "past participle of vergessen (Perfekt)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Das ist nicht schlimm. Bringen Sie sie bitte morgen mit.",
+        "en": "That's not a problem. Please bring it tomorrow.",
+        "bn": "এটা কোনো ব্যাপার না। দয়া করে কাল নিয়ে আসবেন।",
+        "breakdown": [
+          {
+            "word": "Das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or demonstrative pronoun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "nicht",
+            "en": "not",
+            "grammar": "negation"
+          },
+          {
+            "word": "schlimm",
+            "en": "bad; serious",
+            "grammar": "adjective"
+          },
+          {
+            "word": "Bringen",
+            "en": "bring (mitbringen = bring along)",
+            "grammar": "separable verb mitbringen, Sie imperative"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "bitte",
+            "en": "please",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "morgen",
+            "en": "tomorrow",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "mit",
+            "en": "with; along (mitbringen)",
+            "grammar": "separable prefix here (mitbringen)"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Entschuldigung! vs. Es tut mir leid.",
+        "en": "„Entschuldigung!“ is for small things: excuse me, sorry for bumping into you, getting someone's attention. „Es tut mir leid.“ expresses real regret or sympathy.",
+        "example": "Entschuldigung, wo ist der Bahnhof? – Es tut mir leid, das weiß ich nicht.",
+        "bnExplanation": "ছোটখাটো ব্যাপারে বা কারও মনোযোগ পেতে „Entschuldigung!“ বলুন; সত্যিকারের দুঃখ বা সহানুভূতি জানাতে „Es tut mir leid.“"
+      },
+      {
+        "point": "Gefühle: sein + Adjektiv",
+        "en": "Describe feelings with „sein“ + adjective. The adjective does not change.",
+        "example": "Ich bin heute sehr müde. Bist du nervös?",
+        "bnExplanation": "অনুভূতি বলতে „sein“ + বিশেষণ ব্যবহার করুন: „Ich bin müde“। বিশেষণের রূপ বদলায় না।"
+      },
+      {
+        "point": "„Habe die Ehre!“",
+        "en": "„Habe die Ehre!“ is a traditional, very polite Austrian greeting or farewell, heard mostly from older people or used jokingly. Recognise it, but use „Grüß Gott“ or „Guten Tag“ yourself.",
+        "example": "Habe die Ehre, Herr Doktor!",
+        "bnExplanation": "„Habe die Ehre!“ একটা পুরনো ধাঁচের, খুব ভদ্র অস্ট্রিয়ান অভিবাদন; মূলত বয়স্করা বলেন বা মজা করে বলা হয়। চিনে রাখুন, তবে নিজে „Grüß Gott“ বা „Guten Tag“ বলুন।",
+        "needsReview": true,
+        "reviewNote": "Verify the usage description of „Habe die Ehre“ (who uses it, greeting and/or farewell, tone)."
+      }
+    ],
     "practice": {
       "warmupFromDay": 27,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "You bump into someone in the U-Bahn. What do you say?",
+          "options": [
+            "Entschuldigung!",
+            "Gute Besserung!",
+            "Liebe Grüße!"
+          ],
+          "answer": 0,
+          "explanation": "For small things like bumping into someone: „Entschuldigung!“"
+        },
+        {
+          "question": "A friend tells you that her grandmother is ill. What do you say?",
+          "options": [
+            "Das tut mir leid.",
+            "Kein Problem!",
+            "Super!"
+          ],
+          "answer": 0,
+          "explanation": "„Das tut mir leid.“ expresses sympathy."
+        },
+        {
+          "question": "You arrive late to your German class. What fits?",
+          "options": [
+            "Entschuldigung, ich bin zu spät.",
+            "Gute Besserung, ich bin zu spät.",
+            "Mit freundlichen Grüßen, ich bin zu spät."
+          ],
+          "answer": 0,
+          "explanation": "„Entschuldigung, ich bin zu spät.“ = Sorry, I'm late."
+        },
+        {
+          "question": "Which word means “tired”?",
+          "options": [
+            "müde",
+            "froh",
+            "traurig"
+          ],
+          "answer": 0,
+          "explanation": "„müde“ = tired. „froh“ = glad, „traurig“ = sad."
+        },
+        {
+          "question": "Someone apologises to you for a small thing. A friendly reply is:",
+          "options": [
+            "Kein Problem!",
+            "Es tut mir leid!",
+            "Auf Wiederhören!"
+          ],
+          "answer": 0,
+          "explanation": "„Kein Problem!“ = No problem!"
+        },
+        {
+          "question": "„Habe die Ehre!“ is …",
+          "options": [
+            "a traditional, very polite Austrian greeting",
+            "a way to order coffee",
+            "an emergency phrase"
+          ],
+          "answer": 0,
+          "explanation": "„Habe die Ehre!“ is a traditional, very polite Austrian greeting or farewell.",
+          "needsReview": true,
+          "reviewNote": "Same usage question as the Day 28 micro-grammar note on „Habe die Ehre“."
+        },
+        {
+          "question": "Complete: Ich ___ heute sehr froh.",
+          "options": [
+            "bin",
+            "habe",
+            "ist"
+          ],
+          "answer": 0,
+          "explanation": "Feelings use „sein“: ich bin froh."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Entschuldigung",
+          "article": "die"
+        },
+        {
+          "noun": "Gefühl",
+          "article": "das"
+        },
+        {
+          "noun": "Angst",
+          "article": "die"
+        },
+        {
+          "noun": "Verspätung",
+          "article": "die"
+        },
+        {
+          "noun": "Freude",
+          "article": "die"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Es",
+            "tut",
+            "mir",
+            "leid"
+          ],
+          "answer": "Es tut mir leid."
+        },
+        {
+          "words": [
+            "Ich",
+            "bin",
+            "heute",
+            "sehr",
+            "müde"
+          ],
+          "answer": "Ich bin heute sehr müde."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: I'm sorry. (real regret)",
+          "promptBn": "অনুবাদ করুন: আমি দুঃখিত। (সত্যিকারের দুঃখ প্রকাশ)",
+          "answer": "Es tut mir leid.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: Sorry, I'm late.",
+          "promptBn": "অনুবাদ করুন: দুঃখিত, আমার দেরি হয়ে গেছে।",
+          "answer": "Entschuldigung, ich bin zu spät.",
+          "acceptable": [
+            "Entschuldigung, ich komme zu spät."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Ich bin ein bisschen ___. (nervous)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Ich bin ein bisschen ___. (নার্ভাস)",
+          "answer": "nervös",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: feeling",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: অনুভূতি",
+          "answer": "das Gefühl",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: No problem!",
+          "promptBn": "অনুবাদ করুন: কোনো সমস্যা নেই!",
+          "answer": "Kein Problem!",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Entschuldigung, ich bin zu spät.",
+        "Es tut mir leid."
+      ]
     },
     "review": false
   },
@@ -12517,17 +17082,662 @@ window.AustriaA1Days = [
       "Emergency services",
       "Asking for urgent help"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Notfall",
+        "article": "der",
+        "plural": "die Notfälle",
+        "en": "emergency",
+        "bnNote": "জরুরি অবস্থা",
+        "austrianNote": null
+      },
+      {
+        "de": "Notruf",
+        "article": "der",
+        "plural": "die Notrufe",
+        "en": "emergency call; emergency number",
+        "bnNote": "জরুরি কল; জরুরি নম্বর",
+        "austrianNote": null
+      },
+      {
+        "de": "Polizei",
+        "article": "die",
+        "plural": "— (usually no plural)",
+        "en": "police (Austria: 133)",
+        "bnNote": "পুলিশ (অস্ট্রিয়ায় ১৩৩)",
+        "austrianNote": null
+      },
+      {
+        "de": "Rettung",
+        "article": "die",
+        "plural": "— (usually no plural)",
+        "en": "ambulance service (Austria: 144)",
+        "bnNote": "অ্যাম্বুলেন্স সার্ভিস (অস্ট্রিয়ায় ১৪৪)",
+        "austrianNote": "In Austria the ambulance service is called „die Rettung“ (number 144); in Germany „der Rettungsdienst“.",
+        "germanyTerm": "der Rettungsdienst"
+      },
+      {
+        "de": "Feuerwehr",
+        "article": "die",
+        "plural": "die Feuerwehren",
+        "en": "fire brigade (Austria: 122)",
+        "bnNote": "ফায়ার সার্ভিস (অস্ট্রিয়ায় ১২২)",
+        "austrianNote": null
+      },
+      {
+        "de": "Krankenwagen",
+        "article": "der",
+        "plural": "die Krankenwagen",
+        "en": "ambulance (vehicle)",
+        "bnNote": "অ্যাম্বুলেন্স",
+        "austrianNote": null,
+        "needsReview": true,
+        "reviewNote": "Plural: standard „die Krankenwagen“; check whether to also note the southern/Austrian plural „die Krankenwägen“."
+      },
+      {
+        "de": "Unfall",
+        "article": "der",
+        "plural": "die Unfälle",
+        "en": "accident",
+        "bnNote": "দুর্ঘটনা",
+        "austrianNote": null
+      },
+      {
+        "de": "Hilfe",
+        "article": "die",
+        "plural": "— (usually no plural)",
+        "en": "help",
+        "bnNote": "সাহায্য",
+        "austrianNote": null
+      },
+      {
+        "de": "verletzt",
+        "article": null,
+        "plural": null,
+        "en": "injured",
+        "bnNote": "আহত",
+        "austrianNote": null
+      },
+      {
+        "de": "rufen",
+        "article": null,
+        "plural": null,
+        "en": "to call (for someone); to shout",
+        "bnNote": "ডাকা",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Ich brauche Hilfe!",
+        "en": "I need help!",
+        "bn": "আমার সাহায্য দরকার!"
+      },
+      {
+        "de": "Rufen Sie bitte einen Krankenwagen!",
+        "en": "Please call an ambulance!",
+        "bn": "দয়া করে একটা অ্যাম্বুলেন্স ডাকুন!"
+      },
+      {
+        "de": "Notruf: 112 (EU), 133 Polizei, 144 Rettung, 122 Feuerwehr",
+        "en": "Emergency numbers in Austria: 112 (EU-wide emergency number), 133 police, 144 ambulance (Rettung), 122 fire brigade.",
+        "bn": "অস্ট্রিয়ার জরুরি নম্বর: ১১২ (সারা ইউরোপীয় ইউনিয়নে), ১৩৩ পুলিশ, ১৪৪ অ্যাম্বুলেন্স, ১২২ ফায়ার সার্ভিস।"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Rettung Wien, Notruf 144. Wo ist der Notfall?",
+        "en": "Vienna ambulance service, emergency number 144. Where is the emergency?",
+        "bn": "ভিয়েনা অ্যাম্বুলেন্স সার্ভিস, জরুরি নম্বর ১৪৪। জরুরি অবস্থাটা কোথায়?",
+        "needsReview": true,
+        "reviewNote": "Check the typical wording when the 144 emergency line answers a call in Vienna.",
+        "breakdown": [
+          {
+            "word": "Rettung",
+            "article": "die",
+            "en": "ambulance service (Austria)",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Wien",
+            "en": "Vienna",
+            "grammar": "city name (no article)"
+          },
+          {
+            "word": "Notruf",
+            "article": "der",
+            "en": "emergency call / number",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Wo",
+            "en": "where",
+            "grammar": "question word"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative; feminine dative)"
+          },
+          {
+            "word": "Notfall",
+            "article": "der",
+            "en": "emergency",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Hallo! Hier ist ein Unfall passiert. Ein Radfahrer ist verletzt!",
+        "en": "Hello! There has been an accident here. A cyclist is injured!",
+        "bn": "হ্যালো! এখানে একটা দুর্ঘটনা হয়েছে। একজন সাইকেল আরোহী আহত!",
+        "breakdown": [
+          {
+            "word": "Hallo",
+            "en": "hello",
+            "grammar": "greeting"
+          },
+          {
+            "word": "Hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "ein",
+            "en": "a",
+            "grammar": "indefinite article (masculine / neuter)"
+          },
+          {
+            "word": "Unfall",
+            "article": "der",
+            "en": "accident",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "passiert",
+            "en": "happened",
+            "grammar": "past participle of passieren (Perfekt with sein)"
+          },
+          {
+            "word": "Ein",
+            "en": "a",
+            "grammar": "indefinite article (masculine / neuter)"
+          },
+          {
+            "word": "Radfahrer",
+            "article": "der",
+            "en": "cyclist",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "verletzt",
+            "en": "injured",
+            "grammar": "adjective (past participle)"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Wo genau sind Sie?",
+        "en": "Where exactly are you?",
+        "bn": "আপনি ঠিক কোথায় আছেন?",
+        "breakdown": [
+          {
+            "word": "Wo",
+            "en": "where",
+            "grammar": "question word"
+          },
+          {
+            "word": "genau",
+            "en": "exactly",
+            "grammar": "adverb"
+          },
+          {
+            "word": "sind",
+            "en": "are",
+            "grammar": "verb sein, wir/Sie/plural form"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "In der Mariahilfer Straße, vor dem Haus Nummer 20.",
+        "en": "In Mariahilfer Straße, in front of house number 20.",
+        "bn": "মারিয়াহিলফার স্ট্রাসেতে, ২০ নম্বর বাড়ির সামনে।",
+        "breakdown": [
+          {
+            "word": "In",
+            "en": "in; into",
+            "grammar": "preposition (dative for place, accusative for direction)"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative; feminine dative)"
+          },
+          {
+            "word": "Mariahilfer",
+            "en": "Mariahilfer (street name in Vienna)",
+            "grammar": "part of a street name"
+          },
+          {
+            "word": "Straße",
+            "article": "die",
+            "en": "street",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "vor",
+            "en": "in front of",
+            "grammar": "preposition (dative for place)"
+          },
+          {
+            "word": "dem",
+            "en": "the",
+            "grammar": "definite article, masculine/neuter dative"
+          },
+          {
+            "word": "Haus",
+            "article": "das",
+            "en": "house; building",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "Nummer",
+            "article": "die",
+            "en": "number",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ist der Mann bei Bewusstsein?",
+        "en": "Is the man conscious?",
+        "bn": "লোকটির কি জ্ঞান আছে?",
+        "breakdown": [
+          {
+            "word": "Ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative; feminine dative)"
+          },
+          {
+            "word": "Mann",
+            "article": "der",
+            "en": "man",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "bei",
+            "en": "with; at",
+            "grammar": "preposition with dative"
+          },
+          {
+            "word": "Bewusstsein",
+            "article": "das",
+            "en": "consciousness (bei Bewusstsein = conscious)",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, aber er blutet am Bein. Bitte kommen Sie schnell!",
+        "en": "Yes, but his leg is bleeding. Please come quickly!",
+        "bn": "হ্যাঁ, কিন্তু ওনার পা থেকে রক্ত পড়ছে। দয়া করে তাড়াতাড়ি আসুন!",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "aber",
+            "en": "but",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "er",
+            "en": "he",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "blutet",
+            "en": "is bleeding",
+            "grammar": "verb bluten, er form"
+          },
+          {
+            "word": "am",
+            "en": "on the; per (am Tag)",
+            "grammar": "an + dem (dative)"
+          },
+          {
+            "word": "Bein",
+            "article": "das",
+            "en": "leg",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "Bitte",
+            "en": "please",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "kommen",
+            "en": "come",
+            "grammar": "verb, Sie form (here imperative)"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "schnell",
+            "en": "quickly",
+            "grammar": "adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Der Krankenwagen kommt sofort. Bleiben Sie bitte bei ihm.",
+        "en": "The ambulance is coming right away. Please stay with him.",
+        "bn": "অ্যাম্বুলেন্স এখনই আসছে। দয়া করে ওনার পাশে থাকুন।",
+        "breakdown": [
+          {
+            "word": "Der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative; feminine dative)"
+          },
+          {
+            "word": "Krankenwagen",
+            "article": "der",
+            "en": "ambulance",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "kommt",
+            "en": "comes",
+            "grammar": "verb kommen, er/sie/es form"
+          },
+          {
+            "word": "sofort",
+            "en": "immediately",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "Bleiben",
+            "en": "stay",
+            "grammar": "verb, infinitive / Sie imperative"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal); she / they (sie)",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "bitte",
+            "en": "please",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "bei",
+            "en": "with; at",
+            "grammar": "preposition with dative"
+          },
+          {
+            "word": "ihm",
+            "en": "(with) him",
+            "grammar": "personal pronoun, dative"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, ich bleibe hier. Danke!",
+        "en": "Yes, I'll stay here. Thank you!",
+        "bn": "হ্যাঁ, আমি এখানেই থাকছি। ধন্যবাদ!",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "bleibe",
+            "en": "stay",
+            "grammar": "verb bleiben, ich form"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Notrufnummern in Österreich",
+        "en": "112 is the EU-wide emergency number. In Austria: 133 = police (Polizei), 144 = ambulance (Rettung), 122 = fire brigade (Feuerwehr).",
+        "example": "Bei einem Unfall rufe ich 144 an.",
+        "bnExplanation": "১১২ হলো ইউরোপীয় ইউনিয়নজুড়ে জরুরি নম্বর। অস্ট্রিয়ায়: ১৩৩ পুলিশ, ১৪৪ অ্যাম্বুলেন্স (Rettung), ১২২ ফায়ার সার্ভিস (Feuerwehr)।"
+      },
+      {
+        "point": "Im Notfall: Wo? Was? Wer?",
+        "en": "On an emergency call, say clearly where you are, what happened and who is hurt. Answer the questions and do not hang up first.",
+        "example": "Hier ist ein Unfall passiert. Ein Mann ist verletzt. Ich bin in der Mariahilfer Straße.",
+        "bnExplanation": "জরুরি ফোনে পরিষ্কার করে বলুন: আপনি কোথায়, কী হয়েছে, কে আহত। প্রশ্নের উত্তর দিন, নিজে আগে ফোন কেটে দেবেন না।"
+      },
+      {
+        "point": "Sie-Imperativ für dringende Bitten",
+        "en": "In an emergency, use the polite imperative: verb first, then „Sie“.",
+        "example": "Rufen Sie bitte die Polizei! Kommen Sie schnell!",
+        "bnExplanation": "জরুরি অবস্থায় ভদ্র আদেশ: আগে ক্রিয়া, তারপর „Sie“: „Rufen Sie bitte die Polizei!“"
+      }
+    ],
     "practice": {
       "warmupFromDay": 28,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "In Austria, which number do you call for the police?",
+          "options": [
+            "133",
+            "144",
+            "122"
+          ],
+          "answer": 0,
+          "explanation": "133 = Polizei. 144 = Rettung (ambulance), 122 = Feuerwehr. 112 works EU-wide."
+        },
+        {
+          "question": "Someone is badly hurt. Which number calls the ambulance service (Rettung)?",
+          "options": [
+            "144",
+            "133",
+            "122"
+          ],
+          "answer": 0,
+          "explanation": "144 = Rettung (ambulance service)."
+        },
+        {
+          "question": "There is a fire in your building. Which number do you call?",
+          "options": [
+            "122",
+            "133",
+            "144"
+          ],
+          "answer": 0,
+          "explanation": "122 = Feuerwehr (fire brigade). 112 also works everywhere in the EU."
+        },
+        {
+          "question": "Which number works in every EU country, including Austria?",
+          "options": [
+            "112",
+            "133",
+            "144"
+          ],
+          "answer": 0,
+          "explanation": "112 is the EU-wide emergency number."
+        },
+        {
+          "question": "What does „Rufen Sie bitte einen Krankenwagen!“ mean?",
+          "options": [
+            "Please call an ambulance!",
+            "Please call the fire brigade!",
+            "Please wait here!"
+          ],
+          "answer": 0,
+          "explanation": "„der Krankenwagen“ = ambulance; „Rufen Sie …!“ = Call …!"
+        },
+        {
+          "question": "In Austria, „die Rettung“ means …",
+          "options": [
+            "the ambulance service",
+            "the police",
+            "the hospital"
+          ],
+          "answer": 0,
+          "explanation": "„die Rettung“ is the Austrian word for the ambulance service (144)."
+        },
+        {
+          "question": "You need help on the street. What do you shout?",
+          "options": [
+            "Hilfe!",
+            "Gute Besserung!",
+            "Kein Problem!"
+          ],
+          "answer": 0,
+          "explanation": "„Hilfe!“ = Help!"
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Notfall",
+          "article": "der"
+        },
+        {
+          "noun": "Polizei",
+          "article": "die"
+        },
+        {
+          "noun": "Feuerwehr",
+          "article": "die"
+        },
+        {
+          "noun": "Krankenwagen",
+          "article": "der"
+        },
+        {
+          "noun": "Unfall",
+          "article": "der"
+        },
+        {
+          "noun": "Notruf",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "brauche",
+            "Hilfe"
+          ],
+          "answer": "Ich brauche Hilfe!"
+        },
+        {
+          "words": [
+            "Rufen",
+            "Sie",
+            "bitte",
+            "die",
+            "Polizei"
+          ],
+          "answer": "Rufen Sie bitte die Polizei!"
+        },
+        {
+          "words": [
+            "Ein",
+            "Mann",
+            "ist",
+            "verletzt"
+          ],
+          "answer": "Ein Mann ist verletzt."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: I need help!",
+          "promptBn": "অনুবাদ করুন: আমার সাহায্য দরকার!",
+          "answer": "Ich brauche Hilfe!",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate (formal): Please call an ambulance!",
+          "promptBn": "অনুবাদ করুন (আনুষ্ঠানিক): দয়া করে একটা অ্যাম্বুলেন্স ডাকুন!",
+          "answer": "Rufen Sie bitte einen Krankenwagen!",
+          "acceptable": [
+            "Bitte rufen Sie einen Krankenwagen!",
+            "Rufen Sie bitte die Rettung!",
+            "Bitte rufen Sie die Rettung!"
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Die Polizei hat in Österreich die Nummer ___.",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Die Polizei hat in Österreich die Nummer ___. (অস্ট্রিয়ার পুলিশের নম্বর)",
+          "answer": "133",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: fire brigade",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: ফায়ার সার্ভিস",
+          "answer": "die Feuerwehr",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: accident",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: দুর্ঘটনা",
+          "answer": "der Unfall",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Ich brauche Hilfe!",
+        "Rufen Sie bitte einen Krankenwagen!"
+      ]
     },
     "review": false
   },
@@ -12540,17 +17750,858 @@ window.AustriaA1Days = [
       "Review of the full roadmap",
       "Mixed survival challenge"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Termin",
+        "article": "der",
+        "plural": "die Termine",
+        "en": "appointment",
+        "bnNote": "অ্যাপয়েন্টমেন্ট; নির্ধারিত সাক্ষাৎ",
+        "austrianNote": null
+      },
+      {
+        "de": "Deka",
+        "article": "das",
+        "plural": "die Deka (after numbers: zehn Deka)",
+        "en": "10 grams (Austrian unit)",
+        "bnNote": "১০ গ্রাম (অস্ট্রিয়ান একক)",
+        "austrianNote": "Austrian unit: 1 Deka = 10 g, so zehn Deka are 100 g. In Germany people say „100 Gramm“.",
+        "germanyTerm": "10 Gramm"
+      },
+      {
+        "de": "Semmel",
+        "article": "die",
+        "plural": "die Semmeln",
+        "en": "bread roll",
+        "bnNote": "ছোট গোল রুটি (বান)",
+        "austrianNote": "In Austria „die Semmel“; in Germany usually „das Brötchen“.",
+        "germanyTerm": "das Brötchen"
+      },
+      {
+        "de": "Topfen",
+        "article": "der",
+        "plural": "— (usually no plural)",
+        "en": "quark (curd cheese)",
+        "bnNote": "কোয়ার্ক (নরম ছানা জাতীয় পনির)",
+        "austrianNote": "In Austria „der Topfen“; in Germany „der Quark“. Topfen is quark, not cream cheese (Frischkäse).",
+        "germanyTerm": "der Quark"
+      },
+      {
+        "de": "Apotheke",
+        "article": "die",
+        "plural": "die Apotheken",
+        "en": "pharmacy",
+        "bnNote": "ফার্মেসি; ওষুধের দোকান",
+        "austrianNote": null
+      },
+      {
+        "de": "Haltestelle",
+        "article": "die",
+        "plural": "die Haltestellen",
+        "en": "stop (bus or tram)",
+        "bnNote": "স্টপ (বাস বা ট্রামের)",
+        "austrianNote": null
+      },
+      {
+        "de": "Bim",
+        "article": "die",
+        "plural": "die Bims",
+        "en": "tram (Viennese colloquial)",
+        "bnNote": "ট্রাম (ভিয়েনার কথ্য শব্দ)",
+        "austrianNote": "Viennese everyday word for the tram; the standard word is „die Straßenbahn“.",
+        "germanyTerm": "die Straßenbahn",
+        "needsReview": true,
+        "reviewNote": "Confirm the plural „die Bims“ and that „Bim“ is the usual colloquial word in Vienna."
+      },
+      {
+        "de": "Meldezettel",
+        "article": "der",
+        "plural": "die Meldezettel",
+        "en": "residence registration form",
+        "bnNote": "ঠিকানা নিবন্ধনের ফর্ম",
+        "austrianNote": "Austrian term: you register your address with a „Meldezettel“."
+      },
+      {
+        "de": "E-Mail",
+        "article": "die",
+        "plural": "die E-Mails",
+        "en": "email",
+        "bnNote": "ইমেইল",
+        "austrianNote": "Standard: „die E-Mail“. In Austria „das E-Mail“ is also common."
+      },
+      {
+        "de": "Notruf",
+        "article": "der",
+        "plural": "die Notrufe",
+        "en": "emergency call; emergency number",
+        "bnNote": "জরুরি কল; জরুরি নম্বর",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Ich bin neu hier.",
+        "en": "I’m new here.",
+        "bn": "আমি এখানে নতুন।"
+      },
+      {
+        "de": "Können Sie mir bitte helfen?",
+        "en": "Can you help me, please?",
+        "bn": "আপনি কি আমাকে একটু সাহায্য করতে পারবেন?"
+      },
+      {
+        "de": "Schönen Tag noch!",
+        "en": "Have a nice day!",
+        "bn": "আপনার দিনটি ভালো কাটুক!"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Grüß Gott! Sind Sie neu hier im Haus?",
+        "en": "Hello! Are you new here in the building?",
+        "bn": "নমস্কার! আপনি কি এই বাড়িতে নতুন?",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "greeting expression"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "masculine noun; used in this greeting"
+          },
+          {
+            "word": "Sind",
+            "en": "are",
+            "grammar": "verb sein, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "neu",
+            "en": "new",
+            "grammar": "adjective"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb"
+          },
+          {
+            "word": "im",
+            "en": "in the",
+            "grammar": "in + dem (dative)"
+          },
+          {
+            "word": "Haus",
+            "article": "das",
+            "en": "house; building",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, ich wohne seit Montag hier. Ich heiße Rahim und komme aus Bangladesch.",
+        "en": "Yes, I’ve been living here since Monday. My name is Rahim and I come from Bangladesh.",
+        "bn": "হ্যাঁ, আমি সোমবার থেকে এখানে থাকি। আমার নাম রহিম, আমি বাংলাদেশ থেকে এসেছি।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "affirmative response"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "wohne",
+            "en": "live",
+            "grammar": "verb wohnen, ich form"
+          },
+          {
+            "word": "seit",
+            "en": "since",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "Montag",
+            "article": "der",
+            "en": "Monday",
+            "grammar": "masculine noun (day)"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "heiße",
+            "en": "am called",
+            "grammar": "verb heißen, ich form"
+          },
+          {
+            "word": "Rahim",
+            "en": "Rahim",
+            "grammar": "first name"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "komme",
+            "en": "come",
+            "grammar": "verb kommen, ich form"
+          },
+          {
+            "word": "aus",
+            "en": "from",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "Bangladesch",
+            "en": "Bangladesh",
+            "grammar": "country name, no article"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Herzlich willkommen in Wien! Haben Sie sich schon angemeldet?",
+        "en": "Welcome to Vienna! Have you already registered your address?",
+        "bn": "ভিয়েনায় আপনাকে স্বাগতম! আপনি কি ইতিমধ্যে ঠিকানা নিবন্ধন করেছেন?",
+        "breakdown": [
+          {
+            "word": "Herzlich",
+            "en": "warmly",
+            "grammar": "adverb; „Herzlich willkommen“ = welcome"
+          },
+          {
+            "word": "willkommen",
+            "en": "welcome",
+            "grammar": "adjective in a fixed phrase"
+          },
+          {
+            "word": "in",
+            "en": "in",
+            "grammar": "preposition"
+          },
+          {
+            "word": "Wien",
+            "en": "Vienna",
+            "grammar": "city name, no article"
+          },
+          {
+            "word": "Haben",
+            "en": "have",
+            "grammar": "verb haben, Sie form; Perfekt helper"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "sich",
+            "en": "yourself",
+            "grammar": "reflexive pronoun (Sie form)"
+          },
+          {
+            "word": "schon",
+            "en": "already",
+            "grammar": "adverb"
+          },
+          {
+            "word": "angemeldet",
+            "en": "registered",
+            "grammar": "participle of sich anmelden (Perfekt)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, gestern. Aber wo ist hier ein Supermarkt?",
+        "en": "Yes, yesterday. But where is a supermarket around here?",
+        "bn": "হ্যাঁ, গতকাল। কিন্তু এখানে সুপারমার্কেট কোথায়?",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "affirmative response"
+          },
+          {
+            "word": "gestern",
+            "en": "yesterday",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "Aber",
+            "en": "but",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "wo",
+            "en": "where",
+            "grammar": "question word"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb"
+          },
+          {
+            "word": "ein",
+            "en": "a",
+            "grammar": "indefinite article (masculine, nominative)"
+          },
+          {
+            "word": "Supermarkt",
+            "article": "der",
+            "en": "supermarket",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Gehen Sie hier links. Der Supermarkt ist gleich ums Eck.",
+        "en": "Go left here. The supermarket is just around the corner.",
+        "bn": "এখান থেকে বাঁ দিকে যান। সুপারমার্কেটটা ঠিক মোড় ঘুরলেই।",
+        "breakdown": [
+          {
+            "word": "Gehen",
+            "en": "go",
+            "grammar": "verb gehen; Sie-imperative"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb"
+          },
+          {
+            "word": "links",
+            "en": "left",
+            "grammar": "adverb of direction"
+          },
+          {
+            "word": "Der",
+            "en": "the",
+            "grammar": "definite article (masculine, nominative)"
+          },
+          {
+            "word": "Supermarkt",
+            "article": "der",
+            "en": "supermarket",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "gleich",
+            "en": "right; just",
+            "grammar": "adverb"
+          },
+          {
+            "word": "ums",
+            "en": "around the",
+            "grammar": "um + das"
+          },
+          {
+            "word": "Eck",
+            "article": "das",
+            "en": "corner",
+            "grammar": "neuter noun (Austrian)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Danke! Ich brauche Semmeln und zehn Deka Käse.",
+        "en": "Thanks! I need bread rolls and ten Deka (100 g) of cheese.",
+        "bn": "ধন্যবাদ! আমার কয়েকটা রুটি (Semmel) আর দশ ডেকা (১০০ গ্রাম) পনির লাগবে।",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "expression"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "brauche",
+            "en": "need",
+            "grammar": "verb brauchen, ich form"
+          },
+          {
+            "word": "Semmeln",
+            "article": "die",
+            "en": "bread rolls",
+            "grammar": "plural of die Semmel"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "zehn",
+            "en": "ten",
+            "grammar": "number"
+          },
+          {
+            "word": "Deka",
+            "article": "das",
+            "en": "10 grams (zehn Deka = 100 g)",
+            "grammar": "neuter noun (Austrian unit)"
+          },
+          {
+            "word": "Käse",
+            "article": "der",
+            "en": "cheese",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Die Bim-Haltestelle ist auch direkt vor dem Haus.",
+        "en": "The tram stop is also right in front of the building.",
+        "bn": "ট্রামের (Bim) স্টপও ঠিক বাড়ির সামনে।",
+        "breakdown": [
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine, nominative)"
+          },
+          {
+            "word": "Bim-Haltestelle",
+            "article": "die",
+            "en": "tram stop",
+            "grammar": "feminine compound noun (Bim + Haltestelle)"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "auch",
+            "en": "also; too",
+            "grammar": "adverb"
+          },
+          {
+            "word": "direkt",
+            "en": "directly; right",
+            "grammar": "adverb"
+          },
+          {
+            "word": "vor",
+            "en": "in front of",
+            "grammar": "preposition (here + dative: location)"
+          },
+          {
+            "word": "dem",
+            "en": "the",
+            "grammar": "definite article (neuter, dative)"
+          },
+          {
+            "word": "Haus",
+            "article": "das",
+            "en": "house; building",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Super, vielen Dank! Ich muss morgen auch zur Apotheke gehen.",
+        "en": "Great, thank you very much! Tomorrow I also have to go to the pharmacy.",
+        "bn": "দারুণ, অনেক ধন্যবাদ! কাল আমাকে ফার্মেসিতেও যেতে হবে।",
+        "breakdown": [
+          {
+            "word": "Super",
+            "en": "great",
+            "grammar": "interjection"
+          },
+          {
+            "word": "vielen",
+            "en": "many",
+            "grammar": "adjective in „vielen Dank“"
+          },
+          {
+            "word": "Dank",
+            "article": "der",
+            "en": "thanks",
+            "grammar": "masculine noun in „vielen Dank“"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "muss",
+            "en": "have to",
+            "grammar": "modal verb müssen, ich form"
+          },
+          {
+            "word": "morgen",
+            "en": "tomorrow",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "auch",
+            "en": "also; too",
+            "grammar": "adverb"
+          },
+          {
+            "word": "zur",
+            "en": "to the",
+            "grammar": "zu + der (dative)"
+          },
+          {
+            "word": "Apotheke",
+            "article": "die",
+            "en": "pharmacy",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "gehen",
+            "en": "go",
+            "grammar": "verb, infinitive at the end after a modal"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Die Apotheke ist gleich bei der Bank. Schönen Tag noch!",
+        "en": "The pharmacy is right by the bank. Have a nice day!",
+        "bn": "ফার্মেসিটা ব্যাংকের ঠিক পাশেই। আপনার দিনটি ভালো কাটুক!",
+        "breakdown": [
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine, nominative)"
+          },
+          {
+            "word": "Apotheke",
+            "article": "die",
+            "en": "pharmacy",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "gleich",
+            "en": "right; just",
+            "grammar": "adverb"
+          },
+          {
+            "word": "bei",
+            "en": "by; at",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (feminine, dative)"
+          },
+          {
+            "word": "Bank",
+            "article": "die",
+            "en": "bank",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Schönen",
+            "en": "nice",
+            "grammar": "adjective, accusative masculine (wish)"
+          },
+          {
+            "word": "Tag",
+            "article": "der",
+            "en": "day",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "noch",
+            "en": "still; (in wishes) for the rest of",
+            "grammar": "adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Danke, Frau Berger! Auf Wiedersehen!",
+        "en": "Thank you, Ms Berger! Goodbye!",
+        "bn": "ধন্যবাদ, ফ্রাউ বার্গার! আবার দেখা হবে!",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "expression"
+          },
+          {
+            "word": "Frau",
+            "article": "die",
+            "en": "Mrs.; Ms.",
+            "grammar": "title before a family name"
+          },
+          {
+            "word": "Berger",
+            "en": "Berger",
+            "grammar": "family name"
+          },
+          {
+            "word": "Auf",
+            "en": "until",
+            "grammar": "in „Auf Wiedersehen“"
+          },
+          {
+            "word": "Wiedersehen",
+            "article": "das",
+            "en": "seeing again",
+            "grammar": "„Auf Wiedersehen“ = goodbye"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Wiederholung: Modalverben",
+        "en": "Recap: können and möchten (Day 4), mögen (Day 12), wollen and müssen (Day 20). The modal verb is in position 2; the second verb goes to the end as an infinitive.",
+        "example": "Ich muss morgen zur Apotheke gehen. Können Sie mir bitte helfen?",
+        "bnExplanation": "পুনরালোচনা: মোডাল ক্রিয়া (können, möchten, wollen, müssen) বাক্যের দ্বিতীয় স্থানে বসে, আর মূল ক্রিয়াটি মূল রূপে একদম শেষে যায়।"
+      },
+      {
+        "point": "Wiederholung: Dativ nach mit, bei, von, nach, aus, zu",
+        "en": "Recap: these prepositions take the dative: der/das → dem, die → der; zu + dem = zum, zu + der = zur.",
+        "example": "Die Apotheke ist bei der Bank. Ich fahre mit der Bim zum Hauptplatz.",
+        "bnExplanation": "পুনরালোচনা: mit, bei, von, nach, aus, zu-এর পরে Dativ হয়: der/das হয় dem, die হয় der; zu + dem = zum, zu + der = zur।"
+      },
+      {
+        "point": "Wiederholung: Perfekt",
+        "en": "Recap: for the past, use haben or sein + participle at the end. Reflexive verbs keep their pronoun.",
+        "example": "Ich habe mich gestern angemeldet. Ich bin mit der Bim gefahren.",
+        "bnExplanation": "পুনরালোচনা: অতীতের কথা বলতে haben বা sein + Partizip (শেষে) ব্যবহার করুন। আত্মবাচক ক্রিয়ায় mich/sich থেকে যায়।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 29,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "Your new neighbour asks „Woher kommen Sie?“ What do you answer?",
+          "options": [
+            "Ich komme aus Bangladesch.",
+            "Ich wohne aus Bangladesch.",
+            "Ich komme in Bangladesch."
+          ],
+          "answer": 0,
+          "explanation": "Woher? asks where you come from: „Ich komme aus …“."
+        },
+        {
+          "question": "At the deli counter you want 100 g of cheese. What do you say?",
+          "options": [
+            "Zehn Deka Käse, bitte.",
+            "Ein Deka Käse, bitte.",
+            "Hundert Deka Käse, bitte."
+          ],
+          "answer": 0,
+          "explanation": "1 Deka = 10 g, so 100 g = zehn Deka."
+        },
+        {
+          "question": "What time is „halb vier“?",
+          "options": [
+            "3:30",
+            "4:30",
+            "3:15"
+          ],
+          "answer": 0,
+          "explanation": "„halb vier“ is half way to four: 3:30, not 4:30."
+        },
+        {
+          "question": "Someone is badly injured. Which number calls the ambulance service (Rettung) in Austria?",
+          "options": [
+            "144",
+            "133",
+            "122"
+          ],
+          "answer": 0,
+          "explanation": "144 = Rettung (ambulance). 133 = police, 122 = fire brigade, 112 = EU-wide emergency number."
+        },
+        {
+          "question": "Complete: Ich fahre ___ der Bim zur Arbeit.",
+          "options": [
+            "mit",
+            "aus",
+            "bei"
+          ],
+          "answer": 0,
+          "explanation": "„mit“ + dative for transport: mit der Bim, mit dem Bus."
+        },
+        {
+          "question": "You write a formal email to the Magistrat. How do you end it?",
+          "options": [
+            "Mit freundlichen Grüßen",
+            "Liebe Grüße",
+            "Servus"
+          ],
+          "answer": 0,
+          "explanation": "Formal emails end with „Mit freundlichen Grüßen“; „Liebe Grüße“ is informal."
+        },
+        {
+          "question": "What is „Topfen“?",
+          "options": [
+            "quark (curd cheese)",
+            "cream cheese",
+            "butter"
+          ],
+          "answer": 0,
+          "explanation": "Topfen is quark, not cream cheese (Frischkäse)."
+        },
+        {
+          "question": "Complete (Perfekt): Ich ___ gestern zum Arzt gegangen.",
+          "options": [
+            "bin",
+            "habe",
+            "ist"
+          ],
+          "answer": 0,
+          "explanation": "gehen is a verb of movement, so the Perfekt uses sein: ich bin gegangen."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Semmel",
+          "article": "die"
+        },
+        {
+          "noun": "Deka",
+          "article": "das"
+        },
+        {
+          "noun": "Haltestelle",
+          "article": "die"
+        },
+        {
+          "noun": "Meldezettel",
+          "article": "der"
+        },
+        {
+          "noun": "Termin",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "muss",
+            "morgen",
+            "zur",
+            "Apotheke",
+            "gehen"
+          ],
+          "answer": "Ich muss morgen zur Apotheke gehen."
+        },
+        {
+          "words": [
+            "Wo",
+            "ist",
+            "hier",
+            "ein",
+            "Supermarkt"
+          ],
+          "answer": "Wo ist hier ein Supermarkt?"
+        },
+        {
+          "words": [
+            "Ich",
+            "habe",
+            "mich",
+            "gestern",
+            "angemeldet"
+          ],
+          "answer": "Ich habe mich gestern angemeldet."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate (formal): Are you new here?",
+          "promptBn": "অনুবাদ করুন (আনুষ্ঠানিক): আপনি কি এখানে নতুন?",
+          "answer": "Sind Sie neu hier?",
+          "acceptable": [
+            "Sind Sie hier neu?"
+          ]
+        },
+        {
+          "prompt": "Translate: I need bread rolls and ten Deka of cheese. (Austrian words)",
+          "promptBn": "অনুবাদ করুন: আমার রুটি (Semmel) আর দশ ডেকা পনির লাগবে।",
+          "answer": "Ich brauche Semmeln und zehn Deka Käse.",
+          "acceptable": [
+            "Ich brauche Semmeln und 10 Deka Käse."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank (2:30): Der Termin ist um ___.",
+          "promptBn": "শূন্যস্থান পূরণ করুন (২:৩০): Der Termin ist um ___.",
+          "answer": "halb drei",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate (formal): Please call the police!",
+          "promptBn": "অনুবাদ করুন (আনুষ্ঠানিক): দয়া করে পুলিশ ডাকুন!",
+          "answer": "Rufen Sie bitte die Polizei!",
+          "acceptable": [
+            "Bitte rufen Sie die Polizei!"
+          ]
+        },
+        {
+          "prompt": "Write the noun with its article: residence registration form (Austria)",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: ঠিকানা নিবন্ধনের ফর্ম (অস্ট্রিয়া)",
+          "answer": "der Meldezettel",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Ich wohne seit Montag in Wien.",
+        "Wo ist hier ein Supermarkt?",
+        "Ich muss morgen zur Apotheke gehen."
+      ]
     },
     "review": true
   }
@@ -12651,5 +18702,29 @@ window.AustriaA1Wordlist = [
     "germany": "die Straßenbahn",
     "en": "tram (Viennese colloquial)",
     "day": 18
+  },
+  {
+    "austria": "die Betriebskosten",
+    "germany": "die Nebenkosten",
+    "en": "running costs of the building, paid on top of the rent",
+    "day": 22
+  },
+  {
+    "austria": "der Installateur",
+    "germany": "der Klempner",
+    "en": "plumber (also heating installer)",
+    "day": 23
+  },
+  {
+    "austria": "die Ordination",
+    "germany": "die Arztpraxis",
+    "en": "doctor's practice / surgery",
+    "day": 25
+  },
+  {
+    "austria": "die Rettung",
+    "germany": "der Rettungsdienst",
+    "en": "ambulance service (Austria: 144)",
+    "day": 29
   }
 ];

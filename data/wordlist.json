@@ -94,5 +94,29 @@
     "germany": "die Straßenbahn",
     "en": "tram (Viennese colloquial)",
     "day": 18
+  },
+  {
+    "austria": "die Betriebskosten",
+    "germany": "die Nebenkosten",
+    "en": "running costs of the building, paid on top of the rent",
+    "day": 22
+  },
+  {
+    "austria": "der Installateur",
+    "germany": "der Klempner",
+    "en": "plumber (also heating installer)",
+    "day": 23
+  },
+  {
+    "austria": "die Ordination",
+    "germany": "die Arztpraxis",
+    "en": "doctor's practice / surgery",
+    "day": 25
+  },
+  {
+    "austria": "die Rettung",
+    "germany": "der Rettungsdienst",
+    "en": "ambulance service (Austria: 144)",
+    "day": 29
   }
 ]
