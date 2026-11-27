@@ -1,1 +1,80 @@
-[]
+[
+  {
+    "austria": "der Paradeiser",
+    "germany": "die Tomate",
+    "en": "tomato",
+    "day": 8
+  },
+  {
+    "austria": "der Erdapfel",
+    "germany": "die Kartoffel",
+    "en": "potato",
+    "day": 8
+  },
+  {
+    "austria": "der Karfiol",
+    "germany": "der Blumenkohl",
+    "en": "cauliflower",
+    "day": 8
+  },
+  {
+    "austria": "das Sackerl",
+    "germany": "die Tüte",
+    "en": "(shopping) bag",
+    "day": 8
+  },
+  {
+    "austria": "die Kassa",
+    "germany": "die Kasse",
+    "en": "checkout, till",
+    "day": 8
+  },
+  {
+    "austria": "das Deka",
+    "germany": "10 Gramm",
+    "en": "10 grams (Austrian unit)",
+    "day": 9
+  },
+  {
+    "austria": "die Semmel",
+    "germany": "das Brötchen",
+    "en": "bread roll",
+    "day": 10
+  },
+  {
+    "austria": "der Topfen",
+    "germany": "der Quark",
+    "en": "quark (curd cheese)",
+    "day": 10
+  },
+  {
+    "austria": "das Kipferl",
+    "germany": "das Hörnchen",
+    "en": "crescent roll",
+    "day": 10
+  },
+  {
+    "austria": "der Greißler",
+    "germany": "der Tante-Emma-Laden",
+    "en": "small neighbourhood grocer",
+    "day": 10
+  },
+  {
+    "austria": "das Kaffeehaus",
+    "germany": "das Café",
+    "en": "coffee house (traditional Viennese café)",
+    "day": 11
+  },
+  {
+    "austria": "das Beisl",
+    "germany": "die Kneipe",
+    "en": "simple traditional pub-restaurant",
+    "day": 11
+  },
+  {
+    "austria": "das Leiberl",
+    "germany": "das T-Shirt",
+    "en": "T-shirt",
+    "day": 13
+  }
+]

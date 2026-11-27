@@ -3900,17 +3900,538 @@ window.AustriaA1Days = [
       "Groceries and Austrian food words",
       "Accusative objects"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Paradeiser",
+        "article": "der",
+        "plural": "die Paradeiser",
+        "en": "tomato",
+        "bnNote": "টমেটো",
+        "austrianNote": "In Austria „der Paradeiser“; in Germany „die Tomate“.",
+        "germanyTerm": "die Tomate"
+      },
+      {
+        "de": "Erdapfel",
+        "article": "der",
+        "plural": "die Erdäpfel",
+        "en": "potato",
+        "bnNote": "আলু",
+        "austrianNote": "In Austria „der Erdapfel / die Erdäpfel“; in Germany „die Kartoffel“.",
+        "germanyTerm": "die Kartoffel"
+      },
+      {
+        "de": "Karfiol",
+        "article": "der",
+        "plural": "die Karfiole",
+        "en": "cauliflower",
+        "bnNote": "ফুলকপি",
+        "austrianNote": "In Austria „der Karfiol“; in Germany „der Blumenkohl“.",
+        "germanyTerm": "der Blumenkohl",
+        "needsReview": true,
+        "reviewNote": "Check the plural „die Karfiole“ (the word is mostly used in the singular)."
+      },
+      {
+        "de": "Sackerl",
+        "article": "das",
+        "plural": "die Sackerl",
+        "en": "(shopping) bag",
+        "bnNote": "ব্যাগ (দোকানের)",
+        "austrianNote": "In Austria „das Sackerl“; in Germany „die Tüte“.",
+        "germanyTerm": "die Tüte",
+        "needsReview": true,
+        "reviewNote": "Check the plural: standard „die Sackerl“; colloquially also „die Sackerln“."
+      },
+      {
+        "de": "Kassa",
+        "article": "die",
+        "plural": "die Kassen",
+        "en": "checkout, till",
+        "bnNote": "ক্যাশ কাউন্টার",
+        "austrianNote": "In Austria „die Kassa“; in Germany „die Kasse“.",
+        "germanyTerm": "die Kasse"
+      },
+      {
+        "de": "Milch",
+        "article": "die",
+        "plural": "— (usually no plural)",
+        "en": "milk",
+        "bnNote": "দুধ",
+        "austrianNote": null
+      },
+      {
+        "de": "Brot",
+        "article": "das",
+        "plural": "die Brote",
+        "en": "bread",
+        "bnNote": "রুটি / পাউরুটি",
+        "austrianNote": null
+      },
+      {
+        "de": "Apfel",
+        "article": "der",
+        "plural": "die Äpfel",
+        "en": "apple",
+        "bnNote": "আপেল",
+        "austrianNote": null
+      },
+      {
+        "de": "nehmen",
+        "article": null,
+        "plural": null,
+        "en": "to take; (shopping) to have, buy",
+        "bnNote": "নেওয়া",
+        "austrianNote": null
+      },
+      {
+        "de": "brauchen",
+        "article": null,
+        "plural": null,
+        "en": "to need",
+        "bnNote": "দরকার হওয়া",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Entschuldigung, wo sind die Paradeiser?",
+        "en": "Excuse me, where are the tomatoes?",
+        "bn": "মাফ করবেন, টমেটো কোথায়?"
+      },
+      {
+        "de": "Brauchen Sie ein Sackerl?",
+        "en": "Do you need a bag? (cashier)",
+        "bn": "আপনার কি একটা ব্যাগ লাগবে? (ক্যাশিয়ার)"
+      },
+      {
+        "de": "Nein, danke. Ich habe eine Tasche.",
+        "en": "No, thanks. I have a bag.",
+        "bn": "না, ধন্যবাদ। আমার কাছে একটা ব্যাগ আছে।"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Entschuldigung, wo sind die Paradeiser?",
+        "en": "Excuse me, where are the tomatoes?",
+        "bn": "মাফ করবেন, টমেটো কোথায়?",
+        "breakdown": [
+          {
+            "word": "Entschuldigung",
+            "en": "excuse me",
+            "grammar": "polite expression"
+          },
+          {
+            "word": "wo",
+            "en": "where",
+            "grammar": "question word"
+          },
+          {
+            "word": "sind",
+            "en": "are",
+            "grammar": "verb sein, plural form"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine or plural)"
+          },
+          {
+            "word": "Paradeiser",
+            "en": "tomatoes (Austrian)",
+            "grammar": "plural noun (singular: der Paradeiser)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Die Paradeiser sind dort links.",
+        "en": "The tomatoes are over there on the left.",
+        "bn": "টমেটো ওখানে বাঁ দিকে।",
+        "breakdown": [
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine or plural)"
+          },
+          {
+            "word": "Paradeiser",
+            "en": "tomatoes (Austrian)",
+            "grammar": "plural noun (singular: der Paradeiser)"
+          },
+          {
+            "word": "sind",
+            "en": "are",
+            "grammar": "verb sein, plural form"
+          },
+          {
+            "word": "dort",
+            "en": "there",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "links",
+            "en": "on the left",
+            "grammar": "adverb of place"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Danke! Haben Sie auch Karfiol?",
+        "en": "Thank you! Do you also have cauliflower?",
+        "bn": "ধন্যবাদ! আপনাদের কি ফুলকপিও আছে?",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Haben",
+            "en": "have",
+            "grammar": "verb haben, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "auch",
+            "en": "also, too",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Karfiol",
+            "article": "der",
+            "en": "cauliflower (Austrian)",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Heute gibt es leider keinen Karfiol.",
+        "en": "Unfortunately there is no cauliflower today.",
+        "bn": "দুঃখিত, আজ ফুলকপি নেই।",
+        "breakdown": [
+          {
+            "word": "Heute",
+            "en": "today",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "gibt",
+            "en": "(es gibt) there is/are",
+            "grammar": "verb geben, es gibt = there is"
+          },
+          {
+            "word": "es",
+            "en": "it; (es gibt) there is",
+            "grammar": "pronoun; es gibt = there is/are"
+          },
+          {
+            "word": "leider",
+            "en": "unfortunately",
+            "grammar": "adverb"
+          },
+          {
+            "word": "keinen",
+            "en": "no, not any",
+            "grammar": "kein, masculine accusative"
+          },
+          {
+            "word": "Karfiol",
+            "article": "der",
+            "en": "cauliflower (Austrian)",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Schade. Dann nehme ich einen Apfel und Erdäpfel.",
+        "en": "Too bad. Then I’ll take an apple and potatoes.",
+        "bn": "আফসোস। তাহলে আমি একটা আপেল আর আলু নেব।",
+        "breakdown": [
+          {
+            "word": "Schade",
+            "en": "too bad, what a pity",
+            "grammar": "exclamation"
+          },
+          {
+            "word": "Dann",
+            "en": "then",
+            "grammar": "adverb"
+          },
+          {
+            "word": "nehme",
+            "en": "take, will have",
+            "grammar": "verb nehmen, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "einen",
+            "en": "a, an",
+            "grammar": "indefinite article, masculine accusative"
+          },
+          {
+            "word": "Apfel",
+            "article": "der",
+            "en": "apple",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "Erdäpfel",
+            "en": "potatoes (Austrian)",
+            "grammar": "plural noun (singular: der Erdapfel)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Gern. Brauchen Sie ein Sackerl?",
+        "en": "Sure. Do you need a bag?",
+        "bn": "অবশ্যই। আপনার কি একটা ব্যাগ লাগবে?",
+        "breakdown": [
+          {
+            "word": "Gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Brauchen",
+            "en": "need",
+            "grammar": "verb brauchen, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "ein",
+            "en": "a, an",
+            "grammar": "indefinite article (masculine/neuter)"
+          },
+          {
+            "word": "Sackerl",
+            "article": "das",
+            "en": "(shopping) bag (Austrian)",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Nein, danke. Ich habe eine Tasche.",
+        "en": "No, thanks. I have a bag.",
+        "bn": "না, ধন্যবাদ। আমার কাছে একটা ব্যাগ আছে।",
+        "breakdown": [
+          {
+            "word": "Nein",
+            "en": "no",
+            "grammar": "answer word"
+          },
+          {
+            "word": "danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "habe",
+            "en": "have",
+            "grammar": "verb haben, ich form"
+          },
+          {
+            "word": "eine",
+            "en": "a, an",
+            "grammar": "indefinite article (feminine)"
+          },
+          {
+            "word": "Tasche",
+            "article": "die",
+            "en": "bag",
+            "grammar": "feminine noun"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Akkusativ: der → den, ein → einen",
+        "en": "After verbs like nehmen and brauchen, the object is in the accusative. Only masculine nouns change: der → den, ein → einen, kein → keinen.",
+        "example": "Ich nehme den Apfel. / Ich brauche einen Karfiol.",
+        "bnExplanation": "nehmen, brauchen ইত্যাদি ক্রিয়ার পরে কর্ম (object) Akkusativ-এ যায়। শুধু পুংলিঙ্গ (der) শব্দ বদলায়: der → den, ein → einen, kein → keinen।"
+      },
+      {
+        "point": "die und das bleiben gleich",
+        "en": "Feminine and neuter nouns do not change in the accusative: die → die, das → das, eine → eine, ein → ein.",
+        "example": "Ich brauche eine Tasche. / Brauchen Sie ein Sackerl?",
+        "bnExplanation": "স্ত্রীলিঙ্গ (die) ও ক্লীবলিঙ্গ (das) শব্দ Akkusativ-এ বদলায় না।"
+      },
+      {
+        "point": "Österreichische Wörter im Supermarkt",
+        "en": "In Austrian supermarkets you see Austrian words: Paradeiser (Tomate), Erdäpfel (Kartoffeln), Karfiol (Blumenkohl), Sackerl (Tüte).",
+        "example": "Ich nehme Erdäpfel und Paradeiser.",
+        "bnExplanation": "অস্ট্রিয়ার সুপারমার্কেটে অস্ট্রিয়ান শব্দ বেশি দেখা যায়: Paradeiser (টমেটো), Erdäpfel (আলু), Karfiol (ফুলকপি), Sackerl (ব্যাগ)।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 7,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "At the Billa checkout the cashier asks: „Brauchen Sie ein Sackerl?“ You have your own bag. What do you say?",
+          "options": [
+            "Nein, danke. Ich habe eine Tasche.",
+            "Ja, ich habe keinen Apfel.",
+            "Die Paradeiser sind dort links."
+          ],
+          "answer": 0,
+          "explanation": "„Sackerl“ is the Austrian word for a shopping bag. „Nein, danke. Ich habe eine Tasche.“ politely says you have your own."
+        },
+        {
+          "question": "What is the Austrian word for “tomato”?",
+          "options": [
+            "der Paradeiser",
+            "der Karfiol",
+            "der Erdapfel"
+          ],
+          "answer": 0,
+          "explanation": "Austria: der Paradeiser; Germany: die Tomate. Karfiol = cauliflower, Erdapfel = potato."
+        },
+        {
+          "question": "Complete: Ich brauche ___ Apfel.",
+          "options": [
+            "einen",
+            "ein",
+            "eine"
+          ],
+          "answer": 0,
+          "explanation": "Apfel is masculine (der Apfel). In the accusative, ein becomes einen."
+        },
+        {
+          "question": "Complete: Ich nehme ___ Milch.",
+          "options": [
+            "die",
+            "den",
+            "der"
+          ],
+          "answer": 0,
+          "explanation": "Milch is feminine (die Milch). Feminine nouns do not change in the accusative."
+        },
+        {
+          "question": "You cannot find the potatoes at Spar. What do you ask?",
+          "options": [
+            "Entschuldigung, wo sind die Erdäpfel?",
+            "Brauchen Sie ein Sackerl?",
+            "Heute gibt es keinen Karfiol."
+          ],
+          "answer": 0,
+          "explanation": "„Wo sind …?“ asks where something is. Erdäpfel = potatoes (Austrian)."
+        },
+        {
+          "question": "What does „Heute gibt es leider keinen Karfiol.“ mean?",
+          "options": [
+            "Unfortunately there is no cauliflower today.",
+            "The cauliflower is over there today.",
+            "I need a cauliflower today."
+          ],
+          "answer": 0,
+          "explanation": "„es gibt“ = there is; „keinen“ = no (kein, masculine accusative)."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Paradeiser",
+          "article": "der"
+        },
+        {
+          "noun": "Sackerl",
+          "article": "das"
+        },
+        {
+          "noun": "Milch",
+          "article": "die"
+        },
+        {
+          "noun": "Brot",
+          "article": "das"
+        },
+        {
+          "noun": "Kassa",
+          "article": "die"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "nehme",
+            "den",
+            "Apfel"
+          ],
+          "answer": "Ich nehme den Apfel."
+        },
+        {
+          "words": [
+            "Brauchen",
+            "Sie",
+            "ein",
+            "Sackerl"
+          ],
+          "answer": "Brauchen Sie ein Sackerl?"
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: Where are the tomatoes? (use the Austrian word)",
+          "promptBn": "অনুবাদ করুন: টমেটো কোথায়? (অস্ট্রিয়ান শব্দ ব্যবহার করুন)",
+          "answer": "Wo sind die Paradeiser?",
+          "acceptable": [
+            "Entschuldigung, wo sind die Paradeiser?"
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Ich brauche ___ Karfiol. (a)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Ich brauche ___ Karfiol. (একটি)",
+          "answer": "einen",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: No, thanks. I have a bag.",
+          "promptBn": "অনুবাদ করুন: না, ধন্যবাদ। আমার কাছে একটা ব্যাগ আছে।",
+          "answer": "Nein, danke. Ich habe eine Tasche.",
+          "acceptable": [
+            "Nein danke. Ich habe eine Tasche.",
+            "Nein danke, ich habe eine Tasche."
+          ]
+        },
+        {
+          "prompt": "Write the noun with its article: bag (Austrian word, at the supermarket)",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: ব্যাগ (অস্ট্রিয়ান শব্দ, সুপারমার্কেটে)",
+          "answer": "das Sackerl",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Entschuldigung, wo sind die Paradeiser?",
+        "Ich nehme einen Apfel und Erdäpfel."
+      ]
     },
     "review": false
   },
@@ -3923,17 +4444,489 @@ window.AustriaA1Days = [
       "Weights and quantities",
       "Prices and payment"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Deka",
+        "article": "das",
+        "plural": "die Deka (after numbers: zehn Deka)",
+        "en": "10 grams (Austrian unit)",
+        "bnNote": "১০ গ্রাম (অস্ট্রিয়ান একক)",
+        "austrianNote": "Austrian unit: 1 Deka = 10 g, so zehn Deka are 100 g. In Germany people say „100 Gramm“.",
+        "germanyTerm": "10 Gramm"
+      },
+      {
+        "de": "Kilo",
+        "article": "das",
+        "plural": "die Kilos (after numbers: zwei Kilo)",
+        "en": "kilo (1000 g)",
+        "bnNote": "কিলো (১০০০ গ্রাম)",
+        "austrianNote": null
+      },
+      {
+        "de": "Pfund",
+        "article": "das",
+        "plural": "die Pfunde (after numbers: zwei Pfund)",
+        "en": "pound (500 g)",
+        "bnNote": "পাউন্ড (৫০০ গ্রাম)",
+        "austrianNote": null
+      },
+      {
+        "de": "Stück",
+        "article": "das",
+        "plural": "die Stücke (after numbers: drei Stück)",
+        "en": "piece",
+        "bnNote": "টুকরা / পিস",
+        "austrianNote": null
+      },
+      {
+        "de": "Packung",
+        "article": "die",
+        "plural": "die Packungen",
+        "en": "packet, pack",
+        "bnNote": "প্যাকেট",
+        "austrianNote": null
+      },
+      {
+        "de": "Preis",
+        "article": "der",
+        "plural": "die Preise",
+        "en": "price",
+        "bnNote": "দাম",
+        "austrianNote": null
+      },
+      {
+        "de": "Euro",
+        "article": "der",
+        "plural": "die Euros (after numbers: fünf Euro)",
+        "en": "euro",
+        "bnNote": "ইউরো",
+        "austrianNote": null
+      },
+      {
+        "de": "Karte",
+        "article": "die",
+        "plural": "die Karten",
+        "en": "card (bank card)",
+        "bnNote": "কার্ড (ব্যাংক কার্ড)",
+        "austrianNote": null
+      },
+      {
+        "de": "Wurst",
+        "article": "die",
+        "plural": "die Würste",
+        "en": "sausage; cold cuts",
+        "bnNote": "সসেজ / কোল্ড কাট",
+        "austrianNote": null
+      },
+      {
+        "de": "kosten",
+        "article": null,
+        "plural": null,
+        "en": "to cost",
+        "bnNote": "দাম হওয়া",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Was kostet das?",
+        "en": "How much does that cost?",
+        "bn": "এর দাম কত?"
+      },
+      {
+        "de": "Zehn Deka Wurst, bitte.",
+        "en": "Ten Deka (100 g) of cold cuts, please.",
+        "bn": "দশ ডেকা (১০০ গ্রাম) সসেজ, দয়া করে।"
+      },
+      {
+        "de": "Mit Karte, bitte.",
+        "en": "By card, please.",
+        "bn": "কার্ডে দেব, দয়া করে।"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "B",
+        "de": "Grüß Gott! Was nehmen Sie?",
+        "en": "Hello! What would you like?",
+        "bn": "নমস্কার! আপনি কী নেবেন?",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "greeting expression"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "masculine noun; used in this greeting"
+          },
+          {
+            "word": "Was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "nehmen",
+            "en": "take, will have",
+            "grammar": "verb nehmen, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Zehn Deka Wurst, bitte.",
+        "en": "Ten Deka (100 g) of cold cuts, please.",
+        "bn": "দশ ডেকা (১০০ গ্রাম) সসেজ, দয়া করে।",
+        "breakdown": [
+          {
+            "word": "Zehn",
+            "en": "ten",
+            "grammar": "number"
+          },
+          {
+            "word": "Deka",
+            "article": "das",
+            "en": "10 grams (Austrian unit)",
+            "grammar": "neuter noun, unit (1 Deka = 10 g; 100 g = zehn Deka)"
+          },
+          {
+            "word": "Wurst",
+            "article": "die",
+            "en": "sausage, cold cuts",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "bitte",
+            "en": "please; (Bitte schön?) what would you like? / here you are",
+            "grammar": "politeness word"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Gern. Noch etwas?",
+        "en": "Sure. Anything else?",
+        "bn": "অবশ্যই। আর কিছু?",
+        "breakdown": [
+          {
+            "word": "Gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Noch",
+            "en": "else; still; (at the end of a wish) have a …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "etwas",
+            "en": "something; (Noch etwas?) anything else?",
+            "grammar": "pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja, ein Pfund Paradeiser. Was kostet das?",
+        "en": "Yes, a pound (500 g) of tomatoes. How much is that?",
+        "bn": "হ্যাঁ, এক পাউন্ড (৫০০ গ্রাম) টমেটো। এর দাম কত?",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "ein",
+            "en": "a, an",
+            "grammar": "indefinite article (masculine/neuter)"
+          },
+          {
+            "word": "Pfund",
+            "article": "das",
+            "en": "pound (500 g)",
+            "grammar": "neuter noun, unit"
+          },
+          {
+            "word": "Paradeiser",
+            "en": "tomatoes (Austrian)",
+            "grammar": "plural noun (singular: der Paradeiser)"
+          },
+          {
+            "word": "Was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "kostet",
+            "en": "costs",
+            "grammar": "verb kosten, er/sie/es form"
+          },
+          {
+            "word": "das",
+            "en": "that",
+            "grammar": "demonstrative pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Das sind zusammen sieben Euro zwanzig.",
+        "en": "That comes to seven euros twenty altogether.",
+        "bn": "সব মিলিয়ে সাত ইউরো বিশ সেন্ট।",
+        "breakdown": [
+          {
+            "word": "Das",
+            "en": "that",
+            "grammar": "demonstrative pronoun"
+          },
+          {
+            "word": "sind",
+            "en": "are",
+            "grammar": "verb sein, plural form"
+          },
+          {
+            "word": "zusammen",
+            "en": "together, altogether",
+            "grammar": "adverb"
+          },
+          {
+            "word": "sieben",
+            "en": "seven",
+            "grammar": "number"
+          },
+          {
+            "word": "Euro",
+            "article": "der",
+            "en": "euro",
+            "grammar": "masculine noun, currency (stays singular after numbers)"
+          },
+          {
+            "word": "zwanzig",
+            "en": "twenty",
+            "grammar": "number"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Mit Karte, bitte.",
+        "en": "By card, please.",
+        "bn": "কার্ডে দেব, দয়া করে।",
+        "breakdown": [
+          {
+            "word": "Mit",
+            "en": "with; by (Mit Karte = by card)",
+            "grammar": "preposition (fixed phrase here)"
+          },
+          {
+            "word": "Karte",
+            "article": "die",
+            "en": "card",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "bitte",
+            "en": "please; (Bitte schön?) what would you like? / here you are",
+            "grammar": "politeness word"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Danke schön! Auf Wiedersehen!",
+        "en": "Thank you very much! Goodbye!",
+        "bn": "অনেক ধন্যবাদ! আবার দেখা হবে!",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "schön",
+            "en": "nice; (Danke schön / Bitte schön) very much",
+            "grammar": "adjective / adverb"
+          },
+          {
+            "word": "Auf",
+            "en": "(Auf Wiedersehen) goodbye",
+            "grammar": "part of a fixed phrase"
+          },
+          {
+            "word": "Wiedersehen",
+            "en": "(Auf Wiedersehen) goodbye",
+            "grammar": "noun in a fixed phrase"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Deka, Kilo, Pfund",
+        "en": "Austrian quantities: 1 Deka = 10 g, so 100 g = zehn Deka. Ein Kilo = 1000 g, ein Pfund = 500 g.",
+        "example": "Zehn Deka Wurst, bitte. / Ein Kilo Erdäpfel, bitte.",
+        "bnExplanation": "অস্ট্রিয়ায় ওজন: ১ Deka = ১০ গ্রাম, তাই ১০০ গ্রাম = zehn Deka। ein Kilo = ১০০০ গ্রাম, ein Pfund = ৫০০ গ্রাম।"
+      },
+      {
+        "point": "Einheiten nach Zahlen",
+        "en": "After a number, units usually stay singular: zwei Kilo, drei Stück, zehn Deka, fünf Euro. Packung is different: zwei Packungen.",
+        "example": "Drei Stück, bitte. / Zwei Packungen Milch, bitte.",
+        "bnExplanation": "সংখ্যার পরে একক সাধারণত একবচনে থাকে: zwei Kilo, drei Stück, fünf Euro। তবে Packung-এর বহুবচন হয়: zwei Packungen।"
+      },
+      {
+        "point": "„Mit Karte, bitte.“ – fester Ausdruck",
+        "en": "„Mit Karte, bitte.“ is a fixed phrase for paying by card. The full form „mit der Karte“ uses a case you will learn on Day 15. For cash, say „Bar, bitte.“",
+        "example": "Zahlen Sie bar oder mit Karte? – Mit Karte, bitte.",
+        "bnExplanation": "„Mit Karte, bitte.“ একটি নির্দিষ্ট বাক্যাংশ — কার্ডে টাকা দিতে বলা হয়। নগদে দিতে চাইলে বলুন „Bar, bitte.“"
+      }
+    ],
     "practice": {
       "warmupFromDay": 8,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "At the deli counter you want 100 g of ham. What do you say in Austria?",
+          "options": [
+            "Zehn Deka Schinken, bitte.",
+            "Ein Deka Schinken, bitte.",
+            "Hundert Deka Schinken, bitte."
+          ],
+          "answer": 0,
+          "explanation": "1 Deka = 10 g, so 100 g = zehn Deka. „Hundert Deka“ would be a whole kilo."
+        },
+        {
+          "question": "How much is „ein Pfund“?",
+          "options": [
+            "500 g",
+            "1000 g",
+            "100 g"
+          ],
+          "answer": 0,
+          "explanation": "In everyday shopping ein Pfund = 500 g; ein Kilo = 1000 g."
+        },
+        {
+          "question": "The cashier at Hofer asks: „Zahlen Sie bar oder mit Karte?“ You want to pay by card.",
+          "options": [
+            "Mit Karte, bitte.",
+            "Bar, bitte.",
+            "Was kostet das?"
+          ],
+          "answer": 0,
+          "explanation": "„Mit Karte, bitte.“ = by card. „Bar“ means cash."
+        },
+        {
+          "question": "How do you ask the price?",
+          "options": [
+            "Was kostet das?",
+            "Wo ist das?",
+            "Wie heißt das?"
+          ],
+          "answer": 0,
+          "explanation": "„Was kostet das?“ = How much does that cost?"
+        },
+        {
+          "question": "Complete: Zwei ___ Milch, bitte. (packets)",
+          "options": [
+            "Packungen",
+            "Packung",
+            "Packunge"
+          ],
+          "answer": 0,
+          "explanation": "Packung is feminine and takes the plural after a number: zwei Packungen."
+        },
+        {
+          "question": "„Das sind sieben Euro zwanzig.“ How much is it?",
+          "options": [
+            "€7.20",
+            "€20.07",
+            "€27.00"
+          ],
+          "answer": 0,
+          "explanation": "„sieben Euro zwanzig“ = 7 euros and 20 cents."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Deka",
+          "article": "das"
+        },
+        {
+          "noun": "Packung",
+          "article": "die"
+        },
+        {
+          "noun": "Preis",
+          "article": "der"
+        },
+        {
+          "noun": "Karte",
+          "article": "die"
+        },
+        {
+          "noun": "Stück",
+          "article": "das"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Was",
+            "kostet",
+            "das"
+          ],
+          "answer": "Was kostet das?"
+        },
+        {
+          "words": [
+            "Ein",
+            "Pfund",
+            "kostet",
+            "drei",
+            "Euro"
+          ],
+          "answer": "Ein Pfund kostet drei Euro."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: How much does that cost?",
+          "promptBn": "অনুবাদ করুন: এর দাম কত?",
+          "answer": "Was kostet das?",
+          "acceptable": []
+        },
+        {
+          "prompt": "Fill in the blank: 100 g = zehn ___ (Austrian unit)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: ১০০ গ্রাম = zehn ___ (অস্ট্রিয়ান একক)",
+          "answer": "Deka",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: By card, please.",
+          "promptBn": "অনুবাদ করুন: কার্ডে দেব, দয়া করে।",
+          "answer": "Mit Karte, bitte.",
+          "acceptable": [
+            "Mit Karte bitte"
+          ]
+        },
+        {
+          "prompt": "Write the noun with its article: packet",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: প্যাকেট",
+          "answer": "die Packung",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Zehn Deka Wurst, bitte.",
+        "Was kostet das?",
+        "Mit Karte, bitte."
+      ]
     },
     "review": false
   },
@@ -3946,17 +4939,547 @@ window.AustriaA1Days = [
       "Bakery and neighborhood shop vocabulary",
       "Polite requests"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Semmel",
+        "article": "die",
+        "plural": "die Semmeln",
+        "en": "bread roll",
+        "bnNote": "ছোট গোল রুটি (বান)",
+        "austrianNote": "In Austria „die Semmel“; in Germany usually „das Brötchen“.",
+        "germanyTerm": "das Brötchen"
+      },
+      {
+        "de": "Topfen",
+        "article": "der",
+        "plural": "— (usually no plural)",
+        "en": "quark (curd cheese)",
+        "bnNote": "কোয়ার্ক (নরম ছানা জাতীয় পনির)",
+        "austrianNote": "In Austria „der Topfen“; in Germany „der Quark“. Topfen is quark, not cream cheese (Frischkäse).",
+        "germanyTerm": "der Quark"
+      },
+      {
+        "de": "Kipferl",
+        "article": "das",
+        "plural": "die Kipferl",
+        "en": "crescent roll",
+        "bnNote": "বাঁকা (চাঁদের মতো) রুটি",
+        "austrianNote": "In Austria „das Kipferl“; in Germany often „das Hörnchen“.",
+        "germanyTerm": "das Hörnchen",
+        "needsReview": true,
+        "reviewNote": "Check the plural „die Kipferl“ (colloquially also „Kipferln“)."
+      },
+      {
+        "de": "Marmelade",
+        "article": "die",
+        "plural": "die Marmeladen",
+        "en": "jam",
+        "bnNote": "জ্যাম",
+        "austrianNote": null
+      },
+      {
+        "de": "Gebäck",
+        "article": "das",
+        "plural": "— (usually no plural)",
+        "en": "baked goods, pastries",
+        "bnNote": "বেকারির খাবার / পেস্ট্রি",
+        "austrianNote": null
+      },
+      {
+        "de": "Bäckerei",
+        "article": "die",
+        "plural": "die Bäckereien",
+        "en": "bakery",
+        "bnNote": "বেকারি",
+        "austrianNote": null
+      },
+      {
+        "de": "Greißler",
+        "article": "der",
+        "plural": "die Greißler",
+        "en": "small neighbourhood grocer",
+        "bnNote": "পাড়ার ছোট মুদি দোকানদার",
+        "austrianNote": "Austrian word for a small neighbourhood grocery shop or its owner.",
+        "germanyTerm": "der Tante-Emma-Laden",
+        "needsReview": true,
+        "reviewNote": "Check the German (Germany) equivalent and whether Greißler means the shop, the owner, or both."
+      },
+      {
+        "de": "Butter",
+        "article": "die",
+        "plural": "— (usually no plural)",
+        "en": "butter",
+        "bnNote": "মাখন",
+        "austrianNote": null
+      },
+      {
+        "de": "Schwarzbrot",
+        "article": "das",
+        "plural": "die Schwarzbrote",
+        "en": "dark (rye) bread",
+        "bnNote": "কালো (রাই) রুটি",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Ich hätte gern eine Semmel.",
+        "en": "I’d like a bread roll.",
+        "bn": "আমি একটা সেমেল (বান রুটি) নিতে চাই।"
+      },
+      {
+        "de": "Haben Sie Topfen?",
+        "en": "Do you have quark?",
+        "bn": "আপনার কাছে কি টপফেন (কোয়ার্ক) আছে?"
+      },
+      {
+        "de": "Das ist alles, danke.",
+        "en": "That’s all, thank you.",
+        "bn": "এই-ই সব, ধন্যবাদ।"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "B",
+        "de": "Guten Morgen! Bitte schön?",
+        "en": "Good morning! What would you like?",
+        "bn": "সুপ্রভাত! কী দেব?",
+        "breakdown": [
+          {
+            "word": "Guten",
+            "en": "good",
+            "grammar": "adjective, accusative masculine form"
+          },
+          {
+            "word": "Morgen",
+            "article": "der",
+            "en": "morning",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Bitte",
+            "en": "please; (Bitte schön?) what would you like? / here you are",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "schön",
+            "en": "nice; (Danke schön / Bitte schön) very much",
+            "grammar": "adjective / adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Guten Morgen! Ich hätte gern vier Semmeln.",
+        "en": "Good morning! I’d like four bread rolls.",
+        "bn": "সুপ্রভাত! আমি চারটা সেমেল (বান রুটি) নিতে চাই।",
+        "breakdown": [
+          {
+            "word": "Guten",
+            "en": "good",
+            "grammar": "adjective, accusative masculine form"
+          },
+          {
+            "word": "Morgen",
+            "article": "der",
+            "en": "morning",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "hätte",
+            "en": "(Ich hätte gern …) I would like …",
+            "grammar": "polite form of haben (fixed phrase)"
+          },
+          {
+            "word": "gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "vier",
+            "en": "four",
+            "grammar": "number"
+          },
+          {
+            "word": "Semmeln",
+            "en": "bread rolls (Austrian)",
+            "grammar": "plural noun (singular: die Semmel)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Gern. Sonst noch etwas?",
+        "en": "Sure. Anything else?",
+        "bn": "অবশ্যই। আর কিছু?",
+        "breakdown": [
+          {
+            "word": "Gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Sonst",
+            "en": "otherwise; (Sonst noch etwas?) anything else?",
+            "grammar": "adverb"
+          },
+          {
+            "word": "noch",
+            "en": "else; still; (at the end of a wish) have a …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "etwas",
+            "en": "something; (Noch etwas?) anything else?",
+            "grammar": "pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Haben Sie Topfen?",
+        "en": "Do you have quark (Topfen)?",
+        "bn": "আপনার কাছে কি টপফেন (কোয়ার্ক) আছে?",
+        "breakdown": [
+          {
+            "word": "Haben",
+            "en": "have",
+            "grammar": "verb haben, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "Topfen",
+            "article": "der",
+            "en": "quark (curd cheese)",
+            "grammar": "masculine noun (Austrian)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, natürlich. Eine Packung?",
+        "en": "Yes, of course. One packet?",
+        "bn": "হ্যাঁ, অবশ্যই। এক প্যাকেট?",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "natürlich",
+            "en": "of course",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Eine",
+            "en": "a, an",
+            "grammar": "indefinite article (feminine)"
+          },
+          {
+            "word": "Packung",
+            "article": "die",
+            "en": "packet",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja, bitte. Und eine Marmelade. Das ist alles.",
+        "en": "Yes, please. And a jar of jam. That’s all.",
+        "bn": "হ্যাঁ, দয়া করে। আর একটা জ্যাম। এই-ই সব।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "bitte",
+            "en": "please; (Bitte schön?) what would you like? / here you are",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "eine",
+            "en": "a, an",
+            "grammar": "indefinite article (feminine)"
+          },
+          {
+            "word": "Marmelade",
+            "article": "die",
+            "en": "jam",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Das",
+            "en": "that",
+            "grammar": "demonstrative pronoun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "alles",
+            "en": "everything, all",
+            "grammar": "pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Das macht fünf Euro vierzig.",
+        "en": "That comes to five euros forty.",
+        "bn": "মোট পাঁচ ইউরো চল্লিশ সেন্ট।",
+        "breakdown": [
+          {
+            "word": "Das",
+            "en": "that",
+            "grammar": "demonstrative pronoun"
+          },
+          {
+            "word": "macht",
+            "en": "(Das macht …) that comes to …",
+            "grammar": "verb machen, er/sie/es form"
+          },
+          {
+            "word": "fünf",
+            "en": "five",
+            "grammar": "number"
+          },
+          {
+            "word": "Euro",
+            "article": "der",
+            "en": "euro",
+            "grammar": "masculine noun, currency (stays singular after numbers)"
+          },
+          {
+            "word": "vierzig",
+            "en": "forty",
+            "grammar": "number"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Bitte schön. Danke und auf Wiedersehen!",
+        "en": "Here you are. Thank you and goodbye!",
+        "bn": "এই নিন। ধন্যবাদ, আবার দেখা হবে!",
+        "breakdown": [
+          {
+            "word": "Bitte",
+            "en": "please; (Bitte schön?) what would you like? / here you are",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "schön",
+            "en": "nice; (Danke schön / Bitte schön) very much",
+            "grammar": "adjective / adverb"
+          },
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "auf",
+            "en": "(Auf Wiedersehen) goodbye",
+            "grammar": "part of a fixed phrase"
+          },
+          {
+            "word": "Wiedersehen",
+            "en": "(Auf Wiedersehen) goodbye",
+            "grammar": "noun in a fixed phrase"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "„Ich hätte gern …“ – höflich bestellen",
+        "en": "„Ich hätte gern …“ is a very polite, common way to ask for something in a shop. Learn it as a fixed phrase.",
+        "example": "Ich hätte gern eine Semmel.",
+        "bnExplanation": "দোকানে ভদ্রভাবে কিছু চাইতে „Ich hätte gern …“ বলা হয়। এটি একটি নির্দিষ্ট বাক্যাংশ হিসেবে শিখুন।"
+      },
+      {
+        "point": "„Haben Sie …?“ – fragen, ob es etwas gibt",
+        "en": "Ask whether a shop has something with „Haben Sie …?“. In a yes/no question the verb comes first.",
+        "example": "Haben Sie Topfen? – Ja, natürlich.",
+        "bnExplanation": "দোকানে কিছু আছে কি না জানতে „Haben Sie …?“ বলুন। হ্যাঁ/না প্রশ্নে ক্রিয়া প্রথমে বসে।"
+      },
+      {
+        "point": "Topfen ≠ Frischkäse",
+        "en": "Topfen is quark (a soft curd cheese), not cream cheese. Cream cheese is Frischkäse.",
+        "example": "Ich hätte gern Topfen.",
+        "bnExplanation": "Topfen হলো কোয়ার্ক (নরম ছানা জাতীয় পনির), ক্রিম চিজ নয়। ক্রিম চিজকে বলে Frischkäse।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 9,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "What is „Topfen“?",
+          "options": [
+            "quark (curd cheese)",
+            "cream cheese",
+            "butter"
+          ],
+          "answer": 0,
+          "explanation": "Topfen is the Austrian word for quark (Quark in Germany). It is not cream cheese (Frischkäse)."
+        },
+        {
+          "question": "At the bakery you want a bread roll. What do you say?",
+          "options": [
+            "Ich hätte gern eine Semmel.",
+            "Ich habe eine Semmel.",
+            "Wo ist die Semmel?"
+          ],
+          "answer": 0,
+          "explanation": "„Ich hätte gern …“ = I’d like … (polite). Semmel is the Austrian word for a bread roll."
+        },
+        {
+          "question": "What do people in Germany usually call „die Semmel“?",
+          "options": [
+            "das Brötchen",
+            "das Kipferl",
+            "das Gebäck"
+          ],
+          "answer": 0,
+          "explanation": "In Germany a bread roll is usually „das Brötchen“; in Austria „die Semmel“."
+        },
+        {
+          "question": "You want to know if the Greißler has jam. What do you ask?",
+          "options": [
+            "Haben Sie Marmelade?",
+            "Ich bin Marmelade.",
+            "Was kostet Marmelade?"
+          ],
+          "answer": 0,
+          "explanation": "„Haben Sie …?“ asks if a shop has something. „Was kostet …?“ asks the price."
+        },
+        {
+          "question": "Complete: Ich hätte gern vier ___ . (bread rolls)",
+          "options": [
+            "Semmeln",
+            "Semmel",
+            "Semmels"
+          ],
+          "answer": 0,
+          "explanation": "die Semmel → plural die Semmeln."
+        },
+        {
+          "question": "The shop assistant asks „Sonst noch etwas?“ You don’t need anything else. You say:",
+          "options": [
+            "Das ist alles, danke.",
+            "Ja, natürlich.",
+            "Bitte schön?"
+          ],
+          "answer": 0,
+          "explanation": "„Sonst noch etwas?“ = Anything else? „Das ist alles.“ = That’s all."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Semmel",
+          "article": "die"
+        },
+        {
+          "noun": "Topfen",
+          "article": "der"
+        },
+        {
+          "noun": "Gebäck",
+          "article": "das"
+        },
+        {
+          "noun": "Bäckerei",
+          "article": "die"
+        },
+        {
+          "noun": "Kipferl",
+          "article": "das"
+        },
+        {
+          "noun": "Greißler",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "hätte",
+            "gern",
+            "eine",
+            "Semmel"
+          ],
+          "answer": "Ich hätte gern eine Semmel."
+        },
+        {
+          "words": [
+            "Haben",
+            "Sie",
+            "Topfen"
+          ],
+          "answer": "Haben Sie Topfen?"
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: I’d like a bread roll. (Austrian word)",
+          "promptBn": "অনুবাদ করুন: আমি একটা বান রুটি নিতে চাই। (অস্ট্রিয়ান শব্দ)",
+          "answer": "Ich hätte gern eine Semmel.",
+          "acceptable": [
+            "Ich hätte gerne eine Semmel."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: ___ Sie Marmelade? (Do you have …?)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: ___ Sie Marmelade? (আপনার কাছে কি … আছে?)",
+          "answer": "Haben",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: quark (Austrian word)",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: কোয়ার্ক (অস্ট্রিয়ান শব্দ)",
+          "answer": "der Topfen",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: That’s all, thank you.",
+          "promptBn": "অনুবাদ করুন: এই-ই সব, ধন্যবাদ।",
+          "answer": "Das ist alles, danke.",
+          "acceptable": [
+            "Das ist alles. Danke.",
+            "Das ist alles danke"
+          ]
+        }
+      ],
+      "speakingPrompts": [
+        "Ich hätte gern zwei Semmeln.",
+        "Haben Sie Topfen?"
+      ]
     },
     "review": false
   },
@@ -3969,17 +5492,551 @@ window.AustriaA1Days = [
       "Café and restaurant vocabulary",
       "Ordering and paying"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Melange",
+        "article": "die",
+        "plural": "die Melangen",
+        "en": "Viennese coffee with milk and milk foam",
+        "bnNote": "দুধ ও দুধের ফেনাসহ ভিয়েনার কফি",
+        "austrianNote": "A typical coffee in the Viennese Kaffeehaus, similar to a cappuccino.",
+        "needsReview": true,
+        "reviewNote": "Check the description of Melange (similar to cappuccino) and the plural „die Melangen“."
+      },
+      {
+        "de": "Verlängerte",
+        "article": "der",
+        "plural": "die Verlängerten",
+        "en": "espresso topped up with hot water",
+        "bnNote": "গরম পানি মেশানো হালকা এসপ্রেসো",
+        "austrianNote": "Austrian coffee: an espresso lengthened with hot water. It is an adjective noun: der Verlängerte, ein Verlängerter, einen Verlängerten.",
+        "needsReview": true,
+        "reviewNote": "Check the coffee description and the adjective-noun forms (der Verlängerte / ein Verlängerter / die Verlängerten)."
+      },
+      {
+        "de": "Braune",
+        "article": "der",
+        "plural": "die Braunen",
+        "en": "coffee with a little milk or cream (kleiner/großer Brauner)",
+        "bnNote": "সামান্য দুধ বা ক্রিম দেওয়া কফি",
+        "austrianNote": "Viennese coffee: ein kleiner Brauner (single) or ein großer Brauner (double), espresso served with a little milk or cream.",
+        "needsReview": true,
+        "reviewNote": "Check the description of kleiner/großer Brauner and the adjective-noun forms."
+      },
+      {
+        "de": "Schnitzel",
+        "article": "das",
+        "plural": "die Schnitzel",
+        "en": "schnitzel (thin breaded cutlet)",
+        "bnNote": "ব্রেডক্রাম্ব দিয়ে ভাজা পাতলা মাংসের টুকরা",
+        "austrianNote": null
+      },
+      {
+        "de": "Kaffeehaus",
+        "article": "das",
+        "plural": "die Kaffeehäuser",
+        "en": "coffee house (traditional Viennese café)",
+        "bnNote": "কফিহাউস (ভিয়েনার ঐতিহ্যবাহী ক্যাফে)",
+        "austrianNote": "The traditional Viennese café; in Germany you usually say „das Café“.",
+        "germanyTerm": "das Café"
+      },
+      {
+        "de": "Beisl",
+        "article": "das",
+        "plural": "die Beisln",
+        "en": "simple traditional pub-restaurant",
+        "bnNote": "সাধারণ ঐতিহ্যবাহী রেস্তোরাঁ ও পানশালা",
+        "austrianNote": "Austrian (especially Viennese) word for a simple, traditional pub-restaurant; in Germany „die Kneipe“.",
+        "germanyTerm": "die Kneipe",
+        "needsReview": true,
+        "reviewNote": "Check the plural („die Beisln“) and the Germany equivalent („die Kneipe“)."
+      },
+      {
+        "de": "Trinkgeld",
+        "article": "das",
+        "plural": "die Trinkgelder",
+        "en": "tip (money)",
+        "bnNote": "বখশিশ (টিপস)",
+        "austrianNote": null
+      },
+      {
+        "de": "Rechnung",
+        "article": "die",
+        "plural": "die Rechnungen",
+        "en": "bill, check",
+        "bnNote": "বিল",
+        "austrianNote": null
+      },
+      {
+        "de": "Kellner",
+        "article": "der",
+        "plural": "die Kellner",
+        "en": "waiter",
+        "bnNote": "ওয়েটার",
+        "austrianNote": null
+      },
+      {
+        "de": "bestellen",
+        "article": null,
+        "plural": null,
+        "en": "to order",
+        "bnNote": "অর্ডার করা",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Ich nehme eine Melange, bitte.",
+        "en": "I’ll have a Melange, please.",
+        "bn": "আমি একটা মেলাঞ্জ নেব, দয়া করে।"
+      },
+      {
+        "de": "Zahlen, bitte!",
+        "en": "The bill, please!",
+        "bn": "দয়া করে বিলটা দিন!"
+      },
+      {
+        "de": "Stimmt so.",
+        "en": "Keep the change.",
+        "bn": "বাকিটা রেখে দিন।"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "B",
+        "de": "Grüß Gott! Was bekommen Sie?",
+        "en": "Hello! What would you like?",
+        "bn": "নমস্কার! আপনি কী নেবেন?",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "greeting expression"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "masculine noun; used in this greeting"
+          },
+          {
+            "word": "Was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "bekommen",
+            "en": "get; (Was bekommen Sie?) what would you like?",
+            "grammar": "verb bekommen, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ich nehme eine Melange und ein Stück Sachertorte.",
+        "en": "I’ll have a Melange and a piece of Sachertorte.",
+        "bn": "আমি একটা মেলাঞ্জ আর এক টুকরা জাখারটর্টে (চকলেট কেক) নেব।",
+        "breakdown": [
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "nehme",
+            "en": "take, will have",
+            "grammar": "verb nehmen, ich form"
+          },
+          {
+            "word": "eine",
+            "en": "a, an",
+            "grammar": "indefinite article (feminine)"
+          },
+          {
+            "word": "Melange",
+            "article": "die",
+            "en": "Melange (Viennese milk coffee)",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "ein",
+            "en": "a, an",
+            "grammar": "indefinite article (masculine/neuter)"
+          },
+          {
+            "word": "Stück",
+            "article": "das",
+            "en": "piece",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "Sachertorte",
+            "article": "die",
+            "en": "Sachertorte (Viennese chocolate cake)",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Sehr gern. Möchten Sie auch ein Glas Wasser?",
+        "en": "Certainly. Would you also like a glass of water?",
+        "bn": "অবশ্যই। আপনি কি এক গ্লাস পানিও নেবেন?",
+        "breakdown": [
+          {
+            "word": "Sehr",
+            "en": "very",
+            "grammar": "adverb"
+          },
+          {
+            "word": "gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Möchten",
+            "en": "would like",
+            "grammar": "modal verb möchten, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "auch",
+            "en": "also, too",
+            "grammar": "adverb"
+          },
+          {
+            "word": "ein",
+            "en": "a, an",
+            "grammar": "indefinite article (masculine/neuter)"
+          },
+          {
+            "word": "Glas",
+            "article": "das",
+            "en": "glass",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "Wasser",
+            "article": "das",
+            "en": "water",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja, bitte.",
+        "en": "Yes, please.",
+        "bn": "হ্যাঁ, দয়া করে।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "bitte",
+            "en": "please; (Bitte schön?) what would you like? / here you are",
+            "grammar": "politeness word"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Zahlen, bitte!",
+        "en": "The bill, please!",
+        "bn": "দয়া করে বিলটা দিন!",
+        "breakdown": [
+          {
+            "word": "Zahlen",
+            "en": "pay; (Zahlen, bitte!) the bill, please",
+            "grammar": "verb zahlen, infinitive"
+          },
+          {
+            "word": "bitte",
+            "en": "please; (Bitte schön?) what would you like? / here you are",
+            "grammar": "politeness word"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Das macht acht Euro neunzig.",
+        "en": "That comes to eight euros ninety.",
+        "bn": "মোট আট ইউরো নব্বই সেন্ট।",
+        "breakdown": [
+          {
+            "word": "Das",
+            "en": "that",
+            "grammar": "demonstrative pronoun"
+          },
+          {
+            "word": "macht",
+            "en": "(Das macht …) that comes to …",
+            "grammar": "verb machen, er/sie/es form"
+          },
+          {
+            "word": "acht",
+            "en": "eight",
+            "grammar": "number"
+          },
+          {
+            "word": "Euro",
+            "article": "der",
+            "en": "euro",
+            "grammar": "masculine noun, currency (stays singular after numbers)"
+          },
+          {
+            "word": "neunzig",
+            "en": "ninety",
+            "grammar": "number"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Zehn Euro. Stimmt so.",
+        "en": "Ten euros. Keep the change.",
+        "bn": "দশ ইউরো। বাকিটা রেখে দিন।",
+        "breakdown": [
+          {
+            "word": "Zehn",
+            "en": "ten",
+            "grammar": "number"
+          },
+          {
+            "word": "Euro",
+            "article": "der",
+            "en": "euro",
+            "grammar": "masculine noun, currency (stays singular after numbers)"
+          },
+          {
+            "word": "Stimmt",
+            "en": "(Stimmt so.) keep the change",
+            "grammar": "verb stimmen, er/sie/es form"
+          },
+          {
+            "word": "so",
+            "en": "(Stimmt so) like that",
+            "grammar": "adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Danke schön! Einen schönen Tag noch!",
+        "en": "Thank you very much! Have a nice day!",
+        "bn": "অনেক ধন্যবাদ! আপনার দিনটি ভালো কাটুক!",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "schön",
+            "en": "nice; (Danke schön / Bitte schön) very much",
+            "grammar": "adjective / adverb"
+          },
+          {
+            "word": "Einen",
+            "en": "a, an",
+            "grammar": "indefinite article, masculine accusative"
+          },
+          {
+            "word": "schönen",
+            "en": "nice",
+            "grammar": "adjective, masculine accusative (einen schönen Tag)"
+          },
+          {
+            "word": "Tag",
+            "article": "der",
+            "en": "day",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "noch",
+            "en": "else; still; (at the end of a wish) have a …",
+            "grammar": "adverb"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Bestellen: „Ich nehme …“",
+        "en": "To order, say „Ich nehme …“ (I’ll have …). Masculine nouns take einen: Ich nehme einen Verlängerten.",
+        "example": "Ich nehme eine Melange. / Ich nehme einen Verlängerten.",
+        "bnExplanation": "অর্ডার দিতে „Ich nehme …“ বলুন। পুংলিঙ্গ শব্দের আগে einen হয়: Ich nehme einen Verlängerten।"
+      },
+      {
+        "point": "„Zahlen, bitte!“ und „Stimmt so.“",
+        "en": "Ask for the bill with „Zahlen, bitte!“. When you pay, you can round up and say „Stimmt so.“ (keep the change); the difference is the tip (Trinkgeld).",
+        "example": "Das macht acht Euro neunzig. – Zehn Euro. Stimmt so.",
+        "bnExplanation": "বিল চাইতে „Zahlen, bitte!“ বলুন। টাকা দেওয়ার সময় একটু বেশি দিয়ে „Stimmt so.“ বললে বাকিটা বখশিশ (Trinkgeld) হিসেবে থাকে।",
+        "needsReview": true,
+        "reviewNote": "Check the description of tipping by rounding up in Austria (no amount is stated on purpose)."
+      }
+    ],
     "practice": {
       "warmupFromDay": 10,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "In a Viennese Kaffeehaus you want to pay. What do you call to the waiter?",
+          "options": [
+            "Zahlen, bitte!",
+            "Stimmt so.",
+            "Grüß Gott!"
+          ],
+          "answer": 0,
+          "explanation": "„Zahlen, bitte!“ asks for the bill."
+        },
+        {
+          "question": "The bill is €8.90. You give €10 and want the waiter to keep the rest. You say:",
+          "options": [
+            "Zehn Euro. Stimmt so.",
+            "Zehn Euro. Zahlen, bitte!",
+            "Zehn Euro. Was kostet das?"
+          ],
+          "answer": 0,
+          "explanation": "„Stimmt so.“ = keep the change; the difference is the tip (Trinkgeld)."
+        },
+        {
+          "question": "Complete: Ich nehme ___ Melange.",
+          "options": [
+            "eine",
+            "einen",
+            "ein"
+          ],
+          "answer": 0,
+          "explanation": "die Melange is feminine: eine stays eine in the accusative."
+        },
+        {
+          "question": "What is „ein Verlängerter“ in an Austrian café?",
+          "options": [
+            "an espresso topped up with hot water",
+            "a glass of water",
+            "a large beer"
+          ],
+          "answer": 0,
+          "explanation": "In Austria „ein Verlängerter“ is an espresso lengthened with hot water.",
+          "needsReview": true,
+          "reviewNote": "Same coffee description as the Day 11 vocabulary item „der Verlängerte“."
+        },
+        {
+          "question": "What does a waiter mean with „Was bekommen Sie?“",
+          "options": [
+            "What would you like?",
+            "What do you earn?",
+            "Where are you from?"
+          ],
+          "answer": 0,
+          "explanation": "Waiters often ask „Was bekommen Sie?“ = What would you like (to order)?"
+        },
+        {
+          "question": "Which word means “tip”?",
+          "options": [
+            "das Trinkgeld",
+            "die Rechnung",
+            "der Kellner"
+          ],
+          "answer": 0,
+          "explanation": "das Trinkgeld = tip; die Rechnung = bill; der Kellner = waiter."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Melange",
+          "article": "die"
+        },
+        {
+          "noun": "Schnitzel",
+          "article": "das"
+        },
+        {
+          "noun": "Trinkgeld",
+          "article": "das"
+        },
+        {
+          "noun": "Rechnung",
+          "article": "die"
+        },
+        {
+          "noun": "Kellner",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "nehme",
+            "ein",
+            "Schnitzel"
+          ],
+          "answer": "Ich nehme ein Schnitzel."
+        },
+        {
+          "words": [
+            "Ich",
+            "möchte",
+            "eine",
+            "Melange"
+          ],
+          "answer": "Ich möchte eine Melange."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: The bill, please!",
+          "promptBn": "অনুবাদ করুন: দয়া করে বিলটা দিন!",
+          "answer": "Zahlen, bitte!",
+          "acceptable": [
+            "Zahlen bitte",
+            "Die Rechnung, bitte!",
+            "Die Rechnung bitte"
+          ]
+        },
+        {
+          "prompt": "Translate: I’ll have a Melange, please.",
+          "promptBn": "অনুবাদ করুন: আমি একটা মেলাঞ্জ নেব, দয়া করে।",
+          "answer": "Ich nehme eine Melange, bitte.",
+          "acceptable": [
+            "Ich nehme eine Melange bitte",
+            "Ich nehme eine Melange."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Ich nehme ___ Verlängerten. (a)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Ich nehme ___ Verlängerten. (একটি)",
+          "answer": "einen",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: Keep the change.",
+          "promptBn": "অনুবাদ করুন: বাকিটা রেখে দিন।",
+          "answer": "Stimmt so.",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Ich nehme eine Melange, bitte.",
+        "Zahlen, bitte!"
+      ]
     },
     "review": false
   },
@@ -3992,17 +6049,537 @@ window.AustriaA1Days = [
       "Likes and dislikes",
       "Preferences and polite wishes"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "mögen",
+        "article": null,
+        "plural": null,
+        "en": "to like",
+        "bnNote": "পছন্দ করা",
+        "austrianNote": null
+      },
+      {
+        "de": "gern",
+        "article": null,
+        "plural": null,
+        "en": "gladly; (with a verb) to like doing",
+        "bnNote": "ভালোবেসে / পছন্দ করে (কোনো কাজ)",
+        "austrianNote": null
+      },
+      {
+        "de": "lieber",
+        "article": null,
+        "plural": null,
+        "en": "rather, prefer",
+        "bnNote": "বরং / বেশি পছন্দ",
+        "austrianNote": null
+      },
+      {
+        "de": "Fisch",
+        "article": "der",
+        "plural": "die Fische",
+        "en": "fish",
+        "bnNote": "মাছ",
+        "austrianNote": null
+      },
+      {
+        "de": "Fleisch",
+        "article": "das",
+        "plural": "— (usually no plural)",
+        "en": "meat",
+        "bnNote": "মাংস",
+        "austrianNote": null
+      },
+      {
+        "de": "Gemüse",
+        "article": "das",
+        "plural": "— (usually no plural)",
+        "en": "vegetables",
+        "bnNote": "সবজি",
+        "austrianNote": null
+      },
+      {
+        "de": "Obst",
+        "article": "das",
+        "plural": "— (usually no plural)",
+        "en": "fruit",
+        "bnNote": "ফল",
+        "austrianNote": null
+      },
+      {
+        "de": "Tee",
+        "article": "der",
+        "plural": "die Tees",
+        "en": "tea",
+        "bnNote": "চা",
+        "austrianNote": null
+      },
+      {
+        "de": "Reis",
+        "article": "der",
+        "plural": "— (usually no plural)",
+        "en": "rice",
+        "bnNote": "ভাত / চাল",
+        "austrianNote": null
+      },
+      {
+        "de": "Kuchen",
+        "article": "der",
+        "plural": "die Kuchen",
+        "en": "cake",
+        "bnNote": "কেক",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Ich mag Reis und Fisch.",
+        "en": "I like rice and fish.",
+        "bn": "আমি ভাত আর মাছ পছন্দ করি।"
+      },
+      {
+        "de": "Ich trinke gern Tee.",
+        "en": "I like drinking tea.",
+        "bn": "আমি চা খেতে ভালোবাসি।"
+      },
+      {
+        "de": "Ich möchte lieber Wasser.",
+        "en": "I’d rather have water.",
+        "bn": "আমি বরং পানি নেব।"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Was isst du gern?",
+        "en": "What do you like to eat?",
+        "bn": "তুমি কী খেতে পছন্দ করো?",
+        "breakdown": [
+          {
+            "word": "Was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "isst",
+            "en": "eat",
+            "grammar": "verb essen, du form (e → i)"
+          },
+          {
+            "word": "du",
+            "en": "you",
+            "grammar": "informal pronoun"
+          },
+          {
+            "word": "gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ich esse gern Reis und Gemüse. Und du?",
+        "en": "I like eating rice and vegetables. And you?",
+        "bn": "আমি ভাত আর সবজি খেতে পছন্দ করি। আর তুমি?",
+        "breakdown": [
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "esse",
+            "en": "eat",
+            "grammar": "verb essen, ich form"
+          },
+          {
+            "word": "gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Reis",
+            "article": "der",
+            "en": "rice",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "Gemüse",
+            "article": "das",
+            "en": "vegetables",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "du",
+            "en": "you",
+            "grammar": "informal pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ich mag Fisch, aber ich mag kein Fleisch.",
+        "en": "I like fish, but I don’t like meat.",
+        "bn": "আমি মাছ পছন্দ করি, কিন্তু মাংস পছন্দ করি না।",
+        "breakdown": [
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "mag",
+            "en": "like",
+            "grammar": "verb mögen, ich form"
+          },
+          {
+            "word": "Fisch",
+            "article": "der",
+            "en": "fish",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "aber",
+            "en": "but",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "kein",
+            "en": "no, not any",
+            "grammar": "negative article (neuter)"
+          },
+          {
+            "word": "Fleisch",
+            "article": "das",
+            "en": "meat",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Magst du Kuchen?",
+        "en": "Do you like cake?",
+        "bn": "তুমি কি কেক পছন্দ করো?",
+        "breakdown": [
+          {
+            "word": "Magst",
+            "en": "like",
+            "grammar": "verb mögen, du form"
+          },
+          {
+            "word": "du",
+            "en": "you",
+            "grammar": "informal pronoun"
+          },
+          {
+            "word": "Kuchen",
+            "article": "der",
+            "en": "cake",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja, sehr gern! Aber heute möchte ich lieber Obst.",
+        "en": "Yes, very much! But today I’d rather have fruit.",
+        "bn": "হ্যাঁ, খুব! কিন্তু আজ আমি বরং ফল নেব।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "sehr",
+            "en": "very",
+            "grammar": "adverb"
+          },
+          {
+            "word": "gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Aber",
+            "en": "but",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "heute",
+            "en": "today",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "möchte",
+            "en": "would like",
+            "grammar": "modal verb möchten, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "lieber",
+            "en": "rather, prefer",
+            "grammar": "comparative of gern"
+          },
+          {
+            "word": "Obst",
+            "article": "das",
+            "en": "fruit",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Und was möchtest du trinken?",
+        "en": "And what would you like to drink?",
+        "bn": "আর তুমি কী পান করতে চাও?",
+        "breakdown": [
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "möchtest",
+            "en": "would like",
+            "grammar": "modal verb möchten, du form"
+          },
+          {
+            "word": "du",
+            "en": "you",
+            "grammar": "informal pronoun"
+          },
+          {
+            "word": "trinken",
+            "en": "drink",
+            "grammar": "verb trinken, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ich trinke gern Tee.",
+        "en": "I like drinking tea.",
+        "bn": "আমি চা খেতে ভালোবাসি।",
+        "breakdown": [
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "trinke",
+            "en": "drink",
+            "grammar": "verb trinken, ich form"
+          },
+          {
+            "word": "gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Tee",
+            "article": "der",
+            "en": "tea",
+            "grammar": "masculine noun"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "mögen + Nomen",
+        "en": "Use mögen with a noun to say what you like: ich mag, du magst, er/sie mag, wir mögen, Sie mögen.",
+        "example": "Ich mag Fisch. / Magst du Kuchen?",
+        "bnExplanation": "কোনো জিনিস পছন্দ বোঝাতে mögen + বিশেষ্য: ich mag, du magst, er/sie mag, wir/Sie mögen।"
+      },
+      {
+        "point": "Verb + gern",
+        "en": "To say you like doing something, put gern after the verb: Ich trinke gern Tee. Not liking: Ich esse nicht gern Fleisch.",
+        "example": "Ich esse gern Reis. / Ich trinke nicht gern Kaffee.",
+        "bnExplanation": "কোনো কাজ করতে পছন্দ করলে ক্রিয়ার পরে gern বসান: Ich trinke gern Tee। অপছন্দ হলে nicht gern।"
+      },
+      {
+        "point": "möchten – ein Wunsch jetzt",
+        "en": "möchten expresses a polite wish right now (I would like). Use it to order or to say what you want today; lieber = rather.",
+        "example": "Ich möchte lieber Wasser. / Was möchtest du trinken?",
+        "bnExplanation": "এই মুহূর্তের ভদ্র ইচ্ছা বোঝাতে möchten ব্যবহার হয় (আমি নিতে চাই)। lieber মানে „বরং“।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 11,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "Complete: ___ du Fisch?",
+          "options": [
+            "Magst",
+            "Mag",
+            "Mögen"
+          ],
+          "answer": 0,
+          "explanation": "The du form of mögen is magst: Magst du Fisch?"
+        },
+        {
+          "question": "How do you say “I like drinking tea”?",
+          "options": [
+            "Ich trinke gern Tee.",
+            "Ich mag trinken Tee.",
+            "Ich gern trinke Tee."
+          ],
+          "answer": 0,
+          "explanation": "Verb + gern: Ich trinke gern Tee. The verb stays in position 2."
+        },
+        {
+          "question": "Your Austrian colleague offers you a Schnitzel, but you don’t eat meat. You say:",
+          "options": [
+            "Danke, aber ich esse kein Fleisch.",
+            "Ja, ich mag Fleisch sehr.",
+            "Ich möchte ein Schnitzel."
+          ],
+          "answer": 0,
+          "explanation": "„Ich esse kein Fleisch.“ = I don’t eat meat. Use kein with nouns."
+        },
+        {
+          "question": "In a café you say: “I would like a tea, please.”",
+          "options": [
+            "Ich möchte einen Tee, bitte.",
+            "Ich mag einen Tee, bitte.",
+            "Ich trinke gern einen Tee, bitte."
+          ],
+          "answer": 0,
+          "explanation": "For an order or a wish right now, use möchten; mögen is for general likes. Tee is masculine: einen Tee."
+        },
+        {
+          "question": "What does „lieber“ mean in „Ich trinke lieber Wasser.“?",
+          "options": [
+            "rather / prefer",
+            "never",
+            "always"
+          ],
+          "answer": 0,
+          "explanation": "„lieber“ = rather: I’d rather drink water."
+        },
+        {
+          "question": "Complete: Ich esse ___ gern Fleisch. (I don’t like eating meat.)",
+          "options": [
+            "nicht",
+            "kein",
+            "keine"
+          ],
+          "answer": 0,
+          "explanation": "With verb + gern, use nicht: Ich esse nicht gern Fleisch."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Fisch",
+          "article": "der"
+        },
+        {
+          "noun": "Fleisch",
+          "article": "das"
+        },
+        {
+          "noun": "Gemüse",
+          "article": "das"
+        },
+        {
+          "noun": "Obst",
+          "article": "das"
+        },
+        {
+          "noun": "Tee",
+          "article": "der"
+        },
+        {
+          "noun": "Kuchen",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "trinke",
+            "gern",
+            "Tee"
+          ],
+          "answer": "Ich trinke gern Tee."
+        },
+        {
+          "words": [
+            "Magst",
+            "du",
+            "Kuchen"
+          ],
+          "answer": "Magst du Kuchen?"
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: I like fish.",
+          "promptBn": "অনুবাদ করুন: আমি মাছ পছন্দ করি।",
+          "answer": "Ich mag Fisch.",
+          "acceptable": [
+            "Ich esse gern Fisch."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Ich trinke ___ Tee. (I like drinking tea.)",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Ich trinke ___ Tee. (আমি চা খেতে ভালোবাসি।)",
+          "answer": "gern",
+          "acceptable": [
+            "gerne"
+          ]
+        },
+        {
+          "prompt": "Translate (informal): Do you like cake?",
+          "promptBn": "অনুবাদ করুন (অনানুষ্ঠানিক): তুমি কি কেক পছন্দ করো?",
+          "answer": "Magst du Kuchen?",
+          "acceptable": [
+            "Isst du gern Kuchen?"
+          ]
+        },
+        {
+          "prompt": "Translate: I’d rather have water.",
+          "promptBn": "অনুবাদ করুন: আমি বরং পানি নেব।",
+          "answer": "Ich möchte lieber Wasser.",
+          "acceptable": [
+            "Ich trinke lieber Wasser."
+          ]
+        }
+      ],
+      "speakingPrompts": [
+        "Ich mag Reis und Fisch.",
+        "Ich trinke gern Tee."
+      ]
     },
     "review": false
   },
@@ -4015,17 +6592,659 @@ window.AustriaA1Days = [
       "Clothing, sizes, and colors",
       "Polite commands for trying items on"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Größe",
+        "article": "die",
+        "plural": "die Größen",
+        "en": "size",
+        "bnNote": "সাইজ / মাপ",
+        "austrianNote": null
+      },
+      {
+        "de": "Farbe",
+        "article": "die",
+        "plural": "die Farben",
+        "en": "colour",
+        "bnNote": "রং",
+        "austrianNote": null
+      },
+      {
+        "de": "Umkleidekabine",
+        "article": "die",
+        "plural": "die Umkleidekabinen",
+        "en": "fitting room",
+        "bnNote": "ট্রায়াল রুম (পোশাক পরে দেখার ঘর)",
+        "austrianNote": null
+      },
+      {
+        "de": "Hose",
+        "article": "die",
+        "plural": "die Hosen",
+        "en": "trousers",
+        "bnNote": "প্যান্ট",
+        "austrianNote": null
+      },
+      {
+        "de": "Hemd",
+        "article": "das",
+        "plural": "die Hemden",
+        "en": "shirt",
+        "bnNote": "শার্ট",
+        "austrianNote": null
+      },
+      {
+        "de": "Jacke",
+        "article": "die",
+        "plural": "die Jacken",
+        "en": "jacket",
+        "bnNote": "জ্যাকেট",
+        "austrianNote": null
+      },
+      {
+        "de": "Pullover",
+        "article": "der",
+        "plural": "die Pullover",
+        "en": "sweater, jumper",
+        "bnNote": "সোয়েটার",
+        "austrianNote": null
+      },
+      {
+        "de": "Leiberl",
+        "article": "das",
+        "plural": "die Leiberl",
+        "en": "T-shirt",
+        "bnNote": "টি-শার্ট",
+        "austrianNote": "In Austria often „das Leiberl“; in Germany „das T-Shirt“.",
+        "germanyTerm": "das T-Shirt",
+        "needsReview": true,
+        "reviewNote": "Check the meaning (T-shirt / top) and the plural „die Leiberl“ (colloquially also „Leiberln“)."
+      },
+      {
+        "de": "anprobieren",
+        "article": null,
+        "plural": null,
+        "en": "to try on (separable: Ich probiere … an.)",
+        "bnNote": "পরে দেখা",
+        "austrianNote": null
+      },
+      {
+        "de": "passen",
+        "article": null,
+        "plural": null,
+        "en": "to fit",
+        "bnNote": "মাপে ঠিক হওয়া",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Haben Sie das in Größe M?",
+        "en": "Do you have this in size M?",
+        "bn": "এটা কি M সাইজে আছে?"
+      },
+      {
+        "de": "Wo ist die Umkleidekabine?",
+        "en": "Where is the fitting room?",
+        "bn": "ট্রায়াল রুম কোথায়?"
+      },
+      {
+        "de": "Probieren Sie es an!",
+        "en": "Try it on! (shop assistant)",
+        "bn": "পরে দেখুন! (দোকানের কর্মী)"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "B",
+        "de": "Grüß Gott! Suchen Sie etwas?",
+        "en": "Hello! Are you looking for something?",
+        "bn": "নমস্কার! আপনি কি কিছু খুঁজছেন?",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "greeting expression"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "masculine noun; used in this greeting"
+          },
+          {
+            "word": "Suchen",
+            "en": "look for",
+            "grammar": "verb suchen, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "etwas",
+            "en": "something; (Noch etwas?) anything else?",
+            "grammar": "pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja, ich suche eine Jacke. Haben Sie die Jacke in Größe M?",
+        "en": "Yes, I’m looking for a jacket. Do you have the jacket in size M?",
+        "bn": "হ্যাঁ, আমি একটা জ্যাকেট খুঁজছি। জ্যাকেটটা কি M সাইজে আছে?",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "suche",
+            "en": "look for",
+            "grammar": "verb suchen, ich form"
+          },
+          {
+            "word": "eine",
+            "en": "a, an",
+            "grammar": "indefinite article (feminine)"
+          },
+          {
+            "word": "Jacke",
+            "article": "die",
+            "en": "jacket",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Haben",
+            "en": "have",
+            "grammar": "verb haben, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine or plural)"
+          },
+          {
+            "word": "in",
+            "en": "in",
+            "grammar": "preposition"
+          },
+          {
+            "word": "Größe",
+            "article": "die",
+            "en": "size",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "M",
+            "en": "M (size)",
+            "grammar": "clothing size"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, hier bitte. Probieren Sie die Jacke an! Die Umkleidekabine ist dort hinten.",
+        "en": "Yes, here you are. Try the jacket on! The fitting room is over there at the back.",
+        "bn": "হ্যাঁ, এই যে। জ্যাকেটটা পরে দেখুন! ট্রায়াল রুম ওই পেছনে।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "bitte",
+            "en": "please; (Bitte schön?) what would you like? / here you are",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Probieren",
+            "en": "(… an) try on",
+            "grammar": "verb anprobieren, Sie-imperative (prefix an at the end)"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine or plural)"
+          },
+          {
+            "word": "Jacke",
+            "article": "die",
+            "en": "jacket",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "an",
+            "en": "(an-probieren) on",
+            "grammar": "separable prefix of anprobieren, at the end"
+          },
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine or plural)"
+          },
+          {
+            "word": "Umkleidekabine",
+            "article": "die",
+            "en": "fitting room",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "dort",
+            "en": "there",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "hinten",
+            "en": "at the back",
+            "grammar": "adverb of place"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Danke. Die Jacke passt gut. Gibt es sie auch in Blau?",
+        "en": "Thank you. The jacket fits well. Is it also available in blue?",
+        "bn": "ধন্যবাদ। জ্যাকেটটা ঠিকমতো লাগছে। এটা কি নীল রঙেও আছে?",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine or plural)"
+          },
+          {
+            "word": "Jacke",
+            "article": "die",
+            "en": "jacket",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "passt",
+            "en": "fits",
+            "grammar": "verb passen, er/sie/es form"
+          },
+          {
+            "word": "gut",
+            "en": "good, well",
+            "grammar": "adjective / adverb"
+          },
+          {
+            "word": "Gibt",
+            "en": "(es gibt) there is/are",
+            "grammar": "verb geben, es gibt = there is"
+          },
+          {
+            "word": "es",
+            "en": "it; (es gibt) there is",
+            "grammar": "pronoun; es gibt = there is/are"
+          },
+          {
+            "word": "sie",
+            "en": "it (die Jacke)",
+            "grammar": "personal pronoun, feminine (accusative or nominative)"
+          },
+          {
+            "word": "auch",
+            "en": "also, too",
+            "grammar": "adverb"
+          },
+          {
+            "word": "in",
+            "en": "in",
+            "grammar": "preposition"
+          },
+          {
+            "word": "Blau",
+            "article": "das",
+            "en": "blue (the colour)",
+            "grammar": "colour used as a noun (in Blau = in blue)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, hier ist die Jacke in Blau. Schauen Sie!",
+        "en": "Yes, here is the jacket in blue. Have a look!",
+        "bn": "হ্যাঁ, এই যে নীল রঙের জ্যাকেট। দেখুন!",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine or plural)"
+          },
+          {
+            "word": "Jacke",
+            "article": "die",
+            "en": "jacket",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "in",
+            "en": "in",
+            "grammar": "preposition"
+          },
+          {
+            "word": "Blau",
+            "article": "das",
+            "en": "blue (the colour)",
+            "grammar": "colour used as a noun (in Blau = in blue)"
+          },
+          {
+            "word": "Schauen",
+            "en": "look",
+            "grammar": "verb schauen, Sie-imperative"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Super! Was kostet sie?",
+        "en": "Great! How much is it?",
+        "bn": "দারুণ! এর দাম কত?",
+        "breakdown": [
+          {
+            "word": "Super",
+            "en": "great",
+            "grammar": "adjective (colloquial)"
+          },
+          {
+            "word": "Was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "kostet",
+            "en": "costs",
+            "grammar": "verb kosten, er/sie/es form"
+          },
+          {
+            "word": "sie",
+            "en": "it (die Jacke)",
+            "grammar": "personal pronoun, feminine (accusative or nominative)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Die Jacke kostet neunundfünfzig Euro.",
+        "en": "The jacket costs fifty-nine euros.",
+        "bn": "জ্যাকেটটার দাম ঊনষাট ইউরো।",
+        "breakdown": [
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine or plural)"
+          },
+          {
+            "word": "Jacke",
+            "article": "die",
+            "en": "jacket",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "kostet",
+            "en": "costs",
+            "grammar": "verb kosten, er/sie/es form"
+          },
+          {
+            "word": "neunundfünfzig",
+            "en": "fifty-nine",
+            "grammar": "number (nine-and-fifty)"
+          },
+          {
+            "word": "Euro",
+            "article": "der",
+            "en": "euro",
+            "grammar": "masculine noun, currency (stays singular after numbers)"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Gut, ich nehme sie.",
+        "en": "Good, I’ll take it.",
+        "bn": "ঠিক আছে, আমি এটা নেব।",
+        "breakdown": [
+          {
+            "word": "Gut",
+            "en": "good, well",
+            "grammar": "adjective / adverb"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "nehme",
+            "en": "take, will have",
+            "grammar": "verb nehmen, ich form"
+          },
+          {
+            "word": "sie",
+            "en": "it (die Jacke)",
+            "grammar": "personal pronoun, feminine (accusative or nominative)"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Imperativ mit Sie",
+        "en": "Shop assistants use the polite imperative: verb first, then Sie. Separable verbs put the prefix at the end.",
+        "example": "Probieren Sie es an! / Schauen Sie!",
+        "bnExplanation": "দোকানের কর্মীরা ভদ্র আদেশসূচক বাক্য ব্যবহার করেন: প্রথমে ক্রিয়া, তারপর Sie। বিভাজ্য ক্রিয়ার উপসর্গ শেষে যায়: Probieren Sie es an!"
+      },
+      {
+        "point": "Pronomen: es / sie / ihn",
+        "en": "Replace a noun with a pronoun: das Hemd → es, die Jacke → sie, der Pullover → ihn (accusative).",
+        "example": "Die Jacke passt. Ich nehme sie. / Der Pullover? Ich nehme ihn.",
+        "bnExplanation": "বিশেষ্যের বদলে সর্বনাম: das Hemd → es, die Jacke → sie, der Pullover → ihn (Akkusativ)।"
+      },
+      {
+        "point": "Größe und Farbe",
+        "en": "Ask for a size with „in Größe …“ and for a colour with „in“ + colour.",
+        "example": "Haben Sie das in Größe L? / Gibt es das auch in Rot?",
+        "bnExplanation": "সাইজ জানতে „in Größe …“, রং জানতে „in“ + রঙের নাম বলুন।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 12,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "The shop assistant says „Probieren Sie es an!“ What does she want?",
+          "options": [
+            "She wants you to try it on.",
+            "She wants you to pay.",
+            "She wants you to leave."
+          ],
+          "answer": 0,
+          "explanation": "anprobieren = to try on. In the Sie-imperative the prefix an goes to the end."
+        },
+        {
+          "question": "You want the jacket in a bigger size. You ask:",
+          "options": [
+            "Haben Sie die Jacke in Größe L?",
+            "Ich bin die Jacke in Größe L.",
+            "Die Jacke kostet Größe L."
+          ],
+          "answer": 0,
+          "explanation": "„Haben Sie … in Größe …?“ asks if they have it in a size."
+        },
+        {
+          "question": "What is the German word for “fitting room”?",
+          "options": [
+            "die Umkleidekabine",
+            "die Kassa",
+            "das Kaffeehaus"
+          ],
+          "answer": 0,
+          "explanation": "die Umkleidekabine = fitting room; die Kassa = checkout; das Kaffeehaus = café."
+        },
+        {
+          "question": "Complete: Der Pullover passt. Ich nehme ___ .",
+          "options": [
+            "ihn",
+            "sie",
+            "es"
+          ],
+          "answer": 0,
+          "explanation": "der Pullover → ihn (masculine accusative)."
+        },
+        {
+          "question": "Make the polite command (Sie) with „schauen“:",
+          "options": [
+            "Schauen Sie!",
+            "Sie schauen!",
+            "Schaust du!"
+          ],
+          "answer": 0,
+          "explanation": "Sie-imperative: verb first, then Sie: Schauen Sie!"
+        },
+        {
+          "question": "What is a common Austrian word for a T-shirt?",
+          "options": [
+            "das Leiberl",
+            "das Hemd",
+            "die Hose"
+          ],
+          "answer": 0,
+          "explanation": "In Austria a T-shirt is often „das Leiberl“; in Germany „das T-Shirt“."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Größe",
+          "article": "die"
+        },
+        {
+          "noun": "Hemd",
+          "article": "das"
+        },
+        {
+          "noun": "Pullover",
+          "article": "der"
+        },
+        {
+          "noun": "Jacke",
+          "article": "die"
+        },
+        {
+          "noun": "Hose",
+          "article": "die"
+        },
+        {
+          "noun": "Leiberl",
+          "article": "das"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Probieren",
+            "Sie",
+            "es",
+            "an"
+          ],
+          "answer": "Probieren Sie es an!"
+        },
+        {
+          "words": [
+            "Haben",
+            "Sie",
+            "das",
+            "in",
+            "Größe",
+            "M"
+          ],
+          "answer": "Haben Sie das in Größe M?"
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: Where is the fitting room?",
+          "promptBn": "অনুবাদ করুন: ট্রায়াল রুম কোথায়?",
+          "answer": "Wo ist die Umkleidekabine?",
+          "acceptable": []
+        },
+        {
+          "prompt": "Fill in the blank (polite command): ___ Sie es an! (try on)",
+          "promptBn": "শূন্যস্থান পূরণ করুন (ভদ্র আদেশ): ___ Sie es an! (পরে দেখা)",
+          "answer": "Probieren",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: Do you have this in size M?",
+          "promptBn": "অনুবাদ করুন: এটা কি M সাইজে আছে?",
+          "answer": "Haben Sie das in Größe M?",
+          "acceptable": [
+            "Gibt es das in Größe M?"
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Die Jacke passt. Ich nehme ___ .",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Die Jacke passt. Ich nehme ___ ।",
+          "answer": "sie",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Haben Sie das in Größe M?",
+        "Wo ist die Umkleidekabine?"
+      ]
     },
     "review": false
   },
@@ -4038,17 +7257,637 @@ window.AustriaA1Days = [
       "Review of Week 2",
       "Shopping simulation"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Paradeiser",
+        "article": "der",
+        "plural": "die Paradeiser",
+        "en": "tomato",
+        "bnNote": "টমেটো",
+        "austrianNote": "In Austria „der Paradeiser“; in Germany „die Tomate“.",
+        "germanyTerm": "die Tomate"
+      },
+      {
+        "de": "Sackerl",
+        "article": "das",
+        "plural": "die Sackerl",
+        "en": "(shopping) bag",
+        "bnNote": "ব্যাগ (দোকানের)",
+        "austrianNote": "In Austria „das Sackerl“; in Germany „die Tüte“.",
+        "germanyTerm": "die Tüte",
+        "needsReview": true,
+        "reviewNote": "Check the plural: standard „die Sackerl“; colloquially also „die Sackerln“."
+      },
+      {
+        "de": "Deka",
+        "article": "das",
+        "plural": "die Deka (after numbers: zehn Deka)",
+        "en": "10 grams (Austrian unit)",
+        "bnNote": "১০ গ্রাম (অস্ট্রিয়ান একক)",
+        "austrianNote": "Austrian unit: 1 Deka = 10 g, so zehn Deka are 100 g. In Germany people say „100 Gramm“.",
+        "germanyTerm": "10 Gramm"
+      },
+      {
+        "de": "Packung",
+        "article": "die",
+        "plural": "die Packungen",
+        "en": "packet, pack",
+        "bnNote": "প্যাকেট",
+        "austrianNote": null
+      },
+      {
+        "de": "Semmel",
+        "article": "die",
+        "plural": "die Semmeln",
+        "en": "bread roll",
+        "bnNote": "ছোট গোল রুটি (বান)",
+        "austrianNote": "In Austria „die Semmel“; in Germany usually „das Brötchen“.",
+        "germanyTerm": "das Brötchen"
+      },
+      {
+        "de": "Topfen",
+        "article": "der",
+        "plural": "— (usually no plural)",
+        "en": "quark (curd cheese)",
+        "bnNote": "কোয়ার্ক (নরম ছানা জাতীয় পনির)",
+        "austrianNote": "In Austria „der Topfen“; in Germany „der Quark“. Topfen is quark, not cream cheese (Frischkäse).",
+        "germanyTerm": "der Quark"
+      },
+      {
+        "de": "Melange",
+        "article": "die",
+        "plural": "die Melangen",
+        "en": "Viennese coffee with milk and milk foam",
+        "bnNote": "দুধ ও দুধের ফেনাসহ ভিয়েনার কফি",
+        "austrianNote": "A typical coffee in the Viennese Kaffeehaus, similar to a cappuccino.",
+        "needsReview": true,
+        "reviewNote": "Check the description of Melange (similar to cappuccino) and the plural „die Melangen“."
+      },
+      {
+        "de": "Trinkgeld",
+        "article": "das",
+        "plural": "die Trinkgelder",
+        "en": "tip (money)",
+        "bnNote": "বখশিশ (টিপস)",
+        "austrianNote": null
+      },
+      {
+        "de": "mögen",
+        "article": null,
+        "plural": null,
+        "en": "to like",
+        "bnNote": "পছন্দ করা",
+        "austrianNote": null
+      },
+      {
+        "de": "Größe",
+        "article": "die",
+        "plural": "die Größen",
+        "en": "size",
+        "bnNote": "সাইজ / মাপ",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Ich hätte gern zwei Semmeln.",
+        "en": "I’d like two bread rolls.",
+        "bn": "আমি দুটো সেমেল (বান রুটি) নিতে চাই।"
+      },
+      {
+        "de": "Was kostet das?",
+        "en": "How much does that cost?",
+        "bn": "এর দাম কত?"
+      },
+      {
+        "de": "Brauchen Sie ein Sackerl?",
+        "en": "Do you need a bag? (cashier)",
+        "bn": "আপনার কি একটা ব্যাগ লাগবে? (ক্যাশিয়ার)"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "B",
+        "de": "Grüß Gott! Bitte schön?",
+        "en": "Hello! What would you like?",
+        "bn": "নমস্কার! কী দেব?",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "greeting expression"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "masculine noun; used in this greeting"
+          },
+          {
+            "word": "Bitte",
+            "en": "please; (Bitte schön?) what would you like? / here you are",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "schön",
+            "en": "nice; (Danke schön / Bitte schön) very much",
+            "grammar": "adjective / adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Grüß Gott! Ich hätte gern zwei Semmeln und zehn Deka Wurst.",
+        "en": "Hello! I’d like two bread rolls and ten Deka (100 g) of cold cuts.",
+        "bn": "নমস্কার! আমি দুটো সেমেল আর দশ ডেকা (১০০ গ্রাম) সসেজ নিতে চাই।",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "greeting expression"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "masculine noun; used in this greeting"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "hätte",
+            "en": "(Ich hätte gern …) I would like …",
+            "grammar": "polite form of haben (fixed phrase)"
+          },
+          {
+            "word": "gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "zwei",
+            "en": "two",
+            "grammar": "number"
+          },
+          {
+            "word": "Semmeln",
+            "en": "bread rolls (Austrian)",
+            "grammar": "plural noun (singular: die Semmel)"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "zehn",
+            "en": "ten",
+            "grammar": "number"
+          },
+          {
+            "word": "Deka",
+            "article": "das",
+            "en": "10 grams (Austrian unit)",
+            "grammar": "neuter noun, unit (1 Deka = 10 g; 100 g = zehn Deka)"
+          },
+          {
+            "word": "Wurst",
+            "article": "die",
+            "en": "sausage, cold cuts",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Gern. Sonst noch etwas?",
+        "en": "Sure. Anything else?",
+        "bn": "অবশ্যই। আর কিছু?",
+        "breakdown": [
+          {
+            "word": "Gern",
+            "en": "gladly, sure; (with a verb) like to …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Sonst",
+            "en": "otherwise; (Sonst noch etwas?) anything else?",
+            "grammar": "adverb"
+          },
+          {
+            "word": "noch",
+            "en": "else; still; (at the end of a wish) have a …",
+            "grammar": "adverb"
+          },
+          {
+            "word": "etwas",
+            "en": "something; (Noch etwas?) anything else?",
+            "grammar": "pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ja, ein Kilo Paradeiser. Haben Sie auch Topfen?",
+        "en": "Yes, a kilo of tomatoes. Do you also have quark?",
+        "bn": "হ্যাঁ, এক কিলো টমেটো। আপনার কাছে কি টপফেন (কোয়ার্ক)-ও আছে?",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "answer word"
+          },
+          {
+            "word": "ein",
+            "en": "a, an",
+            "grammar": "indefinite article (masculine/neuter)"
+          },
+          {
+            "word": "Kilo",
+            "article": "das",
+            "en": "kilo (1000 g)",
+            "grammar": "neuter noun, unit"
+          },
+          {
+            "word": "Paradeiser",
+            "en": "tomatoes (Austrian)",
+            "grammar": "plural noun (singular: der Paradeiser)"
+          },
+          {
+            "word": "Haben",
+            "en": "have",
+            "grammar": "verb haben, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "auch",
+            "en": "also, too",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Topfen",
+            "article": "der",
+            "en": "quark (curd cheese)",
+            "grammar": "masculine noun (Austrian)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Heute leider nicht. Möchten Sie lieber Butter?",
+        "en": "Not today, unfortunately. Would you like butter instead?",
+        "bn": "দুঃখিত, আজ নেই। আপনি কি বরং মাখন নেবেন?",
+        "breakdown": [
+          {
+            "word": "Heute",
+            "en": "today",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "leider",
+            "en": "unfortunately",
+            "grammar": "adverb"
+          },
+          {
+            "word": "nicht",
+            "en": "not",
+            "grammar": "negation"
+          },
+          {
+            "word": "Möchten",
+            "en": "would like",
+            "grammar": "modal verb möchten, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "lieber",
+            "en": "rather, prefer",
+            "grammar": "comparative of gern"
+          },
+          {
+            "word": "Butter",
+            "article": "die",
+            "en": "butter",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Nein, danke. Was kostet das?",
+        "en": "No, thank you. How much is that?",
+        "bn": "না, ধন্যবাদ। এর দাম কত?",
+        "breakdown": [
+          {
+            "word": "Nein",
+            "en": "no",
+            "grammar": "answer word"
+          },
+          {
+            "word": "danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "kostet",
+            "en": "costs",
+            "grammar": "verb kosten, er/sie/es form"
+          },
+          {
+            "word": "das",
+            "en": "that",
+            "grammar": "demonstrative pronoun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Das macht sechs Euro achtzig. Brauchen Sie ein Sackerl?",
+        "en": "That comes to six euros eighty. Do you need a bag?",
+        "bn": "মোট ছয় ইউরো আশি সেন্ট। আপনার কি একটা ব্যাগ লাগবে?",
+        "breakdown": [
+          {
+            "word": "Das",
+            "en": "that",
+            "grammar": "demonstrative pronoun"
+          },
+          {
+            "word": "macht",
+            "en": "(Das macht …) that comes to …",
+            "grammar": "verb machen, er/sie/es form"
+          },
+          {
+            "word": "sechs",
+            "en": "six",
+            "grammar": "number"
+          },
+          {
+            "word": "Euro",
+            "article": "der",
+            "en": "euro",
+            "grammar": "masculine noun, currency (stays singular after numbers)"
+          },
+          {
+            "word": "achtzig",
+            "en": "eighty",
+            "grammar": "number"
+          },
+          {
+            "word": "Brauchen",
+            "en": "need",
+            "grammar": "verb brauchen, Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "ein",
+            "en": "a, an",
+            "grammar": "indefinite article (masculine/neuter)"
+          },
+          {
+            "word": "Sackerl",
+            "article": "das",
+            "en": "(shopping) bag (Austrian)",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Nein, danke. Mit Karte, bitte.",
+        "en": "No, thanks. By card, please.",
+        "bn": "না, ধন্যবাদ। কার্ডে দেব, দয়া করে।",
+        "breakdown": [
+          {
+            "word": "Nein",
+            "en": "no",
+            "grammar": "answer word"
+          },
+          {
+            "word": "danke",
+            "en": "thank you",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Mit",
+            "en": "with; by (Mit Karte = by card)",
+            "grammar": "preposition (fixed phrase here)"
+          },
+          {
+            "word": "Karte",
+            "article": "die",
+            "en": "card",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "bitte",
+            "en": "please; (Bitte schön?) what would you like? / here you are",
+            "grammar": "politeness word"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Wiederholung: Akkusativ",
+        "en": "Recap: after verbs like nehmen, brauchen and haben, only masculine nouns change: den / einen / keinen.",
+        "example": "Ich nehme einen Apfel. / Heute gibt es keinen Karfiol.",
+        "bnExplanation": "পুনরালোচনা: nehmen, brauchen, haben ইত্যাদির পরে শুধু পুংলিঙ্গ শব্দ বদলায়: den / einen / keinen।"
+      },
+      {
+        "point": "Wiederholung: Mengen und Bezahlen",
+        "en": "Recap: 1 Deka = 10 g; 100 g = zehn Deka; ein Kilo = 1000 g; ein Pfund = 500 g. Pay with „Mit Karte, bitte.“ or „Bar, bitte.“",
+        "example": "Zehn Deka Wurst, bitte. – Was kostet das?",
+        "bnExplanation": "পুনরালোচনা: ১ Deka = ১০ গ্রাম; ১০০ গ্রাম = zehn Deka; ein Kilo = ১০০০ গ্রাম; ein Pfund = ৫০০ গ্রাম। কার্ডে দিতে „Mit Karte, bitte.“"
+      },
+      {
+        "point": "Wiederholung: höflich wünschen und mögen",
+        "en": "Recap: „Ich hätte gern …“ and „Ich möchte …“ for polite wishes; mögen and gern for things you like.",
+        "example": "Ich hätte gern eine Melange. / Ich mag Topfen.",
+        "bnExplanation": "পুনরালোচনা: ভদ্রভাবে চাইতে „Ich hätte gern …“ ও „Ich möchte …“; পছন্দ বোঝাতে mögen ও gern।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 13,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "You need 200 g of cheese at the deli counter. You say:",
+          "options": [
+            "Zwanzig Deka Käse, bitte.",
+            "Zwei Deka Käse, bitte.",
+            "Zweihundert Deka Käse, bitte."
+          ],
+          "answer": 0,
+          "explanation": "1 Deka = 10 g, so 200 g = zwanzig Deka."
+        },
+        {
+          "question": "The cashier asks „Brauchen Sie ein Sackerl?“ What is a „Sackerl“?",
+          "options": [
+            "a (shopping) bag",
+            "a receipt",
+            "a coin"
+          ],
+          "answer": 0,
+          "explanation": "Sackerl is Austrian for a shopping bag (Germany: Tüte)."
+        },
+        {
+          "question": "At the bakery you want two bread rolls.",
+          "options": [
+            "Ich hätte gern zwei Semmeln.",
+            "Ich hätte gern zwei Semmel.",
+            "Ich habe zwei Semmeln gern."
+          ],
+          "answer": 0,
+          "explanation": "Polite: Ich hätte gern …; plural: die Semmeln."
+        },
+        {
+          "question": "Topfen is …",
+          "options": [
+            "quark (curd cheese)",
+            "cream cheese (Frischkäse)",
+            "butter"
+          ],
+          "answer": 0,
+          "explanation": "Topfen = quark (Quark in Germany), not cream cheese."
+        },
+        {
+          "question": "In the Kaffeehaus you want to pay. What do you say?",
+          "options": [
+            "Zahlen, bitte!",
+            "Stimmt so.",
+            "Bitte schön?"
+          ],
+          "answer": 0,
+          "explanation": "„Zahlen, bitte!“ asks for the bill; „Stimmt so.“ is what you say when you pay and leave the change."
+        },
+        {
+          "question": "Complete: Die Hose passt nicht. Haben Sie ___ in Größe L?",
+          "options": [
+            "sie",
+            "ihn",
+            "es"
+          ],
+          "answer": 0,
+          "explanation": "die Hose → sie."
+        },
+        {
+          "question": "Your friend asks „Magst du Fisch?“ You like it. You answer:",
+          "options": [
+            "Ja, ich mag Fisch.",
+            "Ja, ich mögen Fisch.",
+            "Ja, ich magst Fisch."
+          ],
+          "answer": 0,
+          "explanation": "mögen: ich mag, du magst."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Sackerl",
+          "article": "das"
+        },
+        {
+          "noun": "Packung",
+          "article": "die"
+        },
+        {
+          "noun": "Semmel",
+          "article": "die"
+        },
+        {
+          "noun": "Topfen",
+          "article": "der"
+        },
+        {
+          "noun": "Größe",
+          "article": "die"
+        },
+        {
+          "noun": "Trinkgeld",
+          "article": "das"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "hätte",
+            "gern",
+            "zehn",
+            "Deka",
+            "Wurst"
+          ],
+          "answer": "Ich hätte gern zehn Deka Wurst."
+        },
+        {
+          "words": [
+            "Ich",
+            "nehme",
+            "einen",
+            "Verlängerten"
+          ],
+          "answer": "Ich nehme einen Verlängerten."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: How much does that cost?",
+          "promptBn": "অনুবাদ করুন: এর দাম কত?",
+          "answer": "Was kostet das?",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: Two bread rolls, please. (Austrian word)",
+          "promptBn": "অনুবাদ করুন: দুটো বান রুটি, দয়া করে। (অস্ট্রিয়ান শব্দ)",
+          "answer": "Zwei Semmeln, bitte.",
+          "acceptable": [
+            "Zwei Semmeln bitte",
+            "Ich hätte gern zwei Semmeln."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: 100 g = zehn ___",
+          "promptBn": "শূন্যস্থান পূরণ করুন: ১০০ গ্রাম = zehn ___",
+          "answer": "Deka",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: Keep the change.",
+          "promptBn": "অনুবাদ করুন: বাকিটা রেখে দিন।",
+          "answer": "Stimmt so.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: tomato (Austrian word)",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: টমেটো (অস্ট্রিয়ান শব্দ)",
+          "answer": "der Paradeiser",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Ich hätte gern zwei Semmeln und zehn Deka Wurst.",
+        "Mit Karte, bitte.",
+        "Brauchen Sie ein Sackerl?"
+      ]
     },
     "review": true
   },
@@ -4422,4 +8261,83 @@ window.AustriaA1Days = [
     "review": true
   }
 ];
-window.AustriaA1Wordlist = [];
+window.AustriaA1Wordlist = [
+  {
+    "austria": "der Paradeiser",
+    "germany": "die Tomate",
+    "en": "tomato",
+    "day": 8
+  },
+  {
+    "austria": "der Erdapfel",
+    "germany": "die Kartoffel",
+    "en": "potato",
+    "day": 8
+  },
+  {
+    "austria": "der Karfiol",
+    "germany": "der Blumenkohl",
+    "en": "cauliflower",
+    "day": 8
+  },
+  {
+    "austria": "das Sackerl",
+    "germany": "die Tüte",
+    "en": "(shopping) bag",
+    "day": 8
+  },
+  {
+    "austria": "die Kassa",
+    "germany": "die Kasse",
+    "en": "checkout, till",
+    "day": 8
+  },
+  {
+    "austria": "das Deka",
+    "germany": "10 Gramm",
+    "en": "10 grams (Austrian unit)",
+    "day": 9
+  },
+  {
+    "austria": "die Semmel",
+    "germany": "das Brötchen",
+    "en": "bread roll",
+    "day": 10
+  },
+  {
+    "austria": "der Topfen",
+    "germany": "der Quark",
+    "en": "quark (curd cheese)",
+    "day": 10
+  },
+  {
+    "austria": "das Kipferl",
+    "germany": "das Hörnchen",
+    "en": "crescent roll",
+    "day": 10
+  },
+  {
+    "austria": "der Greißler",
+    "germany": "der Tante-Emma-Laden",
+    "en": "small neighbourhood grocer",
+    "day": 10
+  },
+  {
+    "austria": "das Kaffeehaus",
+    "germany": "das Café",
+    "en": "coffee house (traditional Viennese café)",
+    "day": 11
+  },
+  {
+    "austria": "das Beisl",
+    "germany": "die Kneipe",
+    "en": "simple traditional pub-restaurant",
+    "day": 11
+  },
+  {
+    "austria": "das Leiberl",
+    "germany": "das T-Shirt",
+    "en": "T-shirt",
+    "day": 13
+  }
+];
