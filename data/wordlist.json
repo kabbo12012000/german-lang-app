@@ -76,5 +76,23 @@
     "germany": "das T-Shirt",
     "en": "T-shirt",
     "day": 13
+  },
+  {
+    "austria": "ums Eck",
+    "germany": "um die Ecke",
+    "en": "around the corner",
+    "day": 16
+  },
+  {
+    "austria": "das Eck",
+    "germany": "die Ecke",
+    "en": "corner",
+    "day": 16
+  },
+  {
+    "austria": "die Bim",
+    "germany": "die Straßenbahn",
+    "en": "tram (Viennese colloquial)",
+    "day": 18
   }
 ]

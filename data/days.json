@@ -7899,17 +7899,735 @@
       "City services and places",
       "Dative case and prepositions"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Magistrat",
+        "article": "der",
+        "plural": "die Magistrate",
+        "en": "city administration (municipal office)",
+        "bnNote": "পৌর প্রশাসন; সিটি অফিস",
+        "austrianNote": "In Austrian cities such as Vienna, many official matters are handled at the Magistrat (city administration)."
+      },
+      {
+        "de": "Apotheke",
+        "article": "die",
+        "plural": "die Apotheken",
+        "en": "pharmacy",
+        "bnNote": "ফার্মেসি; ওষুধের দোকান",
+        "austrianNote": null
+      },
+      {
+        "de": "Trafik",
+        "article": "die",
+        "plural": "die Trafiken",
+        "en": "tobacconist and newsagent (small shop)",
+        "bnNote": "তামাক ও পত্রিকার ছোট দোকান",
+        "austrianNote": "An Austrian word: a small shop selling tobacco, newspapers and magazines."
+      },
+      {
+        "de": "Bank",
+        "article": "die",
+        "plural": "die Banken",
+        "en": "bank",
+        "bnNote": "ব্যাংক",
+        "austrianNote": null
+      },
+      {
+        "de": "Bus",
+        "article": "der",
+        "plural": "die Busse",
+        "en": "bus",
+        "bnNote": "বাস",
+        "austrianNote": null
+      },
+      {
+        "de": "Postamt",
+        "article": "das",
+        "plural": "die Postämter",
+        "en": "post office",
+        "bnNote": "ডাকঘর",
+        "austrianNote": null
+      },
+      {
+        "de": "Rathaus",
+        "article": "das",
+        "plural": "die Rathäuser",
+        "en": "town hall",
+        "bnNote": "নগর ভবন; টাউন হল",
+        "austrianNote": null
+      },
+      {
+        "de": "Straße",
+        "article": "die",
+        "plural": "die Straßen",
+        "en": "street",
+        "bnNote": "রাস্তা",
+        "austrianNote": null
+      },
+      {
+        "de": "mit",
+        "article": null,
+        "plural": null,
+        "en": "with; by (transport) — always followed by the dative",
+        "bnNote": "সাথে; (যানবাহনে) করে — পরে সবসময় Dativ",
+        "austrianNote": null
+      },
+      {
+        "de": "zu",
+        "article": null,
+        "plural": null,
+        "en": "to (a place or person) — always followed by the dative",
+        "bnNote": "কোনো জায়গা বা মানুষের কাছে — পরে সবসময় Dativ",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Ich fahre mit dem Bus.",
+        "en": "I’m going by bus.",
+        "bn": "আমি বাসে করে যাচ্ছি।"
+      },
+      {
+        "de": "Ich gehe zur Apotheke.",
+        "en": "I’m going to the pharmacy.",
+        "bn": "আমি ফার্মেসিতে যাচ্ছি।"
+      },
+      {
+        "de": "Wo ist hier eine Trafik?",
+        "en": "Where is a tobacconist around here?",
+        "bn": "এখানে কাছাকাছি কোনো Trafik আছে?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Grüß Gott! Ich bin neu in Wien. Wo ist hier eine Apotheke?",
+        "en": "Hello! I’m new in Vienna. Where is a pharmacy around here?",
+        "bn": "নমস্কার! আমি ভিয়েনায় নতুন। এখানে কাছাকাছি কোনো ফার্মেসি আছে?",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "greeting expression"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "masculine noun; used in this greeting"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "bin",
+            "en": "am",
+            "grammar": "verb sein, ich form"
+          },
+          {
+            "word": "neu",
+            "en": "new",
+            "grammar": "adjective"
+          },
+          {
+            "word": "in",
+            "en": "in; to",
+            "grammar": "two-way preposition"
+          },
+          {
+            "word": "Wien",
+            "en": "Vienna",
+            "grammar": "city name, no article"
+          },
+          {
+            "word": "Wo",
+            "en": "where",
+            "grammar": "question word"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "eine",
+            "en": "a; one",
+            "grammar": "indefinite article, feminine"
+          },
+          {
+            "word": "Apotheke",
+            "article": "die",
+            "en": "pharmacy",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Gehen Sie zur Bank. Die Apotheke ist gleich daneben.",
+        "en": "Go to the bank. The pharmacy is right next to it.",
+        "bn": "ব্যাংকের দিকে যান। ফার্মেসিটা ঠিক তার পাশেই।",
+        "breakdown": [
+          {
+            "word": "Gehen",
+            "en": "go",
+            "grammar": "verb gehen; Sie/wir form or infinitive"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal)",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "zur",
+            "en": "to the",
+            "grammar": "zu + der (dative, feminine)"
+          },
+          {
+            "word": "Bank",
+            "article": "die",
+            "en": "bank",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "Apotheke",
+            "article": "die",
+            "en": "pharmacy",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "gleich",
+            "en": "right (next to); immediately",
+            "grammar": "adverb"
+          },
+          {
+            "word": "daneben",
+            "en": "next to it",
+            "grammar": "adverb of place"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Danke! Fahre ich mit dem Bus oder gehe ich zu Fuß?",
+        "en": "Thanks! Do I take the bus or do I walk?",
+        "bn": "ধন্যবাদ! আমি কি বাসে যাব, নাকি হেঁটে যাব?",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thanks",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Fahre",
+            "en": "go; travel (by vehicle)",
+            "grammar": "verb fahren, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "mit",
+            "en": "with; by (transport)",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "dem",
+            "en": "the",
+            "grammar": "definite article, dative (masculine/neuter)"
+          },
+          {
+            "word": "Bus",
+            "article": "der",
+            "en": "bus",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "oder",
+            "en": "or; …, right?",
+            "grammar": "conjunction; at the end: tag question"
+          },
+          {
+            "word": "gehe",
+            "en": "go",
+            "grammar": "verb gehen, ich form"
+          },
+          {
+            "word": "zu",
+            "en": "to",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "Fuß",
+            "article": "der",
+            "en": "foot",
+            "grammar": "masculine noun; „zu Fuß“ = on foot"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Gehen Sie zu Fuß. Das sind nur fünf Minuten.",
+        "en": "Walk. It’s only five minutes.",
+        "bn": "হেঁটেই যান। মাত্র পাঁচ মিনিট।",
+        "breakdown": [
+          {
+            "word": "Gehen",
+            "en": "go",
+            "grammar": "verb gehen; Sie/wir form or infinitive"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal)",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "zu",
+            "en": "to",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "Fuß",
+            "article": "der",
+            "en": "foot",
+            "grammar": "masculine noun; „zu Fuß“ = on foot"
+          },
+          {
+            "word": "Das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or pronoun"
+          },
+          {
+            "word": "sind",
+            "en": "are",
+            "grammar": "verb sein, plural form"
+          },
+          {
+            "word": "nur",
+            "en": "only",
+            "grammar": "adverb"
+          },
+          {
+            "word": "fünf",
+            "en": "five",
+            "grammar": "number"
+          },
+          {
+            "word": "Minuten",
+            "article": "die",
+            "en": "minutes",
+            "grammar": "plural of die Minute"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Und dann gehe ich zum Magistrat. Ist das weit?",
+        "en": "And then I’m going to the city office. Is that far?",
+        "bn": "তারপর আমি Magistrat-এ যাব। সেটা কি দূরে?",
+        "breakdown": [
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "dann",
+            "en": "then",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "gehe",
+            "en": "go",
+            "grammar": "verb gehen, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "zum",
+            "en": "to the",
+            "grammar": "zu + dem (dative, masculine/neuter)"
+          },
+          {
+            "word": "Magistrat",
+            "article": "der",
+            "en": "city administration",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or pronoun"
+          },
+          {
+            "word": "weit",
+            "en": "far",
+            "grammar": "adjective/adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Nein, mit dem Bus sind es nur zehn Minuten.",
+        "en": "No, by bus it’s only ten minutes.",
+        "bn": "না, বাসে মাত্র দশ মিনিট।",
+        "breakdown": [
+          {
+            "word": "Nein",
+            "en": "no",
+            "grammar": "negative response"
+          },
+          {
+            "word": "mit",
+            "en": "with; by (transport)",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "dem",
+            "en": "the",
+            "grammar": "definite article, dative (masculine/neuter)"
+          },
+          {
+            "word": "Bus",
+            "article": "der",
+            "en": "bus",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "sind",
+            "en": "are",
+            "grammar": "verb sein, plural form"
+          },
+          {
+            "word": "es",
+            "en": "it",
+            "grammar": "impersonal pronoun (weather, time)"
+          },
+          {
+            "word": "nur",
+            "en": "only",
+            "grammar": "adverb"
+          },
+          {
+            "word": "zehn",
+            "en": "ten",
+            "grammar": "number"
+          },
+          {
+            "word": "Minuten",
+            "article": "die",
+            "en": "minutes",
+            "grammar": "plural of die Minute"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Vielen Dank! Ich komme aus Bangladesch, die Stadt ist noch neu für mich.",
+        "en": "Thank you very much! I’m from Bangladesh; the city is still new to me.",
+        "bn": "অনেক ধন্যবাদ! আমি বাংলাদেশ থেকে এসেছি, শহরটা আমার কাছে এখনও নতুন।",
+        "breakdown": [
+          {
+            "word": "Vielen",
+            "en": "many",
+            "grammar": "adjective, in „vielen Dank“"
+          },
+          {
+            "word": "Dank",
+            "article": "der",
+            "en": "thanks",
+            "grammar": "masculine noun, in „vielen Dank“"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "komme",
+            "en": "come",
+            "grammar": "verb kommen, ich form"
+          },
+          {
+            "word": "aus",
+            "en": "from (origin)",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "Bangladesch",
+            "en": "Bangladesh",
+            "grammar": "country name, no article"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "Stadt",
+            "article": "die",
+            "en": "city",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "noch",
+            "en": "still; yet",
+            "grammar": "adverb"
+          },
+          {
+            "word": "neu",
+            "en": "new",
+            "grammar": "adjective"
+          },
+          {
+            "word": "für",
+            "en": "for",
+            "grammar": "preposition + accusative"
+          },
+          {
+            "word": "mich",
+            "en": "me",
+            "grammar": "personal pronoun, accusative (after für)"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Bitte, gern! Viel Glück in Wien!",
+        "en": "You’re welcome! Good luck in Vienna!",
+        "bn": "স্বাগতম! ভিয়েনায় শুভকামনা!",
+        "breakdown": [
+          {
+            "word": "Bitte",
+            "en": "please; you are welcome",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "gern",
+            "en": "gladly; with pleasure",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Viel",
+            "en": "a lot of; much",
+            "grammar": "quantity word"
+          },
+          {
+            "word": "Glück",
+            "article": "das",
+            "en": "luck",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "in",
+            "en": "in; to",
+            "grammar": "two-way preposition"
+          },
+          {
+            "word": "Wien",
+            "en": "Vienna",
+            "grammar": "city name, no article"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Dativ-Präpositionen: mit, bei, von, nach, aus, zu",
+        "en": "These six prepositions are always followed by the dative case.",
+        "example": "Ich fahre mit dem Bus von der Arbeit nach Hause. Ich komme aus der Schweiz. Ich gehe zur Bank und bin dann bei der Post.",
+        "bnExplanation": "mit, bei, von, nach, aus, zu — এই ছয়টির পরে সবসময় Dativ রূপ বসে। যেমন mit dem Bus, aus der Schweiz।"
+      },
+      {
+        "point": "Artikel im Dativ: der → dem, die → der, das → dem, die (Plural) → den (+ -n)",
+        "en": "In the dative, der and das become dem, die becomes der, and the plural die becomes den; the plural noun usually adds -n.",
+        "example": "mit dem Bus, mit der U-Bahn, mit dem Auto, mit den Kindern",
+        "bnExplanation": "Dativ-এ der ও das হয়ে যায় dem, die হয়ে যায় der, আর বহুবচনের die হয় den (শব্দের শেষে সাধারণত -n যোগ হয়)।"
+      },
+      {
+        "point": "zum, zur, beim, vom",
+        "en": "Short forms: zu + dem = zum, zu + der = zur, bei + dem = beim, von + dem = vom.",
+        "example": "Ich gehe zum Magistrat und dann zur Apotheke.",
+        "bnExplanation": "কথায় ছোট রূপ ব্যবহার হয়: zu + dem = zum, zu + der = zur, bei + dem = beim, von + dem = vom।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 14,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "You tell a colleague that you take the bus to work. Which sentence is correct?",
+          "options": [
+            "Ich fahre mit dem Bus.",
+            "Ich fahre mit der Bus.",
+            "Ich fahre mit den Bus."
+          ],
+          "answer": 0,
+          "explanation": "„der Bus“ becomes „dem Bus“ after mit (dative, masculine)."
+        },
+        {
+          "question": "You are on your way to the pharmacy (die Apotheke). What do you say?",
+          "options": [
+            "Ich gehe zum Apotheke.",
+            "Ich gehe zur Apotheke.",
+            "Ich gehe zu die Apotheke."
+          ],
+          "answer": 1,
+          "explanation": "zu + der = zur. „die Apotheke“ is feminine, so the dative article is „der“."
+        },
+        {
+          "question": "Where do you buy cigarettes and a newspaper in Austria?",
+          "options": [
+            "in der Trafik",
+            "in der Apotheke",
+            "beim Magistrat"
+          ],
+          "answer": 0,
+          "explanation": "A Trafik is a small Austrian shop for tobacco, newspapers and magazines."
+        },
+        {
+          "question": "Complete: Ich komme aus ___ Schweiz.",
+          "options": [
+            "die",
+            "der",
+            "dem"
+          ],
+          "answer": 1,
+          "explanation": "aus takes the dative; „die Schweiz“ becomes „aus der Schweiz“."
+        },
+        {
+          "question": "Complete: Ich gehe ___ Rathaus. (das Rathaus)",
+          "options": [
+            "zur",
+            "zum",
+            "zu das"
+          ],
+          "answer": 1,
+          "explanation": "zu + dem = zum. „das Rathaus“ is neuter, so the dative is „dem“."
+        },
+        {
+          "question": "You are travelling to Graz. Which preposition fits?",
+          "options": [
+            "Ich fahre nach Graz.",
+            "Ich fahre zu Graz.",
+            "Ich fahre bei Graz."
+          ],
+          "answer": 0,
+          "explanation": "Use „nach“ for cities and countries without an article."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Apotheke",
+          "article": "die"
+        },
+        {
+          "noun": "Rathaus",
+          "article": "das"
+        },
+        {
+          "noun": "Magistrat",
+          "article": "der"
+        },
+        {
+          "noun": "Postamt",
+          "article": "das"
+        },
+        {
+          "noun": "Bus",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "fahre",
+            "mit",
+            "dem",
+            "Bus"
+          ],
+          "answer": "Ich fahre mit dem Bus."
+        },
+        {
+          "words": [
+            "Ich",
+            "gehe",
+            "zum",
+            "Postamt"
+          ],
+          "answer": "Ich gehe zum Postamt."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Fill in the blank: Ich fahre mit ___ Bus.",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Ich fahre mit ___ Bus.",
+          "answer": "dem",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: I’m going to the pharmacy.",
+          "promptBn": "অনুবাদ করুন: আমি ফার্মেসিতে যাচ্ছি।",
+          "answer": "Ich gehe zur Apotheke.",
+          "acceptable": [
+            "Ich gehe in die Apotheke."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank: Ich komme aus ___ Schweiz.",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Ich komme aus ___ Schweiz.",
+          "answer": "der",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: I’m travelling to Linz.",
+          "promptBn": "অনুবাদ করুন: আমি লিনৎস যাচ্ছি।",
+          "answer": "Ich fahre nach Linz.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: pharmacy",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: ফার্মেসি",
+          "answer": "die Apotheke",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Ich fahre mit dem Bus zum Rathaus.",
+        "Wo ist hier eine Apotheke?"
+      ]
     },
     "review": false
   },
@@ -7922,17 +8640,573 @@
       "Directions and route questions",
       "Polite commands"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "links",
+        "article": null,
+        "plural": null,
+        "en": "left; on the left",
+        "bnNote": "বাঁদিকে",
+        "austrianNote": null
+      },
+      {
+        "de": "rechts",
+        "article": null,
+        "plural": null,
+        "en": "right; on the right",
+        "bnNote": "ডানদিকে",
+        "austrianNote": null
+      },
+      {
+        "de": "geradeaus",
+        "article": null,
+        "plural": null,
+        "en": "straight ahead",
+        "bnNote": "সোজা সামনে",
+        "austrianNote": null
+      },
+      {
+        "de": "ums Eck",
+        "article": null,
+        "plural": null,
+        "en": "around the corner",
+        "bnNote": "মোড় ঘুরলেই; কাছেই",
+        "austrianNote": "Austrian: „ums Eck“; in Germany usually „um die Ecke“.",
+        "germanyTerm": "um die Ecke"
+      },
+      {
+        "de": "Eck",
+        "article": "das",
+        "plural": "die Ecken",
+        "en": "corner",
+        "bnNote": "কোণা; মোড়",
+        "austrianNote": "In Austria „das Eck“; in Germany usually „die Ecke“.",
+        "germanyTerm": "die Ecke",
+        "needsReview": true,
+        "reviewNote": "Confirm the plural of Austrian „das Eck“ (die Ecken or die Ecke)."
+      },
+      {
+        "de": "Kreuzung",
+        "article": "die",
+        "plural": "die Kreuzungen",
+        "en": "crossroads; intersection",
+        "bnNote": "চৌরাস্তা; মোড়",
+        "austrianNote": null
+      },
+      {
+        "de": "Ampel",
+        "article": "die",
+        "plural": "die Ampeln",
+        "en": "traffic light",
+        "bnNote": "ট্রাফিক লাইট",
+        "austrianNote": null
+      },
+      {
+        "de": "Weg",
+        "article": "der",
+        "plural": "die Wege",
+        "en": "way; path",
+        "bnNote": "পথ; রাস্তা",
+        "austrianNote": null
+      },
+      {
+        "de": "Platz",
+        "article": "der",
+        "plural": "die Plätze",
+        "en": "square (in a town); place",
+        "bnNote": "চত্বর; জায়গা",
+        "austrianNote": null
+      },
+      {
+        "de": "Gasse",
+        "article": "die",
+        "plural": "die Gassen",
+        "en": "lane; narrow street",
+        "bnNote": "গলি; সরু রাস্তা",
+        "austrianNote": "In Austria „Gasse“ is a very common word in street names, for example in Vienna and Graz."
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Entschuldigung, wie komme ich zum Hauptplatz?",
+        "en": "Excuse me, how do I get to the main square?",
+        "bn": "মাফ করবেন, প্রধান চত্বরে কীভাবে যাব?"
+      },
+      {
+        "de": "Gehen Sie geradeaus und dann links!",
+        "en": "Go straight ahead and then left!",
+        "bn": "সোজা যান, তারপর বাঁদিকে!"
+      },
+      {
+        "de": "Das ist gleich ums Eck.",
+        "en": "It’s just around the corner.",
+        "bn": "এটা মোড় ঘুরলেই।"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Entschuldigung, wie komme ich zum Hauptplatz?",
+        "en": "Excuse me, how do I get to the main square?",
+        "bn": "মাফ করবেন, প্রধান চত্বরে কীভাবে যাব?",
+        "breakdown": [
+          {
+            "word": "Entschuldigung",
+            "article": "die",
+            "en": "excuse me",
+            "grammar": "feminine noun; polite opener"
+          },
+          {
+            "word": "wie",
+            "en": "how",
+            "grammar": "question word"
+          },
+          {
+            "word": "komme",
+            "en": "come",
+            "grammar": "verb kommen, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "zum",
+            "en": "to the",
+            "grammar": "zu + dem (dative, masculine/neuter)"
+          },
+          {
+            "word": "Hauptplatz",
+            "article": "der",
+            "en": "main square",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Gehen Sie hier geradeaus bis zur Ampel.",
+        "en": "Go straight ahead here up to the traffic light.",
+        "bn": "এখান থেকে সোজা ট্রাফিক লাইট পর্যন্ত যান।",
+        "breakdown": [
+          {
+            "word": "Gehen",
+            "en": "go",
+            "grammar": "verb gehen; Sie/wir form or infinitive"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal)",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "hier",
+            "en": "here",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "geradeaus",
+            "en": "straight ahead",
+            "grammar": "adverb of direction"
+          },
+          {
+            "word": "bis",
+            "en": "up to; until",
+            "grammar": "preposition"
+          },
+          {
+            "word": "zur",
+            "en": "to the",
+            "grammar": "zu + der (dative, feminine)"
+          },
+          {
+            "word": "Ampel",
+            "article": "die",
+            "en": "traffic light",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Bis zur Ampel, und dann?",
+        "en": "Up to the traffic light, and then?",
+        "bn": "ট্রাফিক লাইট পর্যন্ত, তারপর?",
+        "breakdown": [
+          {
+            "word": "Bis",
+            "en": "up to; until",
+            "grammar": "preposition"
+          },
+          {
+            "word": "zur",
+            "en": "to the",
+            "grammar": "zu + der (dative, feminine)"
+          },
+          {
+            "word": "Ampel",
+            "article": "die",
+            "en": "traffic light",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "dann",
+            "en": "then",
+            "grammar": "adverb of time"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Dann nehmen Sie die erste Gasse links.",
+        "en": "Then take the first lane on the left.",
+        "bn": "তারপর বাঁদিকের প্রথম গলিটা ধরুন।",
+        "breakdown": [
+          {
+            "word": "Dann",
+            "en": "then",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "nehmen",
+            "en": "take",
+            "grammar": "verb nehmen; Sie form (here imperative)"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal)",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "erste",
+            "en": "first",
+            "grammar": "ordinal number (adjective)"
+          },
+          {
+            "word": "Gasse",
+            "article": "die",
+            "en": "lane; narrow street",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "links",
+            "en": "left; on the left",
+            "grammar": "adverb of direction"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ist es weit?",
+        "en": "Is it far?",
+        "bn": "এটা কি দূরে?",
+        "breakdown": [
+          {
+            "word": "Ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "es",
+            "en": "it",
+            "grammar": "impersonal pronoun (weather, time)"
+          },
+          {
+            "word": "weit",
+            "en": "far",
+            "grammar": "adjective/adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Nein, nur fünf Minuten. Der Hauptplatz ist gleich ums Eck.",
+        "en": "No, only five minutes. The main square is just around the corner.",
+        "bn": "না, মাত্র পাঁচ মিনিট। প্রধান চত্বরটা মোড় ঘুরলেই।",
+        "breakdown": [
+          {
+            "word": "Nein",
+            "en": "no",
+            "grammar": "negative response"
+          },
+          {
+            "word": "nur",
+            "en": "only",
+            "grammar": "adverb"
+          },
+          {
+            "word": "fünf",
+            "en": "five",
+            "grammar": "number"
+          },
+          {
+            "word": "Minuten",
+            "article": "die",
+            "en": "minutes",
+            "grammar": "plural of die Minute"
+          },
+          {
+            "word": "Der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative, or feminine dative)"
+          },
+          {
+            "word": "Hauptplatz",
+            "article": "der",
+            "en": "main square",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "gleich",
+            "en": "right (next to); immediately",
+            "grammar": "adverb"
+          },
+          {
+            "word": "ums",
+            "en": "around the",
+            "grammar": "um + das"
+          },
+          {
+            "word": "Eck",
+            "article": "das",
+            "en": "corner",
+            "grammar": "neuter noun (Austrian)"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Vielen Dank für die Hilfe!",
+        "en": "Thank you very much for the help!",
+        "bn": "সাহায্যের জন্য অনেক ধন্যবাদ!",
+        "breakdown": [
+          {
+            "word": "Vielen",
+            "en": "many",
+            "grammar": "adjective, in „vielen Dank“"
+          },
+          {
+            "word": "Dank",
+            "article": "der",
+            "en": "thanks",
+            "grammar": "masculine noun, in „vielen Dank“"
+          },
+          {
+            "word": "für",
+            "en": "for",
+            "grammar": "preposition + accusative"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "Hilfe",
+            "article": "die",
+            "en": "help",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Bitte, gern!",
+        "en": "You’re welcome!",
+        "bn": "স্বাগতম!",
+        "breakdown": [
+          {
+            "word": "Bitte",
+            "en": "please; you are welcome",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "gern",
+            "en": "gladly; with pleasure",
+            "grammar": "adverb"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Imperativ (Sie-Form): Verb + Sie",
+        "en": "For polite instructions, put the verb first, then Sie. The sentence often ends with „!“.",
+        "example": "Gehen Sie geradeaus! Nehmen Sie die erste Straße links!",
+        "bnExplanation": "ভদ্রভাবে নির্দেশ দিতে প্রথমে ক্রিয়া, তারপর Sie বসে: „Gehen Sie geradeaus!“ মানে „সোজা যান!“।"
+      },
+      {
+        "point": "„ums Eck“ (Österreich) = „um die Ecke“ (Deutschland)",
+        "en": "In Austria the word is „das Eck“, so people say „ums Eck“ (um + das).",
+        "example": "Die Apotheke ist gleich ums Eck.",
+        "bnExplanation": "অস্ট্রিয়ায় „das Eck“ বলা হয়, তাই „ums Eck“ মানে „মোড় ঘুরলেই“। জার্মানিতে সাধারণত „um die Ecke“।"
+      },
+      {
+        "point": "die erste, die zweite, die dritte Straße",
+        "en": "Use ordinal numbers to say which street to take.",
+        "example": "Nehmen Sie die zweite Straße rechts!",
+        "bnExplanation": "কোন রাস্তা ধরতে হবে বলতে ক্রমবাচক সংখ্যা ব্যবহার হয়: erste = প্রথম, zweite = দ্বিতীয়, dritte = তৃতীয়।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 15,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "A passer-by tells you politely to go straight ahead. What do they say?",
+          "options": [
+            "Gehen Sie geradeaus!",
+            "Sie gehen geradeaus?",
+            "Geradeaus Sie gehen!"
+          ],
+          "answer": 0,
+          "explanation": "Sie-imperative: the verb comes first, then Sie: „Gehen Sie geradeaus!“"
+        },
+        {
+          "question": "In Graz someone says: „Das ist gleich ums Eck.“ What does it mean?",
+          "options": [
+            "It’s just around the corner.",
+            "It’s at the traffic light.",
+            "It’s straight ahead."
+          ],
+          "answer": 0,
+          "explanation": "„ums Eck“ is the Austrian way to say „around the corner“."
+        },
+        {
+          "question": "Which word means “traffic light”?",
+          "options": [
+            "die Ampel",
+            "die Kreuzung",
+            "der Platz"
+          ],
+          "answer": 0,
+          "explanation": "„die Ampel“ is the traffic light; „die Kreuzung“ is the crossroads."
+        },
+        {
+          "question": "You want to ask the way to the main square politely. What do you say?",
+          "options": [
+            "Entschuldigung, wie komme ich zum Hauptplatz?",
+            "Wo komme ich Hauptplatz?",
+            "Wie Hauptplatz gehe ich?"
+          ],
+          "answer": 0,
+          "explanation": "„Wie komme ich zum …?“ is the standard way to ask for directions."
+        },
+        {
+          "question": "Complete: Nehmen Sie die ___ Straße links. (first)",
+          "options": [
+            "erste",
+            "eins",
+            "einen"
+          ],
+          "answer": 0,
+          "explanation": "„erste“ is the ordinal number “first”."
+        },
+        {
+          "question": "In Austria, what do people say for „die Ecke“ (corner)?",
+          "options": [
+            "das Eck",
+            "der Eck",
+            "die Ecken"
+          ],
+          "answer": 0,
+          "explanation": "Austrian German uses „das Eck“; „die Ecken“ is the plural."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Kreuzung",
+          "article": "die"
+        },
+        {
+          "noun": "Ampel",
+          "article": "die"
+        },
+        {
+          "noun": "Weg",
+          "article": "der"
+        },
+        {
+          "noun": "Platz",
+          "article": "der"
+        },
+        {
+          "noun": "Eck",
+          "article": "das"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Gehen",
+            "Sie",
+            "geradeaus"
+          ],
+          "answer": "Gehen Sie geradeaus!"
+        },
+        {
+          "words": [
+            "Nehmen",
+            "Sie",
+            "die",
+            "erste",
+            "Straße",
+            "links"
+          ],
+          "answer": "Nehmen Sie die erste Straße links!"
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate (formal): Go straight ahead!",
+          "promptBn": "অনুবাদ করুন (আনুষ্ঠানিক): সোজা যান!",
+          "answer": "Gehen Sie geradeaus!",
+          "acceptable": []
+        },
+        {
+          "prompt": "Fill in the blank: Die Bank ist gleich ums ___.",
+          "promptBn": "শূন্যস্থান পূরণ করুন: Die Bank ist gleich ums ___.",
+          "answer": "Eck",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate (formal): Take the second street on the right!",
+          "promptBn": "অনুবাদ করুন (আনুষ্ঠানিক): ডানদিকের দ্বিতীয় রাস্তাটা ধরুন!",
+          "answer": "Nehmen Sie die zweite Straße rechts!",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: How do I get to the main square?",
+          "promptBn": "অনুবাদ করুন: প্রধান চত্বরে কীভাবে যাব?",
+          "answer": "Wie komme ich zum Hauptplatz?",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: traffic light",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: ট্রাফিক লাইট",
+          "answer": "die Ampel",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Entschuldigung, wie komme ich zum Hauptplatz?",
+        "Gehen Sie geradeaus und dann links!"
+      ]
     },
     "review": false
   },
@@ -7945,17 +9219,606 @@
       "Railway and ticket vocabulary",
       "Departure information"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Bahnhof",
+        "article": "der",
+        "plural": "die Bahnhöfe",
+        "en": "railway station",
+        "bnNote": "রেলস্টেশন",
+        "austrianNote": null
+      },
+      {
+        "de": "Fahrkarte",
+        "article": "die",
+        "plural": "die Fahrkarten",
+        "en": "ticket (for travel)",
+        "bnNote": "টিকিট",
+        "austrianNote": null
+      },
+      {
+        "de": "Fahrt",
+        "article": "die",
+        "plural": "die Fahrten",
+        "en": "journey; trip — „einfache Fahrt“ = one-way",
+        "bnNote": "যাত্রা — „einfache Fahrt“ = একমুখী যাত্রা",
+        "austrianNote": null
+      },
+      {
+        "de": "Hin- und Rückfahrt",
+        "article": "die",
+        "plural": "die Hin- und Rückfahrten",
+        "en": "return trip; return ticket",
+        "bnNote": "যাওয়া-আসার টিকিট",
+        "austrianNote": null
+      },
+      {
+        "de": "Klimaticket",
+        "article": "das",
+        "plural": "die Klimatickets",
+        "en": "KlimaTicket: an annual ticket for public transport in Austria",
+        "bnNote": "অস্ট্রিয়ার গণপরিবহনের বার্ষিক টিকিট",
+        "austrianNote": "Austrian product; the official spelling is „KlimaTicket“."
+      },
+      {
+        "de": "Gleis",
+        "article": "das",
+        "plural": "die Gleise",
+        "en": "platform; track",
+        "bnNote": "প্ল্যাটফর্ম; রেললাইন",
+        "austrianNote": null
+      },
+      {
+        "de": "Abfahrt",
+        "article": "die",
+        "plural": "die Abfahrten",
+        "en": "departure",
+        "bnNote": "ছাড়ার সময়; প্রস্থান",
+        "austrianNote": null
+      },
+      {
+        "de": "Zug",
+        "article": "der",
+        "plural": "die Züge",
+        "en": "train",
+        "bnNote": "ট্রেন",
+        "austrianNote": null
+      },
+      {
+        "de": "Schalter",
+        "article": "der",
+        "plural": "die Schalter",
+        "en": "ticket counter; service desk",
+        "bnNote": "কাউন্টার",
+        "austrianNote": null
+      },
+      {
+        "de": "Verspätung",
+        "article": "die",
+        "plural": "die Verspätungen",
+        "en": "delay",
+        "bnNote": "দেরি; বিলম্ব",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Eine Fahrkarte nach Salzburg, bitte.",
+        "en": "A ticket to Salzburg, please.",
+        "bn": "সালৎসবুর্গের একটা টিকিট, দয়া করে।"
+      },
+      {
+        "de": "Von welchem Gleis fährt der Zug?",
+        "en": "Which platform does the train leave from?",
+        "bn": "ট্রেনটা কোন প্ল্যাটফর্ম থেকে ছাড়বে?"
+      },
+      {
+        "de": "Hat der Zug Verspätung?",
+        "en": "Is the train delayed?",
+        "bn": "ট্রেনটা কি দেরিতে আসছে?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Grüß Gott! Eine Fahrkarte nach Salzburg, bitte.",
+        "en": "Hello! A ticket to Salzburg, please.",
+        "bn": "নমস্কার! সালৎসবুর্গের একটা টিকিট, দয়া করে।",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "greeting expression"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "masculine noun; used in this greeting"
+          },
+          {
+            "word": "Eine",
+            "en": "a; one",
+            "grammar": "indefinite article, feminine"
+          },
+          {
+            "word": "Fahrkarte",
+            "article": "die",
+            "en": "ticket",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "nach",
+            "en": "to (city/country)",
+            "grammar": "preposition + dative; cities and countries without article"
+          },
+          {
+            "word": "Salzburg",
+            "en": "Salzburg",
+            "grammar": "city name, no article"
+          },
+          {
+            "word": "bitte",
+            "en": "please; you are welcome",
+            "grammar": "politeness word"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Einfache Fahrt oder Hin- und Rückfahrt?",
+        "en": "One-way or return?",
+        "bn": "একমুখী, নাকি যাওয়া-আসা?",
+        "breakdown": [
+          {
+            "word": "Einfache",
+            "en": "simple; one-way",
+            "grammar": "adjective (einfach), feminine"
+          },
+          {
+            "word": "Fahrt",
+            "article": "die",
+            "en": "journey",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "oder",
+            "en": "or; …, right?",
+            "grammar": "conjunction; at the end: tag question"
+          },
+          {
+            "word": "Hin",
+            "en": "there (outward)",
+            "grammar": "part of „Hin- und Rückfahrt“"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "Rückfahrt",
+            "article": "die",
+            "en": "return journey",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Hin- und Rückfahrt, bitte. Wann fährt der nächste Zug?",
+        "en": "Return, please. When does the next train leave?",
+        "bn": "যাওয়া-আসা, দয়া করে। পরের ট্রেন কখন ছাড়বে?",
+        "breakdown": [
+          {
+            "word": "Hin",
+            "en": "there (outward)",
+            "grammar": "part of „Hin- und Rückfahrt“"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "Rückfahrt",
+            "article": "die",
+            "en": "return journey",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "bitte",
+            "en": "please; you are welcome",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Wann",
+            "en": "when",
+            "grammar": "question word"
+          },
+          {
+            "word": "fährt",
+            "en": "goes; leaves (vehicle)",
+            "grammar": "verb fahren, er/sie/es form"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative, or feminine dative)"
+          },
+          {
+            "word": "nächste",
+            "en": "next",
+            "grammar": "adjective (nächst-)"
+          },
+          {
+            "word": "Zug",
+            "article": "der",
+            "en": "train",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Der nächste Zug fährt um zehn Uhr fünfzehn von Gleis drei.",
+        "en": "The next train leaves at 10:15 from platform three.",
+        "bn": "পরের ট্রেন দশটা পনেরোয় তিন নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।",
+        "breakdown": [
+          {
+            "word": "Der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative, or feminine dative)"
+          },
+          {
+            "word": "nächste",
+            "en": "next",
+            "grammar": "adjective (nächst-)"
+          },
+          {
+            "word": "Zug",
+            "article": "der",
+            "en": "train",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "fährt",
+            "en": "goes; leaves (vehicle)",
+            "grammar": "verb fahren, er/sie/es form"
+          },
+          {
+            "word": "um",
+            "en": "at (time)",
+            "grammar": "preposition with clock times"
+          },
+          {
+            "word": "zehn",
+            "en": "ten",
+            "grammar": "number"
+          },
+          {
+            "word": "Uhr",
+            "article": "die",
+            "en": "o’clock",
+            "grammar": "feminine noun; with times"
+          },
+          {
+            "word": "fünfzehn",
+            "en": "fifteen",
+            "grammar": "number"
+          },
+          {
+            "word": "von",
+            "en": "from",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "Gleis",
+            "article": "das",
+            "en": "platform; track",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "drei",
+            "en": "three",
+            "grammar": "number"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Hat der Zug Verspätung?",
+        "en": "Is the train delayed?",
+        "bn": "ট্রেনটা কি দেরি করছে?",
+        "breakdown": [
+          {
+            "word": "Hat",
+            "en": "has",
+            "grammar": "verb haben, er/sie/es form"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative, or feminine dative)"
+          },
+          {
+            "word": "Zug",
+            "article": "der",
+            "en": "train",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Verspätung",
+            "article": "die",
+            "en": "delay",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Nein, heute ist er pünktlich.",
+        "en": "No, today it’s on time.",
+        "bn": "না, আজ ঠিক সময়ে আছে।",
+        "breakdown": [
+          {
+            "word": "Nein",
+            "en": "no",
+            "grammar": "negative response"
+          },
+          {
+            "word": "heute",
+            "en": "today",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "er",
+            "en": "it; he",
+            "grammar": "personal pronoun (here: der Zug)"
+          },
+          {
+            "word": "pünktlich",
+            "en": "on time",
+            "grammar": "adjective"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Kann ich mit Karte zahlen?",
+        "en": "Can I pay by card?",
+        "bn": "আমি কি কার্ডে টাকা দিতে পারি?",
+        "breakdown": [
+          {
+            "word": "Kann",
+            "en": "can",
+            "grammar": "modal verb können, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "mit",
+            "en": "with; by (transport)",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "Karte",
+            "article": "die",
+            "en": "card; ticket",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "zahlen",
+            "en": "pay",
+            "grammar": "verb zahlen, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, natürlich. Gute Reise!",
+        "en": "Yes, of course. Have a good trip!",
+        "bn": "হ্যাঁ, অবশ্যই। যাত্রা শুভ হোক!",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "affirmative response"
+          },
+          {
+            "word": "natürlich",
+            "en": "of course",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Gute",
+            "en": "good",
+            "grammar": "adjective (gut), feminine"
+          },
+          {
+            "word": "Reise",
+            "article": "die",
+            "en": "journey; trip",
+            "grammar": "feminine noun"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Fahrkarte nach + Stadt",
+        "en": "Ask for a ticket with „eine Fahrkarte nach …“ plus the city.",
+        "example": "Eine Fahrkarte nach Wien, bitte.",
+        "bnExplanation": "টিকিট চাইতে „eine Fahrkarte nach …“ এর পরে শহরের নাম বলুন।"
+      },
+      {
+        "point": "einfache Fahrt oder Hin- und Rückfahrt",
+        "en": "„Einfache Fahrt“ is one-way; „Hin- und Rückfahrt“ is a return trip.",
+        "example": "Einmal Hin- und Rückfahrt nach Graz, bitte.",
+        "bnExplanation": "„einfache Fahrt“ মানে একমুখী, „Hin- und Rückfahrt“ মানে যাওয়া-আসা।"
+      },
+      {
+        "point": "Abfahrtszeiten im 24-Stunden-Format",
+        "en": "Timetables and station staff use the 24-hour clock.",
+        "example": "Der Zug fährt um 14:30 Uhr (vierzehn Uhr dreißig).",
+        "bnExplanation": "স্টেশনে ও সময়সূচিতে ২৪ ঘণ্টার হিসাব চলে: 14:30 মানে দুপুর আড়াইটা।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 16,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "At the ÖBB counter you want a ticket to Graz and back. What do you say?",
+          "options": [
+            "Eine Hin- und Rückfahrt nach Graz, bitte.",
+            "Eine einfache Fahrt nach Graz, bitte.",
+            "Ein Gleis nach Graz, bitte."
+          ],
+          "answer": 0,
+          "explanation": "„Hin- und Rückfahrt“ is a return trip; „einfache Fahrt“ is one-way."
+        },
+        {
+          "question": "What does „das Gleis“ mean?",
+          "options": [
+            "platform; track",
+            "ticket",
+            "delay"
+          ],
+          "answer": 0,
+          "explanation": "„Der Zug fährt von Gleis 3“ = the train leaves from platform 3."
+        },
+        {
+          "question": "What does „die Abfahrt“ mean?",
+          "options": [
+            "departure",
+            "arrival",
+            "ticket counter"
+          ],
+          "answer": 0,
+          "explanation": "„die Abfahrt“ is the departure."
+        },
+        {
+          "question": "What is the KlimaTicket?",
+          "options": [
+            "an annual ticket for public transport in Austria",
+            "a single ticket for one train",
+            "a seat reservation"
+          ],
+          "answer": 0,
+          "explanation": "The KlimaTicket is an annual ticket for public transport in Austria."
+        },
+        {
+          "question": "You want to know if the train is late. What do you ask?",
+          "options": [
+            "Hat der Zug Verspätung?",
+            "Ist der Zug Gleis?",
+            "Wo ist die Verspätung?"
+          ],
+          "answer": 0,
+          "explanation": "„Verspätung haben“ = to be delayed."
+        },
+        {
+          "question": "Complete: Der Zug fährt ___ Gleis 4.",
+          "options": [
+            "von",
+            "mit",
+            "zu"
+          ],
+          "answer": 0,
+          "explanation": "A train leaves „von Gleis 4“ (from platform 4)."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Bahnhof",
+          "article": "der"
+        },
+        {
+          "noun": "Fahrkarte",
+          "article": "die"
+        },
+        {
+          "noun": "Gleis",
+          "article": "das"
+        },
+        {
+          "noun": "Zug",
+          "article": "der"
+        },
+        {
+          "noun": "Verspätung",
+          "article": "die"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Eine",
+            "Fahrkarte",
+            "nach",
+            "Salzburg",
+            "bitte"
+          ],
+          "answer": "Eine Fahrkarte nach Salzburg, bitte."
+        },
+        {
+          "words": [
+            "Der",
+            "Zug",
+            "fährt",
+            "von",
+            "Gleis",
+            "drei"
+          ],
+          "answer": "Der Zug fährt von Gleis drei."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: A ticket to Vienna, please.",
+          "promptBn": "অনুবাদ করুন: ভিয়েনার একটা টিকিট, দয়া করে।",
+          "answer": "Eine Fahrkarte nach Wien, bitte.",
+          "acceptable": [
+            "Eine Fahrkarte nach Wien bitte."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank (delay): Hat der Zug ___?",
+          "promptBn": "শূন্যস্থান পূরণ করুন (দেরি): Hat der Zug ___?",
+          "answer": "Verspätung",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: platform (track)",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: প্ল্যাটফর্ম",
+          "answer": "das Gleis",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: When does the next train leave?",
+          "promptBn": "অনুবাদ করুন: পরের ট্রেন কখন ছাড়বে?",
+          "answer": "Wann fährt der nächste Zug?",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: return trip",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: যাওয়া-আসার যাত্রা",
+          "answer": "die Hin- und Rückfahrt",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Eine Fahrkarte nach Salzburg, bitte.",
+        "Von welchem Gleis fährt der Zug?"
+      ]
     },
     "review": false
   },
@@ -7968,17 +9831,571 @@
       "Public transport vocabulary",
       "Getting on, off, and changing"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Bim",
+        "article": "die",
+        "plural": "die Bims",
+        "en": "tram (Viennese colloquial)",
+        "bnNote": "ট্রাম (ভিয়েনার কথ্য শব্দ)",
+        "austrianNote": "Viennese everyday word for the tram; the standard word is „die Straßenbahn“.",
+        "germanyTerm": "die Straßenbahn",
+        "needsReview": true,
+        "reviewNote": "Confirm the plural „die Bims“ and that „Bim“ is the usual colloquial word in Vienna."
+      },
+      {
+        "de": "Straßenbahn",
+        "article": "die",
+        "plural": "die Straßenbahnen",
+        "en": "tram",
+        "bnNote": "ট্রাম",
+        "austrianNote": null
+      },
+      {
+        "de": "U-Bahn",
+        "article": "die",
+        "plural": "die U-Bahnen",
+        "en": "underground; subway",
+        "bnNote": "পাতাল রেল; মেট্রো",
+        "austrianNote": null
+      },
+      {
+        "de": "Haltestelle",
+        "article": "die",
+        "plural": "die Haltestellen",
+        "en": "stop (bus or tram)",
+        "bnNote": "স্টপ (বাস বা ট্রামের)",
+        "austrianNote": null
+      },
+      {
+        "de": "Station",
+        "article": "die",
+        "plural": "die Stationen",
+        "en": "station (U-Bahn); stop",
+        "bnNote": "স্টেশন",
+        "austrianNote": null
+      },
+      {
+        "de": "Linie",
+        "article": "die",
+        "plural": "die Linien",
+        "en": "line (bus, tram or U-Bahn route)",
+        "bnNote": "লাইন; রুট",
+        "austrianNote": null
+      },
+      {
+        "de": "Fahrschein",
+        "article": "der",
+        "plural": "die Fahrscheine",
+        "en": "ticket (public transport)",
+        "bnNote": "টিকিট (গণপরিবহনের)",
+        "austrianNote": null
+      },
+      {
+        "de": "einsteigen",
+        "article": null,
+        "plural": null,
+        "en": "to get on (a vehicle)",
+        "bnNote": "যানবাহনে ওঠা",
+        "austrianNote": null
+      },
+      {
+        "de": "aussteigen",
+        "article": null,
+        "plural": null,
+        "en": "to get off (a vehicle)",
+        "bnNote": "যানবাহন থেকে নামা",
+        "austrianNote": null
+      },
+      {
+        "de": "umsteigen",
+        "article": null,
+        "plural": null,
+        "en": "to change (lines, trains)",
+        "bnNote": "অন্য গাড়ি বা লাইনে বদল করা",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Wo steige ich um?",
+        "en": "Where do I change?",
+        "bn": "আমি কোথায় গাড়ি বদলাব?"
+      },
+      {
+        "de": "Fährt diese Bim zum Rathaus?",
+        "en": "Does this tram go to the town hall?",
+        "bn": "এই ট্রামটা কি রাটহাউস (টাউন হল) যায়?"
+      },
+      {
+        "de": "Ich steige hier aus.",
+        "en": "I’m getting off here.",
+        "bn": "আমি এখানে নামব।"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Entschuldigung, fährt diese Bim zum Rathaus?",
+        "en": "Excuse me, does this tram go to the town hall?",
+        "bn": "মাফ করবেন, এই ট্রামটা কি রাটহাউস যায়?",
+        "breakdown": [
+          {
+            "word": "Entschuldigung",
+            "article": "die",
+            "en": "excuse me",
+            "grammar": "feminine noun; polite opener"
+          },
+          {
+            "word": "fährt",
+            "en": "goes; leaves (vehicle)",
+            "grammar": "verb fahren, er/sie/es form"
+          },
+          {
+            "word": "diese",
+            "en": "this",
+            "grammar": "demonstrative (feminine)"
+          },
+          {
+            "word": "Bim",
+            "article": "die",
+            "en": "tram (Viennese)",
+            "grammar": "feminine noun, colloquial"
+          },
+          {
+            "word": "zum",
+            "en": "to the",
+            "grammar": "zu + dem (dative, masculine/neuter)"
+          },
+          {
+            "word": "Rathaus",
+            "article": "das",
+            "en": "town hall",
+            "grammar": "neuter noun; also a U-Bahn station name in Vienna"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Nein, leider nicht. Nehmen Sie die U-Bahn.",
+        "en": "No, unfortunately not. Take the underground.",
+        "bn": "না, দুঃখিত। পাতাল রেলে যান।",
+        "breakdown": [
+          {
+            "word": "Nein",
+            "en": "no",
+            "grammar": "negative response"
+          },
+          {
+            "word": "leider",
+            "en": "unfortunately",
+            "grammar": "adverb"
+          },
+          {
+            "word": "nicht",
+            "en": "not",
+            "grammar": "negation"
+          },
+          {
+            "word": "Nehmen",
+            "en": "take",
+            "grammar": "verb nehmen; Sie form (here imperative)"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal)",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "U-Bahn",
+            "article": "die",
+            "en": "underground; subway",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Welche Linie?",
+        "en": "Which line?",
+        "bn": "কোন লাইন?",
+        "breakdown": [
+          {
+            "word": "Welche",
+            "en": "which",
+            "grammar": "question word (feminine)"
+          },
+          {
+            "word": "Linie",
+            "article": "die",
+            "en": "line",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Die U2. Steigen Sie am Karlsplatz um.",
+        "en": "The U2. Change at Karlsplatz.",
+        "bn": "U2। কার্লসপ্লাৎস-এ গাড়ি বদলান।",
+        "needsReview": true,
+        "reviewNote": "Check that the U2 stops at both Karlsplatz and Rathaus, so this route advice is accurate.",
+        "breakdown": [
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "U",
+            "en": "U (U-Bahn line: „die U2“ = line U2)",
+            "grammar": "abbreviation for U-Bahn"
+          },
+          {
+            "word": "Steigen",
+            "en": "get (on/off/change)",
+            "grammar": "separable verb (ein-/aus-/umsteigen), Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal)",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "am",
+            "en": "at the; on (a day)",
+            "grammar": "an + dem (dative)"
+          },
+          {
+            "word": "Karlsplatz",
+            "article": "der",
+            "en": "Karlsplatz (square and U-Bahn station in Vienna)",
+            "grammar": "place name, masculine"
+          },
+          {
+            "word": "um",
+            "en": "at (time)",
+            "grammar": "preposition with clock times"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Und wo steige ich aus?",
+        "en": "And where do I get off?",
+        "bn": "আর আমি কোথায় নামব?",
+        "breakdown": [
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "wo",
+            "en": "where",
+            "grammar": "question word"
+          },
+          {
+            "word": "steige",
+            "en": "get (on/off/change)",
+            "grammar": "separable verb (ein-/aus-/umsteigen), ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "aus",
+            "en": "from (origin)",
+            "grammar": "preposition + dative"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Steigen Sie an der Station Rathaus aus.",
+        "en": "Get off at the Rathaus station.",
+        "bn": "রাটহাউস স্টেশনে নামুন।",
+        "breakdown": [
+          {
+            "word": "Steigen",
+            "en": "get (on/off/change)",
+            "grammar": "separable verb (ein-/aus-/umsteigen), Sie form"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal)",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "an",
+            "en": "at",
+            "grammar": "two-way preposition, here + dative (location)"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative, or feminine dative)"
+          },
+          {
+            "word": "Station",
+            "article": "die",
+            "en": "station",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Rathaus",
+            "article": "das",
+            "en": "town hall",
+            "grammar": "neuter noun; also a U-Bahn station name in Vienna"
+          },
+          {
+            "word": "aus",
+            "en": "from (origin)",
+            "grammar": "preposition + dative"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Danke! Wo kaufe ich einen Fahrschein?",
+        "en": "Thanks! Where do I buy a ticket?",
+        "bn": "ধন্যবাদ! টিকিট কোথায় কিনব?",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thanks",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Wo",
+            "en": "where",
+            "grammar": "question word"
+          },
+          {
+            "word": "kaufe",
+            "en": "buy",
+            "grammar": "verb kaufen, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "einen",
+            "en": "a",
+            "grammar": "indefinite article, masculine accusative"
+          },
+          {
+            "word": "Fahrschein",
+            "article": "der",
+            "en": "ticket",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Am Automaten in der Station.",
+        "en": "At the ticket machine in the station.",
+        "bn": "স্টেশনের টিকিট মেশিনে।",
+        "breakdown": [
+          {
+            "word": "Am",
+            "en": "at the; on (a day)",
+            "grammar": "an + dem (dative)"
+          },
+          {
+            "word": "Automaten",
+            "article": "der",
+            "en": "ticket machine",
+            "grammar": "masculine noun (der Automat), dative form"
+          },
+          {
+            "word": "in",
+            "en": "in; to",
+            "grammar": "two-way preposition"
+          },
+          {
+            "word": "der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative, or feminine dative)"
+          },
+          {
+            "word": "Station",
+            "article": "die",
+            "en": "station",
+            "grammar": "feminine noun"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Trennbare Verben: einsteigen, aussteigen, umsteigen",
+        "en": "In a normal sentence the prefix (ein-, aus-, um-) goes to the end.",
+        "example": "Ich steige am Karlsplatz um. Wo steige ich aus?",
+        "bnExplanation": "এই ক্রিয়াগুলোর উপসর্গ (ein-, aus-, um-) বাক্যের শেষে চলে যায়: „Ich steige am Karlsplatz um.“"
+      },
+      {
+        "point": "Imperativ mit trennbaren Verben",
+        "en": "In the Sie-imperative the prefix also goes to the end.",
+        "example": "Steigen Sie hier aus!",
+        "bnExplanation": "Sie দিয়ে নির্দেশ দিলেও উপসর্গটা শেষে যায়: „Steigen Sie hier aus!“ = এখানে নামুন!"
+      },
+      {
+        "point": "„die Bim“ = die Straßenbahn (Wien)",
+        "en": "In Vienna people often call the tram „die Bim“; the standard word is „die Straßenbahn“.",
+        "example": "Ich fahre mit der Bim zur Arbeit.",
+        "bnExplanation": "ভিয়েনায় ট্রামকে কথায় প্রায়ই „die Bim“ বলে; মান্য শব্দ „die Straßenbahn“।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 17,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "In Vienna a friend says: „Ich nehme die Bim.“ What is „die Bim“?",
+          "options": [
+            "the tram (Straßenbahn)",
+            "the bus",
+            "the underground"
+          ],
+          "answer": 0,
+          "explanation": "„Bim“ is the Viennese everyday word for the tram."
+        },
+        {
+          "question": "You change lines at Karlsplatz. Which sentence is correct?",
+          "options": [
+            "Ich steige am Karlsplatz um.",
+            "Ich umsteige am Karlsplatz.",
+            "Ich steigen am Karlsplatz um."
+          ],
+          "answer": 0,
+          "explanation": "umsteigen is separable: „Ich steige … um.“"
+        },
+        {
+          "question": "How do you ask where to get off?",
+          "options": [
+            "Wo steige ich aus?",
+            "Wo steige ich ein?",
+            "Wo aussteige ich?"
+          ],
+          "answer": 0,
+          "explanation": "aussteigen = get off; the prefix „aus“ goes to the end."
+        },
+        {
+          "question": "What is „die Haltestelle“?",
+          "options": [
+            "a bus or tram stop",
+            "a ticket",
+            "a line"
+          ],
+          "answer": 0,
+          "explanation": "„die Haltestelle“ is the stop where the bus or tram halts."
+        },
+        {
+          "question": "The driver tells you politely to get off here. What does he say?",
+          "options": [
+            "Steigen Sie hier aus!",
+            "Aussteigen Sie hier!",
+            "Sie steigen hier aus?"
+          ],
+          "answer": 0,
+          "explanation": "Sie-imperative with a separable verb: „Steigen Sie hier aus!“"
+        },
+        {
+          "question": "Which word is a ticket for public transport?",
+          "options": [
+            "der Fahrschein",
+            "die Linie",
+            "die Station"
+          ],
+          "answer": 0,
+          "explanation": "„der Fahrschein“ is the ticket."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Bim",
+          "article": "die"
+        },
+        {
+          "noun": "Haltestelle",
+          "article": "die"
+        },
+        {
+          "noun": "Fahrschein",
+          "article": "der"
+        },
+        {
+          "noun": "Linie",
+          "article": "die"
+        },
+        {
+          "noun": "Bahnhof",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "steige",
+            "am",
+            "Karlsplatz",
+            "um"
+          ],
+          "answer": "Ich steige am Karlsplatz um."
+        },
+        {
+          "words": [
+            "Wo",
+            "steige",
+            "ich",
+            "aus"
+          ],
+          "answer": "Wo steige ich aus?"
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: Where do I change?",
+          "promptBn": "অনুবাদ করুন: আমি কোথায় গাড়ি বদলাব?",
+          "answer": "Wo steige ich um?",
+          "acceptable": []
+        },
+        {
+          "prompt": "Fill in the blank (get off): Ich steige hier ___.",
+          "promptBn": "শূন্যস্থান পূরণ করুন (নামা): Ich steige hier ___.",
+          "answer": "aus",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate, using the Viennese word: I’m going by tram.",
+          "promptBn": "ভিয়েনার শব্দ দিয়ে অনুবাদ করুন: আমি ট্রামে করে যাচ্ছি।",
+          "answer": "Ich fahre mit der Bim.",
+          "acceptable": [
+            "Ich fahre mit der Straßenbahn."
+          ]
+        },
+        {
+          "prompt": "Write the noun with its article: stop (bus or tram)",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: স্টপ (বাস বা ট্রামের)",
+          "answer": "die Haltestelle",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Fährt diese Bim zum Rathaus?",
+        "Ich steige am Karlsplatz um."
+      ]
     },
     "review": false
   },
@@ -7991,17 +10408,610 @@
       "Weather and seasons",
       "Small talk"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Wetter",
+        "article": "das",
+        "plural": "— (usually no plural)",
+        "en": "weather",
+        "bnNote": "আবহাওয়া",
+        "austrianNote": null
+      },
+      {
+        "de": "Regen",
+        "article": "der",
+        "plural": "— (usually no plural)",
+        "en": "rain",
+        "bnNote": "বৃষ্টি",
+        "austrianNote": null
+      },
+      {
+        "de": "Schnee",
+        "article": "der",
+        "plural": "— (usually no plural)",
+        "en": "snow",
+        "bnNote": "বরফ; তুষার",
+        "austrianNote": null
+      },
+      {
+        "de": "Sonne",
+        "article": "die",
+        "plural": "— (usually no plural)",
+        "en": "sun",
+        "bnNote": "সূর্য; রোদ",
+        "austrianNote": null
+      },
+      {
+        "de": "Alpen",
+        "article": "die",
+        "plural": "— (plural noun only)",
+        "en": "the Alps (a plural noun)",
+        "bnNote": "আল্পস পর্বতমালা (বহুবচন শব্দ)",
+        "austrianNote": null
+      },
+      {
+        "de": "Frühling",
+        "article": "der",
+        "plural": "die Frühlinge",
+        "en": "spring",
+        "bnNote": "বসন্তকাল",
+        "austrianNote": null
+      },
+      {
+        "de": "Sommer",
+        "article": "der",
+        "plural": "die Sommer",
+        "en": "summer",
+        "bnNote": "গ্রীষ্মকাল",
+        "austrianNote": null
+      },
+      {
+        "de": "Herbst",
+        "article": "der",
+        "plural": "die Herbste",
+        "en": "autumn",
+        "bnNote": "শরৎকাল; হেমন্ত",
+        "austrianNote": null
+      },
+      {
+        "de": "Winter",
+        "article": "der",
+        "plural": "die Winter",
+        "en": "winter",
+        "bnNote": "শীতকাল",
+        "austrianNote": null
+      },
+      {
+        "de": "kalt",
+        "article": null,
+        "plural": null,
+        "en": "cold",
+        "bnNote": "ঠান্ডা",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Wie ist das Wetter?",
+        "en": "What’s the weather like?",
+        "bn": "আবহাওয়া কেমন?"
+      },
+      {
+        "de": "Es regnet.",
+        "en": "It’s raining.",
+        "bn": "বৃষ্টি হচ্ছে।"
+      },
+      {
+        "de": "Heute ist es aber kalt!",
+        "en": "It’s really cold today!",
+        "bn": "আজ তো বেশ ঠান্ডা!"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Grüß Gott! Heute ist es aber kalt!",
+        "en": "Hello! It’s really cold today!",
+        "bn": "নমস্কার! আজ তো বেশ ঠান্ডা!",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "greeting expression"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "masculine noun; used in this greeting"
+          },
+          {
+            "word": "Heute",
+            "en": "today",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "es",
+            "en": "it",
+            "grammar": "impersonal pronoun (weather, time)"
+          },
+          {
+            "word": "aber",
+            "en": "but; (particle) really",
+            "grammar": "conjunction or emphasis particle"
+          },
+          {
+            "word": "kalt",
+            "en": "cold",
+            "grammar": "adjective"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, und es regnet schon wieder.",
+        "en": "Yes, and it’s raining again.",
+        "bn": "হ্যাঁ, আর আবারও বৃষ্টি হচ্ছে।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "affirmative response"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "es",
+            "en": "it",
+            "grammar": "impersonal pronoun (weather, time)"
+          },
+          {
+            "word": "regnet",
+            "en": "rains; is raining",
+            "grammar": "verb regnen, es form (weather)"
+          },
+          {
+            "word": "schon",
+            "en": "already",
+            "grammar": "adverb"
+          },
+          {
+            "word": "wieder",
+            "en": "again",
+            "grammar": "adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "In Salzburg regnet es oft, oder?",
+        "en": "It often rains in Salzburg, doesn’t it?",
+        "bn": "সালৎসবুর্গে প্রায়ই বৃষ্টি হয়, তাই না?",
+        "breakdown": [
+          {
+            "word": "In",
+            "en": "in; to",
+            "grammar": "two-way preposition"
+          },
+          {
+            "word": "Salzburg",
+            "en": "Salzburg",
+            "grammar": "city name, no article"
+          },
+          {
+            "word": "regnet",
+            "en": "rains; is raining",
+            "grammar": "verb regnen, es form (weather)"
+          },
+          {
+            "word": "es",
+            "en": "it",
+            "grammar": "impersonal pronoun (weather, time)"
+          },
+          {
+            "word": "oft",
+            "en": "often",
+            "grammar": "adverb"
+          },
+          {
+            "word": "oder",
+            "en": "or; …, right?",
+            "grammar": "conjunction; at the end: tag question"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, leider. Aber morgen scheint die Sonne.",
+        "en": "Yes, unfortunately. But tomorrow the sun will shine.",
+        "bn": "হ্যাঁ, দুঃখজনকভাবে। তবে কাল রোদ উঠবে।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "affirmative response"
+          },
+          {
+            "word": "leider",
+            "en": "unfortunately",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Aber",
+            "en": "but; (particle) really",
+            "grammar": "conjunction or emphasis particle"
+          },
+          {
+            "word": "morgen",
+            "en": "tomorrow",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "scheint",
+            "en": "shines",
+            "grammar": "verb scheinen, er/sie/es form"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "Sonne",
+            "article": "die",
+            "en": "sun",
+            "grammar": "feminine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Fahren Sie im Winter in die Alpen?",
+        "en": "Do you go to the Alps in winter?",
+        "bn": "আপনি কি শীতকালে আল্পসে যান?",
+        "breakdown": [
+          {
+            "word": "Fahren",
+            "en": "go; travel (by vehicle)",
+            "grammar": "verb fahren; Sie/wir form or infinitive"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal)",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "im",
+            "en": "in the",
+            "grammar": "in + dem (dative)"
+          },
+          {
+            "word": "Winter",
+            "article": "der",
+            "en": "winter",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "in",
+            "en": "in; to",
+            "grammar": "two-way preposition"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "Alpen",
+            "article": "die",
+            "en": "the Alps",
+            "grammar": "plural noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, im Winter liegt dort viel Schnee. Ich fahre gern Ski.",
+        "en": "Yes, in winter there’s a lot of snow there. I like skiing.",
+        "bn": "হ্যাঁ, শীতে সেখানে অনেক বরফ থাকে। আমি স্কি করতে ভালোবাসি।",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "affirmative response"
+          },
+          {
+            "word": "im",
+            "en": "in the",
+            "grammar": "in + dem (dative)"
+          },
+          {
+            "word": "Winter",
+            "article": "der",
+            "en": "winter",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "liegt",
+            "en": "lies; there is",
+            "grammar": "verb liegen, er/sie/es form"
+          },
+          {
+            "word": "dort",
+            "en": "there",
+            "grammar": "adverb of place"
+          },
+          {
+            "word": "viel",
+            "en": "a lot of; much",
+            "grammar": "quantity word"
+          },
+          {
+            "word": "Schnee",
+            "article": "der",
+            "en": "snow",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "fahre",
+            "en": "go; travel (by vehicle)",
+            "grammar": "verb fahren, ich form"
+          },
+          {
+            "word": "gern",
+            "en": "gladly; with pleasure",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Ski",
+            "article": "der",
+            "en": "ski",
+            "grammar": "noun; „Ski fahren“ = to ski"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ich mag den Sommer lieber.",
+        "en": "I prefer the summer.",
+        "bn": "আমার গ্রীষ্মকালই বেশি ভালো লাগে।",
+        "breakdown": [
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "mag",
+            "en": "like",
+            "grammar": "verb mögen, ich form"
+          },
+          {
+            "word": "den",
+            "en": "the",
+            "grammar": "definite article (masculine accusative, or dative plural)"
+          },
+          {
+            "word": "Sommer",
+            "article": "der",
+            "en": "summer",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "lieber",
+            "en": "rather; more (preferably)",
+            "grammar": "comparative of gern"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ich auch! Schönen Tag noch!",
+        "en": "Me too! Have a nice day!",
+        "bn": "আমারও! দিনটা ভালো কাটুক!",
+        "breakdown": [
+          {
+            "word": "Ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "auch",
+            "en": "too; also",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Schönen",
+            "en": "nice",
+            "grammar": "adjective (schön), accusative masculine"
+          },
+          {
+            "word": "Tag",
+            "article": "der",
+            "en": "day",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "noch",
+            "en": "still; yet",
+            "grammar": "adverb"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "„es“ beim Wetter",
+        "en": "Weather verbs use „es“ as the subject.",
+        "example": "Es regnet. Es schneit. Es ist kalt.",
+        "bnExplanation": "আবহাওয়ার কথা বলতে কর্তা হিসেবে „es“ ব্যবহার হয়: „Es regnet“ = বৃষ্টি হচ্ছে।"
+      },
+      {
+        "point": "Jahreszeiten mit „im“",
+        "en": "Use „im“ (in + dem) with the seasons.",
+        "example": "Im Winter liegt in den Alpen viel Schnee.",
+        "bnExplanation": "ঋতুর আগে „im“ বসে: im Frühling, im Sommer, im Herbst, im Winter।"
+      },
+      {
+        "point": "Smalltalk: „Heute ist es aber kalt!“",
+        "en": "The weather is a common, safe small-talk topic; „aber“ here adds emphasis (“really”).",
+        "example": "Heute ist es aber warm!",
+        "bnExplanation": "আবহাওয়া নিয়ে কথা বলা সহজ ও নিরাপদ আলাপ। এখানে „aber“ মানে „সত্যিই/বেশ“।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 18,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "Look out of the window: it’s raining. What do you say?",
+          "options": [
+            "Es regnet.",
+            "Er regnet.",
+            "Das Regen."
+          ],
+          "answer": 0,
+          "explanation": "Weather verbs use „es“: „Es regnet.“"
+        },
+        {
+          "question": "How do you say “in winter”?",
+          "options": [
+            "im Winter",
+            "in Winter",
+            "am Winter"
+          ],
+          "answer": 0,
+          "explanation": "Seasons take „im“: im Winter, im Sommer."
+        },
+        {
+          "question": "You want to ask about the weather. Which question is correct?",
+          "options": [
+            "Wie ist das Wetter?",
+            "Was ist das Wetter?",
+            "Wo ist das Wetter?"
+          ],
+          "answer": 0,
+          "explanation": "German asks „Wie ist das Wetter?“ (literally “How is the weather?”)."
+        },
+        {
+          "question": "Which article goes with „Schnee“?",
+          "options": [
+            "der Schnee",
+            "die Schnee",
+            "das Schnee"
+          ],
+          "answer": 0,
+          "explanation": "„der Schnee“ is masculine."
+        },
+        {
+          "question": "It’s a cold morning at the bus stop. A friendly small-talk line is:",
+          "options": [
+            "Heute ist es aber kalt!",
+            "Ich bin Winter.",
+            "Es kalt ist heute."
+          ],
+          "answer": 0,
+          "explanation": "„Heute ist es aber kalt!“ — verb in second position, „aber“ for emphasis."
+        },
+        {
+          "question": "What is „der Herbst“?",
+          "options": [
+            "autumn",
+            "spring",
+            "summer"
+          ],
+          "answer": 0,
+          "explanation": "„der Herbst“ is autumn; spring is „der Frühling“."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Wetter",
+          "article": "das"
+        },
+        {
+          "noun": "Regen",
+          "article": "der"
+        },
+        {
+          "noun": "Sonne",
+          "article": "die"
+        },
+        {
+          "noun": "Sommer",
+          "article": "der"
+        },
+        {
+          "noun": "Herbst",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Heute",
+            "ist",
+            "es",
+            "kalt"
+          ],
+          "answer": "Heute ist es kalt."
+        },
+        {
+          "words": [
+            "Im",
+            "Winter",
+            "liegt",
+            "in",
+            "den",
+            "Alpen",
+            "viel",
+            "Schnee"
+          ],
+          "answer": "Im Winter liegt in den Alpen viel Schnee."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: It’s raining.",
+          "promptBn": "অনুবাদ করুন: বৃষ্টি হচ্ছে।",
+          "answer": "Es regnet.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Fill in the blank: ___ Sommer ist es warm.",
+          "promptBn": "শূন্যস্থান পূরণ করুন: ___ Sommer ist es warm.",
+          "answer": "Im",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: The sun is shining.",
+          "promptBn": "অনুবাদ করুন: রোদ উঠেছে।",
+          "answer": "Die Sonne scheint.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Write the noun with its article: snow",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: বরফ",
+          "answer": "der Schnee",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Heute ist es aber kalt!",
+        "Im Winter liegt in den Alpen viel Schnee."
+      ]
     },
     "review": false
   },
@@ -8014,17 +11024,657 @@
       "Free-time activities and plans",
       "Intention and necessity"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Freizeit",
+        "article": "die",
+        "plural": "— (usually no plural)",
+        "en": "free time; leisure",
+        "bnNote": "অবসর সময়",
+        "austrianNote": null
+      },
+      {
+        "de": "spazieren gehen",
+        "article": null,
+        "plural": null,
+        "en": "to go for a walk",
+        "bnNote": "হাঁটতে যাওয়া",
+        "austrianNote": null
+      },
+      {
+        "de": "wandern",
+        "article": null,
+        "plural": null,
+        "en": "to hike",
+        "bnNote": "পাহাড়ে বা প্রকৃতিতে হাঁটা; হাইকিং করা",
+        "austrianNote": null
+      },
+      {
+        "de": "Kino",
+        "article": "das",
+        "plural": "die Kinos",
+        "en": "cinema",
+        "bnNote": "সিনেমা হল",
+        "austrianNote": null
+      },
+      {
+        "de": "Film",
+        "article": "der",
+        "plural": "die Filme",
+        "en": "film; movie",
+        "bnNote": "চলচ্চিত্র; সিনেমা",
+        "austrianNote": null
+      },
+      {
+        "de": "Wochenende",
+        "article": "das",
+        "plural": "die Wochenenden",
+        "en": "weekend",
+        "bnNote": "সপ্তাহান্ত; ছুটির দিন",
+        "austrianNote": null
+      },
+      {
+        "de": "Verabredung",
+        "article": "die",
+        "plural": "die Verabredungen",
+        "en": "appointment to meet; date (with a friend)",
+        "bnNote": "দেখা করার পরিকল্পনা",
+        "austrianNote": null
+      },
+      {
+        "de": "Ausflug",
+        "article": "der",
+        "plural": "die Ausflüge",
+        "en": "day trip; outing",
+        "bnNote": "ছোট ভ্রমণ; বেড়াতে যাওয়া",
+        "austrianNote": null
+      },
+      {
+        "de": "wollen",
+        "article": null,
+        "plural": null,
+        "en": "to want (to) — modal verb",
+        "bnNote": "চাওয়া (কিছু করতে) — modal verb",
+        "austrianNote": null
+      },
+      {
+        "de": "müssen",
+        "article": null,
+        "plural": null,
+        "en": "to have to; must — modal verb",
+        "bnNote": "করতেই হবে — modal verb",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Willst du am Samstag ins Kino gehen?",
+        "en": "Do you want to go to the cinema on Saturday?",
+        "bn": "তুমি কি শনিবার সিনেমা দেখতে যেতে চাও?"
+      },
+      {
+        "de": "Ich muss leider arbeiten.",
+        "en": "Unfortunately I have to work.",
+        "bn": "দুঃখিত, আমাকে কাজ করতে হবে।"
+      },
+      {
+        "de": "Treffen wir uns um sieben?",
+        "en": "Shall we meet at seven?",
+        "bn": "আমরা কি সাতটায় দেখা করব?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Servus, Lena! Was machst du am Wochenende?",
+        "en": "Hi, Lena! What are you doing at the weekend?",
+        "bn": "হাই, লেনা! সপ্তাহান্তে কী করছ?",
+        "breakdown": [
+          {
+            "word": "Servus",
+            "en": "hi; bye",
+            "grammar": "informal greeting or farewell"
+          },
+          {
+            "word": "Lena",
+            "en": "Lena",
+            "grammar": "first name"
+          },
+          {
+            "word": "Was",
+            "en": "what",
+            "grammar": "question word"
+          },
+          {
+            "word": "machst",
+            "en": "do",
+            "grammar": "verb machen, du form"
+          },
+          {
+            "word": "du",
+            "en": "you (informal)",
+            "grammar": "personal pronoun, informal"
+          },
+          {
+            "word": "am",
+            "en": "at the; on (a day)",
+            "grammar": "an + dem (dative)"
+          },
+          {
+            "word": "Wochenende",
+            "article": "das",
+            "en": "weekend",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Am Samstag muss ich arbeiten. Aber am Sonntag habe ich frei.",
+        "en": "On Saturday I have to work. But on Sunday I’m free.",
+        "bn": "শনিবার আমাকে কাজ করতে হবে। কিন্তু রবিবার আমার ছুটি।",
+        "breakdown": [
+          {
+            "word": "Am",
+            "en": "at the; on (a day)",
+            "grammar": "an + dem (dative)"
+          },
+          {
+            "word": "Samstag",
+            "article": "der",
+            "en": "Saturday",
+            "grammar": "masculine noun; „am Samstag“"
+          },
+          {
+            "word": "muss",
+            "en": "have to; must",
+            "grammar": "modal verb müssen, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "arbeiten",
+            "en": "work",
+            "grammar": "verb arbeiten, infinitive (end of sentence after a modal)"
+          },
+          {
+            "word": "Aber",
+            "en": "but; (particle) really",
+            "grammar": "conjunction or emphasis particle"
+          },
+          {
+            "word": "am",
+            "en": "at the; on (a day)",
+            "grammar": "an + dem (dative)"
+          },
+          {
+            "word": "Sonntag",
+            "article": "der",
+            "en": "Sunday",
+            "grammar": "masculine noun; „am Sonntag“"
+          },
+          {
+            "word": "habe",
+            "en": "have",
+            "grammar": "verb haben, ich form"
+          },
+          {
+            "word": "frei",
+            "en": "free; off (work)",
+            "grammar": "adjective"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Willst du am Sonntag wandern gehen?",
+        "en": "Do you want to go hiking on Sunday?",
+        "bn": "রবিবার হাইকিংয়ে যেতে চাও?",
+        "breakdown": [
+          {
+            "word": "Willst",
+            "en": "want",
+            "grammar": "modal verb wollen, du form"
+          },
+          {
+            "word": "du",
+            "en": "you (informal)",
+            "grammar": "personal pronoun, informal"
+          },
+          {
+            "word": "am",
+            "en": "at the; on (a day)",
+            "grammar": "an + dem (dative)"
+          },
+          {
+            "word": "Sonntag",
+            "article": "der",
+            "en": "Sunday",
+            "grammar": "masculine noun; „am Sonntag“"
+          },
+          {
+            "word": "wandern",
+            "en": "hike",
+            "grammar": "verb wandern, infinitive"
+          },
+          {
+            "word": "gehen",
+            "en": "go",
+            "grammar": "verb gehen; Sie/wir form or infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, gern! Wohin wollen wir fahren?",
+        "en": "Yes, gladly! Where shall we go?",
+        "bn": "হ্যাঁ, অবশ্যই! আমরা কোথায় যাব?",
+        "breakdown": [
+          {
+            "word": "Ja",
+            "en": "yes",
+            "grammar": "affirmative response"
+          },
+          {
+            "word": "gern",
+            "en": "gladly; with pleasure",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Wohin",
+            "en": "where to",
+            "grammar": "question word (direction)"
+          },
+          {
+            "word": "wollen",
+            "en": "want",
+            "grammar": "modal verb wollen, wir/Sie form"
+          },
+          {
+            "word": "wir",
+            "en": "we",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "fahren",
+            "en": "go; travel (by vehicle)",
+            "grammar": "verb fahren; Sie/wir form or infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Auf den Pöstlingberg. Das ist nicht weit.",
+        "en": "Up the Pöstlingberg. It’s not far.",
+        "bn": "পোস্টলিংবার্গ পাহাড়ে। জায়গাটা দূরে নয়।",
+        "breakdown": [
+          {
+            "word": "Auf",
+            "en": "up onto; on",
+            "grammar": "two-way preposition, here + accusative (direction)"
+          },
+          {
+            "word": "den",
+            "en": "the",
+            "grammar": "definite article (masculine accusative, or dative plural)"
+          },
+          {
+            "word": "Pöstlingberg",
+            "article": "der",
+            "en": "Pöstlingberg (a hill in Linz)",
+            "grammar": "place name, masculine"
+          },
+          {
+            "word": "Das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or pronoun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "nicht",
+            "en": "not",
+            "grammar": "negation"
+          },
+          {
+            "word": "weit",
+            "en": "far",
+            "grammar": "adjective/adverb"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Super! Und am Abend gehen wir ins Kino?",
+        "en": "Great! And in the evening we go to the cinema?",
+        "bn": "দারুণ! আর সন্ধ্যায় আমরা সিনেমায় যাব?",
+        "breakdown": [
+          {
+            "word": "Super",
+            "en": "great",
+            "grammar": "colloquial adjective"
+          },
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "am",
+            "en": "at the; on (a day)",
+            "grammar": "an + dem (dative)"
+          },
+          {
+            "word": "Abend",
+            "article": "der",
+            "en": "evening",
+            "grammar": "masculine noun; „am Abend“"
+          },
+          {
+            "word": "gehen",
+            "en": "go",
+            "grammar": "verb gehen; Sie/wir form or infinitive"
+          },
+          {
+            "word": "wir",
+            "en": "we",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "ins",
+            "en": "into the; to the",
+            "grammar": "in + das (accusative, direction)"
+          },
+          {
+            "word": "Kino",
+            "article": "das",
+            "en": "cinema",
+            "grammar": "neuter noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Gute Idee. Wir müssen aber die Karten online kaufen.",
+        "en": "Good idea. But we have to buy the tickets online.",
+        "bn": "ভালো বুদ্ধি। তবে টিকিট অনলাইনে কিনতে হবে।",
+        "breakdown": [
+          {
+            "word": "Gute",
+            "en": "good",
+            "grammar": "adjective (gut), feminine"
+          },
+          {
+            "word": "Idee",
+            "article": "die",
+            "en": "idea",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Wir",
+            "en": "we",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "müssen",
+            "en": "have to; must",
+            "grammar": "modal verb müssen, wir/Sie form"
+          },
+          {
+            "word": "aber",
+            "en": "but; (particle) really",
+            "grammar": "conjunction or emphasis particle"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "Karten",
+            "article": "die",
+            "en": "tickets",
+            "grammar": "plural of die Karte"
+          },
+          {
+            "word": "online",
+            "en": "online",
+            "grammar": "adverb (loanword)"
+          },
+          {
+            "word": "kaufen",
+            "en": "buy",
+            "grammar": "verb kaufen, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Kein Problem. Treffen wir uns um neun Uhr?",
+        "en": "No problem. Shall we meet at nine o’clock?",
+        "bn": "কোনো সমস্যা নেই। আমরা কি নয়টায় দেখা করব?",
+        "breakdown": [
+          {
+            "word": "Kein",
+            "en": "no (not a)",
+            "grammar": "negative article"
+          },
+          {
+            "word": "Problem",
+            "article": "das",
+            "en": "problem",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "Treffen",
+            "en": "meet",
+            "grammar": "verb sich treffen, wir form"
+          },
+          {
+            "word": "wir",
+            "en": "we",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "uns",
+            "en": "each other; us",
+            "grammar": "reflexive pronoun (sich treffen)"
+          },
+          {
+            "word": "um",
+            "en": "at (time)",
+            "grammar": "preposition with clock times"
+          },
+          {
+            "word": "neun",
+            "en": "nine",
+            "grammar": "number"
+          },
+          {
+            "word": "Uhr",
+            "article": "die",
+            "en": "o’clock",
+            "grammar": "feminine noun; with times"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "wollen: ich will, du willst, er/sie will, wir wollen, ihr wollt, sie/Sie wollen",
+        "en": "„wollen“ means “to want”. The second verb goes to the end as an infinitive. Careful: „ich will“ means “I want”, not “I will”.",
+        "example": "Ich will am Sonntag wandern.",
+        "bnExplanation": "„wollen“ মানে চাওয়া। দ্বিতীয় ক্রিয়াটি মূল রূপে বাক্যের শেষে যায়। সাবধান: „ich will“ মানে „আমি চাই“, ইংরেজির „I will“ নয়।"
+      },
+      {
+        "point": "müssen: ich muss, du musst, er/sie muss, wir müssen, ihr müsst, sie/Sie müssen",
+        "en": "„müssen“ means “to have to”. Again the infinitive goes to the end.",
+        "example": "Am Samstag muss ich arbeiten.",
+        "bnExplanation": "„müssen“ মানে „করতেই হবে“। এখানেও মূল ক্রিয়া শেষে বসে।"
+      },
+      {
+        "point": "Tage mit „am“",
+        "en": "Use „am“ with days and parts of the day; „am Wochenende“ = at the weekend.",
+        "example": "Was machst du am Wochenende?",
+        "bnExplanation": "দিনের নামের আগে „am“ বসে: am Samstag, am Sonntag, am Wochenende।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 19,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "Complete: Ich ___ heute arbeiten. (have to)",
+          "options": [
+            "muss",
+            "musst",
+            "müssen"
+          ],
+          "answer": 0,
+          "explanation": "ich-form of müssen: „ich muss“."
+        },
+        {
+          "question": "What does „Willst du ins Kino gehen?“ mean?",
+          "options": [
+            "Do you want to go to the cinema?",
+            "Will you go to the cinema tomorrow?",
+            "Did you go to the cinema?"
+          ],
+          "answer": 0,
+          "explanation": "„wollen“ means “to want”, not the English future “will”."
+        },
+        {
+          "question": "Which word order is correct?",
+          "options": [
+            "Am Sonntag will ich wandern.",
+            "Am Sonntag ich will wandern.",
+            "Am Sonntag will wandern ich."
+          ],
+          "answer": 0,
+          "explanation": "Modal verb in second position, infinitive at the end."
+        },
+        {
+          "question": "Which is the du-form of wollen?",
+          "options": [
+            "willst",
+            "wollst",
+            "will"
+          ],
+          "answer": 0,
+          "explanation": "„du willst“."
+        },
+        {
+          "question": "A friend invites you, but you have to work. What do you say?",
+          "options": [
+            "Leider kann ich nicht. Ich muss arbeiten.",
+            "Ja, ich muss gern.",
+            "Ich will arbeiten nicht."
+          ],
+          "answer": 0,
+          "explanation": "„Leider kann ich nicht. Ich muss arbeiten.“ is a polite refusal."
+        },
+        {
+          "question": "Which article goes with „Wochenende“?",
+          "options": [
+            "das Wochenende",
+            "der Wochenende",
+            "die Wochenende"
+          ],
+          "answer": 0,
+          "explanation": "„das Wochenende“ is neuter."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Kino",
+          "article": "das"
+        },
+        {
+          "noun": "Film",
+          "article": "der"
+        },
+        {
+          "noun": "Wochenende",
+          "article": "das"
+        },
+        {
+          "noun": "Verabredung",
+          "article": "die"
+        },
+        {
+          "noun": "Ausflug",
+          "article": "der"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Ich",
+            "will",
+            "am",
+            "Sonntag",
+            "wandern"
+          ],
+          "answer": "Ich will am Sonntag wandern."
+        },
+        {
+          "words": [
+            "Am",
+            "Samstag",
+            "muss",
+            "ich",
+            "arbeiten"
+          ],
+          "answer": "Am Samstag muss ich arbeiten."
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: I want to go hiking.",
+          "promptBn": "অনুবাদ করুন: আমি হাইকিংয়ে যেতে চাই।",
+          "answer": "Ich will wandern gehen.",
+          "acceptable": [
+            "Ich will wandern."
+          ]
+        },
+        {
+          "prompt": "Translate: I have to work today.",
+          "promptBn": "অনুবাদ করুন: আজ আমাকে কাজ করতে হবে।",
+          "answer": "Ich muss heute arbeiten.",
+          "acceptable": [
+            "Heute muss ich arbeiten."
+          ]
+        },
+        {
+          "prompt": "Fill in the blank (want): ___ du ins Kino gehen?",
+          "promptBn": "শূন্যস্থান পূরণ করুন (চাওয়া): ___ du ins Kino gehen?",
+          "answer": "Willst",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: Shall we meet at seven?",
+          "promptBn": "অনুবাদ করুন: আমরা কি সাতটায় দেখা করব?",
+          "answer": "Treffen wir uns um sieben?",
+          "acceptable": [
+            "Treffen wir uns um sieben Uhr?"
+          ]
+        },
+        {
+          "prompt": "Write the noun with its article: cinema",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: সিনেমা হল",
+          "answer": "das Kino",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Willst du am Sonntag wandern gehen?",
+        "Am Samstag muss ich leider arbeiten."
+      ]
     },
     "review": false
   },
@@ -8037,17 +11687,661 @@
       "Review of Week 3",
       "Travel simulation"
     ],
-    "vocabulary": [],
-    "survivalChunks": [],
-    "dialogue": [],
-    "microGrammar": [],
+    "vocabulary": [
+      {
+        "de": "Bahnhof",
+        "article": "der",
+        "plural": "die Bahnhöfe",
+        "en": "railway station",
+        "bnNote": "রেলস্টেশন",
+        "austrianNote": null
+      },
+      {
+        "de": "Fahrkarte",
+        "article": "die",
+        "plural": "die Fahrkarten",
+        "en": "ticket (for travel)",
+        "bnNote": "টিকিট",
+        "austrianNote": null
+      },
+      {
+        "de": "Gleis",
+        "article": "das",
+        "plural": "die Gleise",
+        "en": "platform; track",
+        "bnNote": "প্ল্যাটফর্ম; রেললাইন",
+        "austrianNote": null
+      },
+      {
+        "de": "Haltestelle",
+        "article": "die",
+        "plural": "die Haltestellen",
+        "en": "stop (bus or tram)",
+        "bnNote": "স্টপ (বাস বা ট্রামের)",
+        "austrianNote": null
+      },
+      {
+        "de": "umsteigen",
+        "article": null,
+        "plural": null,
+        "en": "to change (lines, trains)",
+        "bnNote": "অন্য গাড়ি বা লাইনে বদল করা",
+        "austrianNote": null
+      },
+      {
+        "de": "geradeaus",
+        "article": null,
+        "plural": null,
+        "en": "straight ahead",
+        "bnNote": "সোজা সামনে",
+        "austrianNote": null
+      },
+      {
+        "de": "links",
+        "article": null,
+        "plural": null,
+        "en": "left; on the left",
+        "bnNote": "বাঁদিকে",
+        "austrianNote": null
+      },
+      {
+        "de": "Wetter",
+        "article": "das",
+        "plural": "— (usually no plural)",
+        "en": "weather",
+        "bnNote": "আবহাওয়া",
+        "austrianNote": null
+      },
+      {
+        "de": "Bus",
+        "article": "der",
+        "plural": "die Busse",
+        "en": "bus",
+        "bnNote": "বাস",
+        "austrianNote": null
+      },
+      {
+        "de": "Apotheke",
+        "article": "die",
+        "plural": "die Apotheken",
+        "en": "pharmacy",
+        "bnNote": "ফার্মেসি; ওষুধের দোকান",
+        "austrianNote": null
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Eine Hin- und Rückfahrt nach Graz, bitte.",
+        "en": "A return ticket to Graz, please.",
+        "bn": "গ্রাৎসের একটা যাওয়া-আসার টিকিট, দয়া করে।"
+      },
+      {
+        "de": "Muss ich umsteigen?",
+        "en": "Do I have to change?",
+        "bn": "আমাকে কি গাড়ি বদলাতে হবে?"
+      },
+      {
+        "de": "Wo ist die Haltestelle?",
+        "en": "Where is the stop?",
+        "bn": "স্টপটা কোথায়?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Grüß Gott! Eine Hin- und Rückfahrt nach Graz, bitte.",
+        "en": "Hello! A return ticket to Graz, please.",
+        "bn": "নমস্কার! গ্রাৎসের একটা যাওয়া-আসার টিকিট, দয়া করে।",
+        "breakdown": [
+          {
+            "word": "Grüß",
+            "en": "greet",
+            "grammar": "greeting expression"
+          },
+          {
+            "word": "Gott",
+            "article": "der",
+            "en": "God",
+            "grammar": "masculine noun; used in this greeting"
+          },
+          {
+            "word": "Eine",
+            "en": "a; one",
+            "grammar": "indefinite article, feminine"
+          },
+          {
+            "word": "Hin",
+            "en": "there (outward)",
+            "grammar": "part of „Hin- und Rückfahrt“"
+          },
+          {
+            "word": "und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "Rückfahrt",
+            "article": "die",
+            "en": "return journey",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "nach",
+            "en": "to (city/country)",
+            "grammar": "preposition + dative; cities and countries without article"
+          },
+          {
+            "word": "Graz",
+            "en": "Graz",
+            "grammar": "city name, no article"
+          },
+          {
+            "word": "bitte",
+            "en": "please; you are welcome",
+            "grammar": "politeness word"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Gern. Der Zug fährt um neun Uhr von Gleis sieben.",
+        "en": "Sure. The train leaves at nine o’clock from platform seven.",
+        "bn": "অবশ্যই। ট্রেন নয়টায় সাত নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।",
+        "breakdown": [
+          {
+            "word": "Gern",
+            "en": "gladly; with pleasure",
+            "grammar": "adverb"
+          },
+          {
+            "word": "Der",
+            "en": "the",
+            "grammar": "definite article (masculine nominative, or feminine dative)"
+          },
+          {
+            "word": "Zug",
+            "article": "der",
+            "en": "train",
+            "grammar": "masculine noun"
+          },
+          {
+            "word": "fährt",
+            "en": "goes; leaves (vehicle)",
+            "grammar": "verb fahren, er/sie/es form"
+          },
+          {
+            "word": "um",
+            "en": "at (time)",
+            "grammar": "preposition with clock times"
+          },
+          {
+            "word": "neun",
+            "en": "nine",
+            "grammar": "number"
+          },
+          {
+            "word": "Uhr",
+            "article": "die",
+            "en": "o’clock",
+            "grammar": "feminine noun; with times"
+          },
+          {
+            "word": "von",
+            "en": "from",
+            "grammar": "preposition + dative"
+          },
+          {
+            "word": "Gleis",
+            "article": "das",
+            "en": "platform; track",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "sieben",
+            "en": "seven",
+            "grammar": "number"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Danke. Und wie komme ich in Graz zum Hauptplatz?",
+        "en": "Thanks. And how do I get to the main square in Graz?",
+        "bn": "ধন্যবাদ। আর গ্রাৎসে প্রধান চত্বরে কীভাবে যাব?",
+        "breakdown": [
+          {
+            "word": "Danke",
+            "en": "thanks",
+            "grammar": "politeness word"
+          },
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "wie",
+            "en": "how",
+            "grammar": "question word"
+          },
+          {
+            "word": "komme",
+            "en": "come",
+            "grammar": "verb kommen, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "in",
+            "en": "in; to",
+            "grammar": "two-way preposition"
+          },
+          {
+            "word": "Graz",
+            "en": "Graz",
+            "grammar": "city name, no article"
+          },
+          {
+            "word": "zum",
+            "en": "to the",
+            "grammar": "zu + dem (dative, masculine/neuter)"
+          },
+          {
+            "word": "Hauptplatz",
+            "article": "der",
+            "en": "main square",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Nehmen Sie die Bim. Die Haltestelle ist gleich vor dem Bahnhof.",
+        "en": "Take the tram. The stop is right in front of the station.",
+        "bn": "ট্রামে যান। স্টপটা স্টেশনের ঠিক সামনে।",
+        "needsReview": true,
+        "reviewNote": "Check that a tram stop is directly in front of Graz Hauptbahnhof, and whether „Bim“ is also usual in Graz (it is mainly described as Viennese).",
+        "breakdown": [
+          {
+            "word": "Nehmen",
+            "en": "take",
+            "grammar": "verb nehmen; Sie form (here imperative)"
+          },
+          {
+            "word": "Sie",
+            "en": "you (formal)",
+            "grammar": "formal pronoun"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "Bim",
+            "article": "die",
+            "en": "tram (Viennese)",
+            "grammar": "feminine noun, colloquial"
+          },
+          {
+            "word": "Die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "Haltestelle",
+            "article": "die",
+            "en": "stop (bus or tram)",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "gleich",
+            "en": "right (next to); immediately",
+            "grammar": "adverb"
+          },
+          {
+            "word": "vor",
+            "en": "in front of",
+            "grammar": "two-way preposition, here + dative"
+          },
+          {
+            "word": "dem",
+            "en": "the",
+            "grammar": "definite article, dative (masculine/neuter)"
+          },
+          {
+            "word": "Bahnhof",
+            "article": "der",
+            "en": "railway station",
+            "grammar": "masculine noun; here dative after vor: vor dem Bahnhof"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Muss ich umsteigen?",
+        "en": "Do I have to change?",
+        "bn": "আমাকে কি গাড়ি বদলাতে হবে?",
+        "breakdown": [
+          {
+            "word": "Muss",
+            "en": "have to; must",
+            "grammar": "modal verb müssen, ich form"
+          },
+          {
+            "word": "ich",
+            "en": "I",
+            "grammar": "personal pronoun"
+          },
+          {
+            "word": "umsteigen",
+            "en": "change (lines, trains)",
+            "grammar": "separable verb, infinitive"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Nein, die Bim fährt direkt zum Hauptplatz.",
+        "en": "No, the tram goes directly to the main square.",
+        "bn": "না, ট্রামটা সরাসরি প্রধান চত্বরে যায়।",
+        "needsReview": true,
+        "reviewNote": "Check that trams from Graz Hauptbahnhof run directly to Hauptplatz without changing.",
+        "breakdown": [
+          {
+            "word": "Nein",
+            "en": "no",
+            "grammar": "negative response"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "Bim",
+            "article": "die",
+            "en": "tram (Viennese)",
+            "grammar": "feminine noun, colloquial"
+          },
+          {
+            "word": "fährt",
+            "en": "goes; leaves (vehicle)",
+            "grammar": "verb fahren, er/sie/es form"
+          },
+          {
+            "word": "direkt",
+            "en": "directly",
+            "grammar": "adverb"
+          },
+          {
+            "word": "zum",
+            "en": "to the",
+            "grammar": "zu + dem (dative, masculine/neuter)"
+          },
+          {
+            "word": "Hauptplatz",
+            "article": "der",
+            "en": "main square",
+            "grammar": "masculine noun"
+          }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Super! Und wie ist das Wetter in Graz?",
+        "en": "Great! And what’s the weather like in Graz?",
+        "bn": "দারুণ! আর গ্রাৎসে আবহাওয়া কেমন?",
+        "breakdown": [
+          {
+            "word": "Super",
+            "en": "great",
+            "grammar": "colloquial adjective"
+          },
+          {
+            "word": "Und",
+            "en": "and",
+            "grammar": "conjunction"
+          },
+          {
+            "word": "wie",
+            "en": "how",
+            "grammar": "question word"
+          },
+          {
+            "word": "ist",
+            "en": "is",
+            "grammar": "verb sein, er/sie/es form"
+          },
+          {
+            "word": "das",
+            "en": "the; that",
+            "grammar": "definite article (neuter) or pronoun"
+          },
+          {
+            "word": "Wetter",
+            "article": "das",
+            "en": "weather",
+            "grammar": "neuter noun"
+          },
+          {
+            "word": "in",
+            "en": "in; to",
+            "grammar": "two-way preposition"
+          },
+          {
+            "word": "Graz",
+            "en": "Graz",
+            "grammar": "city name, no article"
+          }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Morgen scheint die Sonne. Gute Reise!",
+        "en": "Tomorrow the sun will shine. Have a good trip!",
+        "bn": "কাল রোদ থাকবে। যাত্রা শুভ হোক!",
+        "breakdown": [
+          {
+            "word": "Morgen",
+            "en": "tomorrow",
+            "grammar": "adverb of time"
+          },
+          {
+            "word": "scheint",
+            "en": "shines",
+            "grammar": "verb scheinen, er/sie/es form"
+          },
+          {
+            "word": "die",
+            "en": "the",
+            "grammar": "definite article (feminine/plural, nominative or accusative)"
+          },
+          {
+            "word": "Sonne",
+            "article": "die",
+            "en": "sun",
+            "grammar": "feminine noun"
+          },
+          {
+            "word": "Gute",
+            "en": "good",
+            "grammar": "adjective (gut), feminine"
+          },
+          {
+            "word": "Reise",
+            "article": "die",
+            "en": "journey; trip",
+            "grammar": "feminine noun"
+          }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "Wiederholung: Dativ nach mit und zu",
+        "en": "Recap: mit and zu take the dative; zu + dem = zum, zu + der = zur.",
+        "example": "Ich fahre mit der Bim zum Hauptplatz.",
+        "bnExplanation": "মনে রাখুন: mit ও zu-এর পরে Dativ। zu + dem = zum, zu + der = zur।"
+      },
+      {
+        "point": "Wiederholung: trennbare Verben und Imperativ",
+        "en": "Recap: the prefix of separable verbs goes to the end, also in the Sie-imperative.",
+        "example": "Steigen Sie am Hauptplatz aus!",
+        "bnExplanation": "মনে রাখুন: বিভাজ্য ক্রিয়ার উপসর্গ শেষে যায়, Sie দিয়ে নির্দেশ দিলেও।"
+      },
+      {
+        "point": "Wiederholung: müssen in Fragen",
+        "en": "Recap: in a yes/no question the modal verb comes first and the infinitive goes to the end.",
+        "example": "Muss ich umsteigen?",
+        "bnExplanation": "হ্যাঁ/না প্রশ্নে modal verb প্রথমে বসে আর মূল ক্রিয়া শেষে।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 20,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "You are taking the tram. Which sentence is correct?",
+          "options": [
+            "Ich fahre mit der Bim.",
+            "Ich fahre mit die Bim.",
+            "Ich fahre mit den Bim."
+          ],
+          "answer": 0,
+          "explanation": "mit + dative: „die Bim“ becomes „der Bim“."
+        },
+        {
+          "question": "At the station in Vienna you want a ticket to Graz and back. What do you say?",
+          "options": [
+            "Eine Hin- und Rückfahrt nach Graz, bitte.",
+            "Eine Fahrt hin Graz, bitte.",
+            "Ein Gleis nach Graz, bitte."
+          ],
+          "answer": 0,
+          "explanation": "„Hin- und Rückfahrt“ = return trip; use „nach“ with cities."
+        },
+        {
+          "question": "What does „Gehen Sie geradeaus!“ mean?",
+          "options": [
+            "Go straight ahead!",
+            "Turn left!",
+            "Get off here!"
+          ],
+          "answer": 0,
+          "explanation": "„geradeaus“ = straight ahead."
+        },
+        {
+          "question": "What does „Muss ich umsteigen?“ mean?",
+          "options": [
+            "Do I have to change (lines or trains)?",
+            "Do I want to get off?",
+            "Can I get on?"
+          ],
+          "answer": 0,
+          "explanation": "müssen = have to; umsteigen = change."
+        },
+        {
+          "question": "It’s raining in Graz. What do you say?",
+          "options": [
+            "Es regnet.",
+            "Es Regen.",
+            "Das regnet es."
+          ],
+          "answer": 0,
+          "explanation": "Weather verbs use „es“: „Es regnet.“"
+        },
+        {
+          "question": "Complete: Ich gehe ___ Haltestelle. (die Haltestelle)",
+          "options": [
+            "zur",
+            "zum",
+            "zu die"
+          ],
+          "answer": 0,
+          "explanation": "zu + der = zur (feminine dative)."
+        }
+      ],
+      "articleMatch": [
+        {
+          "noun": "Bahnhof",
+          "article": "der"
+        },
+        {
+          "noun": "Fahrkarte",
+          "article": "die"
+        },
+        {
+          "noun": "Gleis",
+          "article": "das"
+        },
+        {
+          "noun": "Haltestelle",
+          "article": "die"
+        },
+        {
+          "noun": "Wetter",
+          "article": "das"
+        }
+      ],
+      "sentenceBuilder": [
+        {
+          "words": [
+            "Der",
+            "Zug",
+            "fährt",
+            "von",
+            "Gleis",
+            "sieben"
+          ],
+          "answer": "Der Zug fährt von Gleis sieben."
+        },
+        {
+          "words": [
+            "Muss",
+            "ich",
+            "umsteigen"
+          ],
+          "answer": "Muss ich umsteigen?"
+        }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: Where is the stop?",
+          "promptBn": "অনুবাদ করুন: স্টপটা কোথায়?",
+          "answer": "Wo ist die Haltestelle?",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: I’m going to the pharmacy by bus.",
+          "promptBn": "অনুবাদ করুন: আমি বাসে করে ফার্মেসিতে যাচ্ছি।",
+          "answer": "Ich fahre mit dem Bus zur Apotheke.",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: Do I have to change?",
+          "promptBn": "অনুবাদ করুন: আমাকে কি গাড়ি বদলাতে হবে?",
+          "answer": "Muss ich umsteigen?",
+          "acceptable": []
+        },
+        {
+          "prompt": "Fill in the blank (straight ahead): Gehen Sie ___!",
+          "promptBn": "শূন্যস্থান পূরণ করুন (সোজা): Gehen Sie ___!",
+          "answer": "geradeaus",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Eine Hin- und Rückfahrt nach Graz, bitte.",
+        "Muss ich umsteigen?"
+      ]
     },
     "review": true
   },
