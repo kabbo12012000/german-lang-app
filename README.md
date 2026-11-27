@@ -1,6 +1,6 @@
 # Everyday German for Austria (A1)
 
-A mobile-first, 30-day learning app project for practical German in Austria. The navigation shell and day view are implemented; Day 1 is a vocabulary and survival-chunk pilot, while later lesson content remains intentionally empty.
+A mobile-first, 30-day learning app project for practical German in Austria. Day 1 includes a vocabulary and survival-chunk pilot, a dialogue reader with playback, independent English and Bengali translations, word breakdowns, and micro-grammar. Later days' lesson content remains intentionally empty.
 
 ## Run locally
 
@@ -20,7 +20,7 @@ On a phone, open the deployed URL in the browser and use its menu's **Add to Hom
 
 ## Known limitations
 
-- Only Day 1 vocabulary and survival chunks are populated; Dialogue, Micro-grammar, Practice, and all later-day content remain placeholders.
-- Speaker playback depends on an installed German browser voice; the control is hidden when no suitable voice is available.
+- Only Day 1 vocabulary, survival chunks, dialogue, and micro-grammar are populated; Practice and all later-day lesson content remain placeholders.
+- Speaker playback depends on an installed German browser voice. Playback offers 1.0x and 0.75x speeds, prefers de-AT, and warns when only de-DE or de-CH is available.
 - Tailwind is loaded from a CDN and is not available offline unless separately cached by the browser.
 - No PWA manifest or service worker is included.

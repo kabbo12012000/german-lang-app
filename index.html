@@ -126,6 +126,31 @@
       .speaker-button:hover { background: #eef2f6; }
       .speaker-button[hidden], .audio-note[hidden] { display: none; }
       .audio-note { margin-top: .6rem !important; color: #4b5563; font-size: .85rem; }
+      .dialogue-toolbar, .dialogue-actions, .translation-controls, .speed-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+      .dialogue-toolbar { justify-content: space-between; margin-bottom: .85rem; }
+      .dialogue-actions { margin-bottom: .75rem; }
+      .translation-controls { margin-top: .75rem; }
+      .speed-controls { color: #475569; font-size: .9rem; }
+      .toggle-button[aria-pressed="true"] { border-color: #9f1d24; color: #7d171d; background: #fbe9e9; }
+      .dialogue-list { display: grid; gap: .8rem; margin: 0; padding-left: 1.5rem; }
+      .dialogue-line { min-width: 0; padding: .85rem 1rem; border: 1px solid #dfe5eb; border-radius: .65rem; background: #f9fbfd; }
+      .dialogue-german { margin: 0; font-size: 1.12rem; line-height: 1.65; overflow-wrap: anywhere; }
+      .speaker-label { margin-right: .4rem; color: #7d171d; font-size: .9rem; font-weight: 750; }
+      .word-button { display: inline; padding: 0 .04rem; border: 0; border-radius: .2rem; color: inherit; background: transparent; text-decoration: underline dotted; text-underline-offset: .2em; cursor: pointer; }
+      .word-button:hover { background: #e7edf3; }
+      .line-translation { margin: .45rem 0 0; color: #465568; line-height: 1.5; }
+      .line-translation[hidden] { display: none; }
+      .breakdown-panel { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .75rem; margin-top: .8rem; padding: .8rem; border-left: 4px solid #26815d; border-radius: .35rem; background: #eef8f2; }
+      .breakdown-panel[hidden] { display: none; }
+      .breakdown-content { min-width: 0; }
+      .breakdown-content p { margin: .15rem 0; line-height: 1.45; }
+      .breakdown-word { font-weight: 750; }
+      .microgrammar-list { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
+      .microgrammar-card { padding: .9rem 1rem; border: 1px solid #dfe5eb; border-radius: .65rem; background: #f9fbfd; }
+      .microgrammar-rule { margin: 0; font-weight: 700; }
+      .microgrammar-english, .microgrammar-example, .microgrammar-bn { margin: .4rem 0 0; line-height: 1.5; }
+      .microgrammar-example { color: #243444; }
+      .microgrammar-bn { color: #465568; }
       .section-empty { margin: 0; padding: .85rem 1rem; border-left: 4px solid #b7791f; border-radius: .35rem; color: #3f351c; background: #fff8e6; line-height: 1.5; }
       .lesson-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #e6ebf0; }
       .button {
@@ -210,6 +235,8 @@
         .lesson-card { border-radius: .75rem; }
         .lesson-actions { display: grid; }
         .nav-actions { justify-content: space-between; margin-left: 0; }
+        .dialogue-toolbar { align-items: flex-start; }
+        .dialogue-line { padding: .75rem; }
       }
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }

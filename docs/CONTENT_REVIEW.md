@@ -1,8 +1,9 @@
 # German Content Review Checklist
 
-Day 1's vocabulary and survival chunks are the first content pilot. Complete this checklist during content authoring and have a German-language reviewer verify the finished material before release.
+Day 1's vocabulary, survival chunks, dialogue, and micro-grammar are the content pilot. Complete this checklist during content authoring and have a German-language reviewer verify the finished material before release.
 
 - [ ] Check every German word, article, plural, sentence, and translation.
+- [ ] Check each dialogue line and its English and Bengali translations; confirm dialogue words have suitable breakdowns.
 - [ ] Confirm Austrian vocabulary and usage notes are accurate and appropriately scoped.
 - [ ] Verify the Day 3 *halb* warning and every *Dreiviertel* time example; flag uncertain examples with `needsReview`.
 - [ ] Verify Deka, Topfen, country articles, modal sequencing, Perfekt, Dativ, profession articles, and academic-title notes against the requirements.
@@ -13,3 +14,4 @@ Day 1's vocabulary and survival chunks are the first content pilot. Complete thi
 ## Items needing review
 
 - [ ] Day 1 vocabulary, “Servus” (non-noun; Austrian note: “An informal greeting or farewell commonly heard in Austria.”): verify the note's regional scope and greeting/farewell use. It is marked `"needsReview": true` in `data/days.json`.
+- [ ] Day 1 dialogue, line 3, “Sagen wir du?”: verify that this is a natural and appropriate informal way to propose switching from *Sie* to *du*. It is marked `"needsReview": true` in `data/days.json`.

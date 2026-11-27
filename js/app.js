@@ -50,6 +50,84 @@
       { de: 'Grüß Gott!', en: 'Hello! (polite)', bn: 'নমস্কার! (ভদ্রভাবে)' },
       { de: 'Servus!', en: 'Hi! / Bye! (informal)', bn: 'হ্যালো! / বিদায়! (অনানুষ্ঠানিক)' },
       { de: 'Guten Tag!', en: 'Good day!', bn: 'নমস্কার!' }
+    ],
+    dialogue: [
+      {
+        speaker: 'A', de: 'Grüß Gott! Wie heißen Sie?', en: 'Hello! What is your name? (formal)',
+        bn: 'নমস্কার! আপনার নাম কী?', breakdown: [
+          { word: 'Grüß', en: 'greet', grammar: 'greeting expression' },
+          { word: 'Gott', article: 'der', en: 'God', grammar: 'masculine noun; used in this greeting' },
+          { word: 'Wie', en: 'how; what', grammar: 'question word' },
+          { word: 'heißen', en: 'are called', grammar: 'verb, formal form' },
+          { word: 'Sie', en: 'you', grammar: 'formal pronoun' }
+        ]
+      },
+      {
+        speaker: 'B', de: 'Guten Tag! Ich heiße Anna. Und Sie?', en: 'Good day! My name is Anna. And yours? (formal)',
+        bn: 'শুভদিন! আমার নাম আন্না। আর আপনার?', breakdown: [
+          { word: 'Guten', en: 'good', grammar: 'adjective, accusative masculine form' },
+          { word: 'Tag', article: 'der', en: 'day', grammar: 'masculine noun' },
+          { word: 'Ich', en: 'I', grammar: 'personal pronoun' },
+          { word: 'heiße', en: 'am called; my name is', grammar: 'verb, ich form' },
+          { word: 'Anna', en: 'Anna', grammar: 'first name' },
+          { word: 'Und', en: 'and', grammar: 'conjunction' },
+          { word: 'Sie', en: 'you', grammar: 'formal pronoun' }
+        ]
+      },
+      {
+        speaker: 'A', de: 'Ich heiße Paul. Sagen wir du?', en: 'My name is Paul. Shall we use du (the informal form of address)?',
+        bn: 'আমার নাম পল। আমরা কি du বলে সম্বোধন করব?', needsReview: true, breakdown: [
+          { word: 'Ich', en: 'I', grammar: 'personal pronoun' },
+          { word: 'heiße', en: 'am called; my name is', grammar: 'verb, ich form' },
+          { word: 'Paul', en: 'Paul', grammar: 'first name' },
+          { word: 'Sagen', en: 'say', grammar: 'verb, here used to suggest a form of address' },
+          { word: 'wir', en: 'we', grammar: 'personal pronoun' },
+          { word: 'du', en: 'you', grammar: 'informal pronoun' }
+        ]
+      },
+      {
+        speaker: 'B', de: 'Ja, gern. Ich heiße Anna. Und du?', en: 'Yes, gladly. My name is Anna. And you? (informal)',
+        bn: 'হ্যাঁ, অবশ্যই। আমার নাম আন্না। আর তুমি?', breakdown: [
+          { word: 'Ja', en: 'yes', grammar: 'affirmative response' },
+          { word: 'gern', en: 'gladly', grammar: 'adverb' },
+          { word: 'Ich', en: 'I', grammar: 'personal pronoun' },
+          { word: 'heiße', en: 'am called; my name is', grammar: 'verb, ich form' },
+          { word: 'Anna', en: 'Anna', grammar: 'first name' },
+          { word: 'Und', en: 'and', grammar: 'conjunction' },
+          { word: 'du', en: 'you', grammar: 'informal pronoun' }
+        ]
+      },
+      {
+        speaker: 'A', de: 'Ich heiße Paul. Servus, Anna!', en: 'My name is Paul. Bye, Anna! (informal)',
+        bn: 'আমার নাম পল। বিদায়, আন্না! (অনানুষ্ঠানিক)', breakdown: [
+          { word: 'Ich', en: 'I', grammar: 'personal pronoun' },
+          { word: 'heiße', en: 'am called; my name is', grammar: 'verb, ich form' },
+          { word: 'Paul', en: 'Paul', grammar: 'first name' },
+          { word: 'Servus', en: 'hi; bye', grammar: 'informal greeting or farewell' },
+          { word: 'Anna', en: 'Anna', grammar: 'first name' }
+        ]
+      },
+      {
+        speaker: 'B', de: 'Servus, Paul!', en: 'Bye, Paul! (informal)',
+        bn: 'বিদায়, পল! (অনানুষ্ঠানিক)', breakdown: [
+          { word: 'Servus', en: 'hi; bye', grammar: 'informal greeting or farewell' },
+          { word: 'Paul', en: 'Paul', grammar: 'first name' }
+        ]
+      }
+    ],
+    microGrammar: [
+      {
+        point: '„Grüß Gott!“ – höfliche Begrüßung',
+        en: '“Grüß Gott!” is a polite greeting used in Austria.',
+        example: 'Grüß Gott, Frau Huber!',
+        bnExplanation: 'অস্ট্রিয়ায় এটি ভদ্রভাবে অভিবাদন জানানোর একটি প্রচলিত উপায়।'
+      },
+      {
+        point: 'Sie = formell; du = informell',
+        en: 'Use Sie for formal address and du for informal address.',
+        example: 'Wie heißen Sie? / Wie heißt du?',
+        bnExplanation: 'আনুষ্ঠানিকভাবে Sie, আর পরিচিত বা অনানুষ্ঠানিক কথায় du ব্যবহার হয়।'
+      }
     ]
   };
 
@@ -74,8 +152,8 @@
       grammarFocus: entry[2].split('|'),
       vocabulary: index === 0 ? fallbackDayOne.vocabulary : [],
       survivalChunks: index === 0 ? fallbackDayOne.survivalChunks : [],
-      dialogue: [],
-      microGrammar: [],
+      dialogue: index === 0 ? fallbackDayOne.dialogue : [],
+      microGrammar: index === 0 ? fallbackDayOne.microGrammar : [],
       practice: {
         warmupFromDay: index,
         mcq: [],
@@ -91,6 +169,13 @@
   let completedDays = [];
   let storageNoticeTimer;
   let selectedVoice = null;
+  let selectedPlaybackRate = 1;
+  const translationVisibility = { en: false, bn: false };
+  const voiceFallbackNotice = 'এই ভয়েসটি Deutschland-Deutsch; অস্ট্রিয়ান উচ্চারণ (বিশেষ করে ei/ai ও vowel-length-এর পার্থক্য) আলাদা হতে পারে।';
+  let dialogueSequenceToken = 0;
+  let dialoguePauseTimer = null;
+  let dialogueSequenceActive = false;
+  let activeBreakdown = null;
 
   function showStorageNotice() {
     storageNotice.hidden = false;
@@ -269,6 +354,324 @@
     return section;
   }
 
+  function makeUtterance(text) {
+    if (!selectedVoice || !window.speechSynthesis || !window.SpeechSynthesisUtterance) return null;
+    const utterance = new window.SpeechSynthesisUtterance(text);
+    utterance.voice = selectedVoice;
+    utterance.lang = selectedVoice.lang;
+    utterance.rate = selectedPlaybackRate;
+    return utterance;
+  }
+
+  function updateDialoguePlaybackControls() {
+    const playButton = dayView.querySelector('#play-full-dialogue');
+    const stopButton = dayView.querySelector('#stop-dialogue');
+    if (playButton) playButton.disabled = !selectedVoice;
+    if (stopButton) stopButton.disabled = !dialogueSequenceActive;
+  }
+
+  function stopPlayback() {
+    dialogueSequenceToken += 1;
+    if (dialoguePauseTimer !== null) {
+      window.clearTimeout(dialoguePauseTimer);
+      dialoguePauseTimer = null;
+    }
+    dialogueSequenceActive = false;
+    if (window.speechSynthesis && typeof window.speechSynthesis.cancel === 'function') {
+      window.speechSynthesis.cancel();
+    }
+    updateDialoguePlaybackControls();
+  }
+
+  function speakText(text) {
+    stopPlayback();
+    const utterance = makeUtterance(text);
+    if (utterance) window.speechSynthesis.speak(utterance);
+  }
+
+  function playFullDialogue() {
+    const lines = days[currentDay - 1].dialogue;
+    if (!selectedVoice || !lines.length) return;
+    stopPlayback();
+    const sequenceToken = dialogueSequenceToken;
+    dialogueSequenceActive = true;
+    updateDialoguePlaybackControls();
+
+    function playLine(index) {
+      if (sequenceToken !== dialogueSequenceToken || !dialogueSequenceActive) return;
+      if (index >= lines.length) {
+        dialogueSequenceActive = false;
+        dialogueSequenceToken += 1;
+        updateDialoguePlaybackControls();
+        return;
+      }
+      const utterance = makeUtterance(lines[index].de);
+      if (!utterance) {
+        stopPlayback();
+        return;
+      }
+      utterance.onend = function () {
+        if (sequenceToken !== dialogueSequenceToken || !dialogueSequenceActive) return;
+        if (index + 1 === lines.length) {
+          dialogueSequenceActive = false;
+          dialogueSequenceToken += 1;
+          updateDialoguePlaybackControls();
+          return;
+        }
+        dialoguePauseTimer = window.setTimeout(function () {
+          dialoguePauseTimer = null;
+          playLine(index + 1);
+        }, 350);
+      };
+      utterance.onerror = function () {
+        if (sequenceToken === dialogueSequenceToken) stopPlayback();
+      };
+      window.speechSynthesis.speak(utterance);
+    }
+
+    playLine(0);
+  }
+
+  function updateTranslationVisibility() {
+    dayView.querySelectorAll('.line-translation').forEach(function (translation) {
+      translation.hidden = !translationVisibility[translation.dataset.translation];
+    });
+    dayView.querySelectorAll('[data-translation-toggle]').forEach(function (button) {
+      const language = button.dataset.translationToggle;
+      button.setAttribute('aria-pressed', String(translationVisibility[language]));
+    });
+  }
+
+  function renderBreakdown(panel, trigger, word, breakdown) {
+    if (activeBreakdown) activeBreakdown.close(false);
+    panel.replaceChildren();
+    const content = document.createElement('div');
+    content.className = 'breakdown-content';
+
+    if (!breakdown) {
+      const empty = document.createElement('p');
+      empty.textContent = 'No breakdown yet';
+      content.append(empty);
+    } else {
+      const label = document.createElement('p');
+      label.className = 'breakdown-word';
+      label.textContent = (breakdown.article ? breakdown.article + ' ' : '') + word;
+      const meaning = document.createElement('p');
+      meaning.textContent = 'English: ' + breakdown.en;
+      const grammar = document.createElement('p');
+      grammar.textContent = 'Grammar: ' + breakdown.grammar;
+      content.append(label, meaning, grammar);
+    }
+
+    const closeButton = document.createElement('button');
+    closeButton.type = 'button';
+    closeButton.className = 'button';
+    closeButton.textContent = 'Close';
+    const closePanel = function (restoreFocus) {
+      panel.hidden = true;
+      panel.replaceChildren();
+      if (activeBreakdown && activeBreakdown.panel === panel) activeBreakdown = null;
+      if (restoreFocus) trigger.focus();
+    };
+    closeButton.addEventListener('click', function () { closePanel(true); });
+    panel.append(content, closeButton);
+    panel.hidden = false;
+    activeBreakdown = { panel: panel, close: closePanel };
+    panel.focus();
+  }
+
+  function renderDialogue(day) {
+    const section = document.createElement('section');
+    section.className = 'lesson-section';
+    const heading = document.createElement('h2');
+    heading.textContent = 'Dialogue';
+    section.append(heading);
+
+    const voiceNotice = document.createElement('p');
+    voiceNotice.className = 'audio-note voice-fallback-notice';
+    voiceNotice.setAttribute('role', 'status');
+    voiceNotice.setAttribute('aria-live', 'polite');
+    voiceNotice.textContent = voiceFallbackNotice;
+    voiceNotice.hidden = true;
+    section.append(voiceNotice);
+
+    if (!Array.isArray(day.dialogue) || day.dialogue.length === 0) {
+      section.append(createEmptyMessage());
+      return section;
+    }
+
+    const toolbar = document.createElement('div');
+    toolbar.className = 'dialogue-toolbar';
+    const translationControls = document.createElement('div');
+    translationControls.className = 'translation-controls';
+    translationControls.setAttribute('role', 'group');
+    translationControls.setAttribute('aria-label', 'Dialogue translations');
+    [
+      { key: 'en', label: 'English' },
+      { key: 'bn', label: 'বাংলা' }
+    ].forEach(function (language) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'button toggle-button';
+      button.textContent = language.label;
+      button.dataset.translationToggle = language.key;
+      button.setAttribute('aria-pressed', String(translationVisibility[language.key]));
+      button.addEventListener('click', function () {
+        translationVisibility[language.key] = !translationVisibility[language.key];
+        updateTranslationVisibility();
+      });
+      translationControls.append(button);
+    });
+
+    const speedControls = document.createElement('div');
+    speedControls.className = 'speed-controls';
+    speedControls.setAttribute('role', 'group');
+    speedControls.setAttribute('aria-label', 'Playback speed');
+    const speedLabel = document.createElement('span');
+    speedLabel.textContent = 'Speed:';
+    speedControls.append(speedLabel);
+    [
+      { rate: 1, label: '1.0x' },
+      { rate: 0.75, label: '0.75x' }
+    ].forEach(function (speed) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'button toggle-button';
+      button.textContent = speed.label;
+      button.setAttribute('aria-label', 'Playback speed ' + speed.label);
+      button.setAttribute('aria-pressed', String(selectedPlaybackRate === speed.rate));
+      button.addEventListener('click', function () {
+        selectedPlaybackRate = speed.rate;
+        speedControls.querySelectorAll('button').forEach(function (control) {
+          control.setAttribute('aria-pressed', String(Number(control.textContent.replace('x', '')) === selectedPlaybackRate));
+        });
+      });
+      speedControls.append(button);
+    });
+    toolbar.append(translationControls, speedControls);
+
+    const actions = document.createElement('div');
+    actions.className = 'dialogue-actions';
+    const playAll = document.createElement('button');
+    playAll.type = 'button';
+    playAll.className = 'button button-primary';
+    playAll.id = 'play-full-dialogue';
+    playAll.textContent = 'Play Full Dialogue';
+    playAll.addEventListener('click', playFullDialogue);
+    const stop = document.createElement('button');
+    stop.type = 'button';
+    stop.className = 'button';
+    stop.id = 'stop-dialogue';
+    stop.textContent = 'Stop';
+    stop.disabled = true;
+    stop.addEventListener('click', stopPlayback);
+    actions.append(playAll, stop);
+    section.append(toolbar, actions);
+
+    const list = document.createElement('ol');
+    list.className = 'dialogue-list';
+    day.dialogue.forEach(function (line, index) {
+      const item = document.createElement('li');
+      item.className = 'dialogue-line';
+      const german = document.createElement('p');
+      german.className = 'dialogue-german';
+      german.lang = 'de';
+      const speakerLabel = document.createElement('span');
+      speakerLabel.className = 'speaker-label';
+      speakerLabel.textContent = line.speaker + ':';
+      german.append(speakerLabel, document.createTextNode(' '));
+      const breakdowns = Array.isArray(line.breakdown) ? line.breakdown : [];
+      const tokens = line.de.match(/[A-Za-zÄÖÜäöüß]+|[^A-Za-zÄÖÜäöüß]+/g) || [];
+      tokens.forEach(function (token) {
+        if (/^[A-Za-zÄÖÜäöüß]+$/.test(token)) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'word-button';
+          button.textContent = token;
+          button.setAttribute('aria-label', 'Break down ' + token);
+          const breakdown = breakdowns.find(function (entry) {
+            return entry.word.toLocaleLowerCase() === token.toLocaleLowerCase();
+          });
+          button.addEventListener('click', function () {
+            renderBreakdown(item.querySelector('.breakdown-panel'), button, token, breakdown);
+          });
+          german.append(button);
+        } else {
+          german.append(document.createTextNode(token));
+        }
+      });
+
+      const speakerButton = document.createElement('button');
+      speakerButton.type = 'button';
+      speakerButton.className = 'speaker-button';
+      speakerButton.setAttribute('aria-label', 'Play line ' + (index + 1) + ', Speaker ' + line.speaker);
+      speakerButton.textContent = '🔊 Play line ' + (index + 1);
+      speakerButton.addEventListener('click', function () { speakText(line.de); });
+      const english = document.createElement('p');
+      english.className = 'line-translation';
+      english.dataset.translation = 'en';
+      english.textContent = line.en;
+      english.hidden = !translationVisibility.en;
+      const bengali = document.createElement('p');
+      bengali.className = 'line-translation';
+      bengali.lang = 'bn';
+      bengali.dataset.translation = 'bn';
+      bengali.textContent = line.bn;
+      bengali.hidden = !translationVisibility.bn;
+
+      const panel = document.createElement('div');
+      panel.className = 'breakdown-panel';
+      panel.setAttribute('role', 'region');
+      panel.setAttribute('aria-label', 'Word breakdown');
+      panel.setAttribute('aria-live', 'polite');
+      panel.tabIndex = -1;
+      panel.hidden = true;
+      item.append(german, speakerButton, english, bengali, panel);
+      list.append(item);
+    });
+    section.append(list);
+    updateDialoguePlaybackControls();
+    return section;
+  }
+
+  function renderMicroGrammar(day) {
+    const section = document.createElement('section');
+    section.className = 'lesson-section';
+    const heading = document.createElement('h2');
+    heading.textContent = 'Micro-grammar';
+    section.append(heading);
+    if (!Array.isArray(day.microGrammar) || day.microGrammar.length === 0) {
+      section.append(createEmptyMessage());
+      return section;
+    }
+
+    const list = document.createElement('ul');
+    list.className = 'microgrammar-list';
+    day.microGrammar.forEach(function (point) {
+      const item = document.createElement('li');
+      item.className = 'microgrammar-card';
+      const rule = document.createElement('p');
+      rule.className = 'microgrammar-rule';
+      rule.lang = 'de';
+      rule.textContent = point.point;
+      const english = document.createElement('p');
+      english.className = 'microgrammar-english';
+      english.textContent = point.en || '';
+      const example = document.createElement('p');
+      example.className = 'microgrammar-example';
+      example.lang = 'de';
+      example.textContent = 'Example: ' + point.example;
+      const bengali = document.createElement('p');
+      bengali.className = 'microgrammar-bn';
+      bengali.lang = 'bn';
+      bengali.textContent = point.bnExplanation;
+      item.append(rule, english, example, bengali);
+      list.append(item);
+    });
+    section.append(list);
+    return section;
+  }
+
   function renderSurvivalChunks(day) {
     const section = document.createElement('section');
     section.className = 'lesson-section';
@@ -304,12 +707,7 @@
       speaker.textContent = '🔊 Play';
       speaker.hidden = !selectedVoice;
       speaker.addEventListener('click', function () {
-        if (!selectedVoice || !window.speechSynthesis || !window.SpeechSynthesisUtterance) return;
-        window.speechSynthesis.cancel();
-        const utterance = new window.SpeechSynthesisUtterance(chunk.de);
-        utterance.voice = selectedVoice;
-        utterance.lang = selectedVoice.lang;
-        window.speechSynthesis.speak(utterance);
+        speakText(chunk.de);
       });
       const audioNote = document.createElement('p');
       audioNote.className = 'audio-note';
@@ -325,14 +723,26 @@
 
   function updateChunkAudioAvailability() {
     const voice = selectedVoice;
-    dayView.querySelectorAll('.speaker-button').forEach(function (button) {
+    dayView.querySelectorAll('.chunk-card .speaker-button').forEach(function (button) {
       button.hidden = !voice;
       const note = button.parentElement.querySelector('.audio-note');
       if (note) note.hidden = Boolean(voice);
     });
   }
 
+  function updateDialogueAudioAvailability() {
+    dayView.querySelectorAll('.dialogue-line .speaker-button').forEach(function (button) {
+      button.hidden = !selectedVoice;
+    });
+    dayView.querySelectorAll('.voice-fallback-notice').forEach(function (notice) {
+      notice.hidden = !selectedVoice || /^de-AT$/i.test(selectedVoice.lang);
+    });
+    updateDialoguePlaybackControls();
+  }
+
   function renderDay() {
+    if (activeBreakdown) activeBreakdown.close(false);
+    stopPlayback();
     const day = days[currentDay - 1];
     dayView.replaceChildren();
 
@@ -404,11 +814,12 @@
     next.addEventListener('click', function () { selectDay(day.day + 1); });
     navigation.append(previous, next);
     actions.append(completeButton, navigation);
-    dayView.append(focusSection, renderVocabulary(day), renderSurvivalChunks(day));
-    appendEmptySection(dayView, 'Dialogue');
-    appendEmptySection(dayView, 'Micro-grammar');
+    dayView.append(focusSection, renderVocabulary(day), renderSurvivalChunks(day), renderDialogue(day), renderMicroGrammar(day));
     appendEmptySection(dayView, 'Practice');
     dayView.append(actions);
+    updateChunkAudioAvailability();
+    updateDialogueAudioAvailability();
+    updateTranslationVisibility();
 
     sidebar.querySelectorAll('.day-link').forEach(function (button) {
       const isCurrent = Number(button.dataset.day) === currentDay;
@@ -429,6 +840,7 @@
   }
 
   function selectDay(dayNumber) {
+    stopPlayback();
     currentDay = Math.max(1, Math.min(30, dayNumber));
     renderDay();
     setHash(currentDay, false);
@@ -482,6 +894,11 @@
   referenceClose.addEventListener('click', function () { closeReference(true); });
   document.addEventListener('keydown', function (event) {
     trapReferenceFocus(event);
+    if (event.key === 'Escape' && activeBreakdown) {
+      event.preventDefault();
+      activeBreakdown.close(true);
+      return;
+    }
     if (event.key === 'Escape' && sidebar.classList.contains('is-open')) closeMenu(true);
   });
   window.addEventListener('hashchange', function () {
@@ -494,13 +911,16 @@
     if (!window.speechSynthesis || typeof window.speechSynthesis.getVoices !== 'function') {
       selectedVoice = null;
       updateChunkAudioAvailability();
+      updateDialogueAudioAvailability();
       return;
     }
     const voices = window.speechSynthesis.getVoices();
     selectedVoice = voices.find(function (voice) { return /^de-AT$/i.test(voice.lang); })
       || voices.find(function (voice) { return /^de-DE$/i.test(voice.lang); })
+      || voices.find(function (voice) { return /^de-CH$/i.test(voice.lang); })
       || null;
     updateChunkAudioAvailability();
+    updateDialogueAudioAvailability();
   }
 
   completedDays = readProgress();

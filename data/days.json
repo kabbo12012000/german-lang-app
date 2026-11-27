@@ -97,8 +97,103 @@
         "bn": "নমস্কার!"
       }
     ],
-    "dialogue": [],
-    "microGrammar": [],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Grüß Gott! Wie heißen Sie?",
+        "en": "Hello! What is your name? (formal)",
+        "bn": "নমস্কার! আপনার নাম কী?",
+        "breakdown": [
+          { "word": "Grüß", "en": "greet", "grammar": "greeting expression" },
+          { "word": "Gott", "article": "der", "en": "God", "grammar": "masculine noun; used in this greeting" },
+          { "word": "Wie", "en": "how; what", "grammar": "question word" },
+          { "word": "heißen", "en": "are called", "grammar": "verb, formal form" },
+          { "word": "Sie", "en": "you", "grammar": "formal pronoun" }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Guten Tag! Ich heiße Anna. Und Sie?",
+        "en": "Good day! My name is Anna. And yours? (formal)",
+        "bn": "শুভদিন! আমার নাম আন্না। আর আপনার?",
+        "breakdown": [
+          { "word": "Guten", "en": "good", "grammar": "adjective, accusative masculine form" },
+          { "word": "Tag", "article": "der", "en": "day", "grammar": "masculine noun" },
+          { "word": "Ich", "en": "I", "grammar": "personal pronoun" },
+          { "word": "heiße", "en": "am called; my name is", "grammar": "verb, ich form" },
+          { "word": "Anna", "en": "Anna", "grammar": "first name" },
+          { "word": "Und", "en": "and", "grammar": "conjunction" },
+          { "word": "Sie", "en": "you", "grammar": "formal pronoun" }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ich heiße Paul. Sagen wir du?",
+        "en": "My name is Paul. Shall we use du (the informal form of address)?",
+        "bn": "আমার নাম পল। আমরা কি du বলে সম্বোধন করব?",
+        "needsReview": true,
+        "breakdown": [
+          { "word": "Ich", "en": "I", "grammar": "personal pronoun" },
+          { "word": "heiße", "en": "am called; my name is", "grammar": "verb, ich form" },
+          { "word": "Paul", "en": "Paul", "grammar": "first name" },
+          { "word": "Sagen", "en": "say", "grammar": "verb, here used to suggest a form of address" },
+          { "word": "wir", "en": "we", "grammar": "personal pronoun" },
+          { "word": "du", "en": "you", "grammar": "informal pronoun" }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, gern. Ich heiße Anna. Und du?",
+        "en": "Yes, gladly. My name is Anna. And you? (informal)",
+        "bn": "হ্যাঁ, অবশ্যই। আমার নাম আন্না। আর তুমি?",
+        "breakdown": [
+          { "word": "Ja", "en": "yes", "grammar": "affirmative response" },
+          { "word": "gern", "en": "gladly", "grammar": "adverb" },
+          { "word": "Ich", "en": "I", "grammar": "personal pronoun" },
+          { "word": "heiße", "en": "am called; my name is", "grammar": "verb, ich form" },
+          { "word": "Anna", "en": "Anna", "grammar": "first name" },
+          { "word": "Und", "en": "and", "grammar": "conjunction" },
+          { "word": "du", "en": "you", "grammar": "informal pronoun" }
+        ]
+      },
+      {
+        "speaker": "A",
+        "de": "Ich heiße Paul. Servus, Anna!",
+        "en": "My name is Paul. Bye, Anna! (informal)",
+        "bn": "আমার নাম পল। বিদায়, আন্না! (অনানুষ্ঠানিক)",
+        "breakdown": [
+          { "word": "Ich", "en": "I", "grammar": "personal pronoun" },
+          { "word": "heiße", "en": "am called; my name is", "grammar": "verb, ich form" },
+          { "word": "Paul", "en": "Paul", "grammar": "first name" },
+          { "word": "Servus", "en": "hi; bye", "grammar": "informal greeting or farewell" },
+          { "word": "Anna", "en": "Anna", "grammar": "first name" }
+        ]
+      },
+      {
+        "speaker": "B",
+        "de": "Servus, Paul!",
+        "en": "Bye, Paul! (informal)",
+        "bn": "বিদায়, পল! (অনানুষ্ঠানিক)",
+        "breakdown": [
+          { "word": "Servus", "en": "hi; bye", "grammar": "informal greeting or farewell" },
+          { "word": "Paul", "en": "Paul", "grammar": "first name" }
+        ]
+      }
+    ],
+    "microGrammar": [
+      {
+        "point": "„Grüß Gott!“ – höfliche Begrüßung",
+        "en": "“Grüß Gott!” is a polite greeting used in Austria.",
+        "example": "Grüß Gott, Frau Huber!",
+        "bnExplanation": "অস্ট্রিয়ায় এটি ভদ্রভাবে অভিবাদন জানানোর একটি প্রচলিত উপায়।"
+      },
+      {
+        "point": "Sie = formell; du = informell",
+        "en": "Use Sie for formal address and du for informal address.",
+        "example": "Wie heißen Sie? / Wie heißt du?",
+        "bnExplanation": "আনুষ্ঠানিকভাবে Sie, আর পরিচিত বা অনানুষ্ঠানিক কথায় du ব্যবহার হয়।"
+      }
+    ],
     "practice": {
       "warmupFromDay": 0,
       "mcq": [],

@@ -139,6 +139,39 @@ if (!Array.isArray(days)) {
       }
     }
 
+    if (Array.isArray(entry.dialogue)) {
+      entry.dialogue.forEach((line, lineIndex) => {
+        const label = `day ${expectedDay} dialogue line ${lineIndex + 1}`;
+        if (!line || typeof line !== 'object' || Array.isArray(line)) {
+          errors.push(`${label} must be an object.`);
+          return;
+        }
+        for (const field of ['speaker', 'de', 'en', 'bn']) {
+          if (typeof line[field] !== 'string' || line[field].trim() === '') {
+            errors.push(`${label} must have a non-empty string "${field}".`);
+          }
+        }
+        if (typeof line.speaker === 'string' && !['A', 'B'].includes(line.speaker)) {
+          errors.push(`${label} speaker must be "A" or "B".`);
+        }
+      });
+    }
+
+    if (Array.isArray(entry.microGrammar)) {
+      entry.microGrammar.forEach((point, pointIndex) => {
+        const label = `day ${expectedDay} microGrammar point ${pointIndex + 1}`;
+        if (!point || typeof point !== 'object' || Array.isArray(point)) {
+          errors.push(`${label} must be an object.`);
+          return;
+        }
+        for (const field of ['point', 'example', 'bnExplanation']) {
+          if (typeof point[field] !== 'string' || point[field].trim() === '') {
+            errors.push(`${label} must have a non-empty string "${field}".`);
+          }
+        }
+      });
+    }
+
     if (Array.isArray(entry.vocabulary)) {
       entry.vocabulary.forEach((word, wordIndex) => {
         const label = `day ${expectedDay} vocabulary entry ${wordIndex + 1}`;
