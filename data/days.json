@@ -94,7 +94,7 @@
       {
         "de": "Guten Tag!",
         "en": "Good day!",
-        "bn": "নমস্কার!"
+        "bn": "শুভদিন!"
       }
     ],
     "dialogue": [
@@ -146,6 +146,7 @@
         "de": "Ja, gern. Ich heiße Anna. Und du?",
         "en": "Yes, gladly. My name is Anna. And you? (informal)",
         "bn": "হ্যাঁ, অবশ্যই। আমার নাম আন্না। আর তুমি?",
+        "needsReview": true,
         "breakdown": [
           { "word": "Ja", "en": "yes", "grammar": "affirmative response" },
           { "word": "gern", "en": "gladly", "grammar": "adverb" },

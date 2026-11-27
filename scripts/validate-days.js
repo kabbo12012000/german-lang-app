@@ -179,10 +179,23 @@ if (!Array.isArray(days)) {
           errors.push(`${label} must be an object.`);
           return;
         }
+        for (const field of ['de', 'en', 'bnNote']) {
+          if (!isNonEmptyString(word[field])) errors.push(`${label} must have a non-empty string "${field}".`);
+        }
         if (!['der', 'die', 'das', null].includes(word.article)) {
           errors.push(`${label} article must be "der", "die", "das", or null.`);
         } else if (word.article !== null && (typeof word.plural !== 'string' || word.plural.trim() === '')) {
           errors.push(`${label} with an article must have a non-empty plural.`);
+        }
+      });
+    }
+
+    if (Array.isArray(entry.survivalChunks)) {
+      entry.survivalChunks.forEach((chunk, chunkIndex) => {
+        for (const field of ['de', 'en', 'bn']) {
+          if (!chunk || !isNonEmptyString(chunk[field])) {
+            errors.push(`day ${expectedDay} survival chunk ${chunkIndex + 1} must have a non-empty string "${field}".`);
+          }
         }
       });
     }
@@ -296,6 +309,20 @@ function validatePractice(practice, dayNumber) {
   }
 }
 
+// js/days-data.js is generated from data/days.json and is what the browser loads.
+try {
+  const generated = fs.readFileSync(path.join(root, 'js', 'days-data.js'), 'utf8');
+  const start = generated.indexOf('window.AustriaA1Days = ');
+  const end = generated.lastIndexOf(';');
+  if (start === -1 || end <= start) throw new Error('unexpected file format');
+  const embedded = JSON.parse(generated.slice(start + 'window.AustriaA1Days = '.length, end));
+  if (JSON.stringify(embedded) !== JSON.stringify(days)) {
+    errors.push('js/days-data.js is out of date. Run: node scripts/build-data.js');
+  }
+} catch (error) {
+  errors.push(`js/days-data.js could not be checked (${error.message}). Run: node scripts/build-data.js`);
+}
+
 if (errors.length > 0) {
   for (const error of errors) {
     console.error(`FAIL: ${error}`);
@@ -308,3 +335,4 @@ console.log('PASS: review flags match days 7, 14, 21, and 30.');
 console.log('PASS: all required day and practice schema fields are present.');
 console.log('PASS: every mcq has options and an in-range answer index; every typed item has an answer.');
 console.log('PASS: article-match, sentence-builder, and speaking-prompt items are well formed.');
+console.log('PASS: js/days-data.js matches data/days.json.');

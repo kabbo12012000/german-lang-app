@@ -58,7 +58,7 @@ The curriculum progresses through introductions and core grammar; shopping, food
 4. Use no article for professions after *sein* (*Ich bin Student / Ich bin Ärztin*); teach this on Day 26.
 5. Present Mag., DI, BSc/MSc, and Dr. as dependent on qualification and institutional practice; state that the correct title depends on both.
 6. On Day 2, use *die Schweiz* and *die USA*, but no article with *Österreich* or *Bangladesch*.
-7. Introduce *können* on Day 4, *möchten* on Day 12, and *wollen* and *müssen* on Day 20. Do not use a modal in dialogue before its introduction.
+7. Introduce *können* and *möchten* on Day 4 (REQUIREMENTS.md §4, Day 4). Day 12 revisits *möchten* for ordering and wishes. Introduce *wollen* and *müssen* on Day 20. Do not use a modal in dialogue before its introduction. See “Direct contradictions” below.
 8. Introduce Perfekt on Day 6 and explain that Austrian spoken German generally prefers Perfekt for past events over Präteritum.
 9. Teach dative explicitly on Day 15 with *mit, bei, von, nach, aus,* and *zu*.
 10. Give the emergency numbers and services correctly: 112 EU-wide, 133 police, 144 ambulance, 122 fire brigade. Do not assign German 110 or 112 to Austrian police or fire services.
@@ -70,7 +70,11 @@ The curriculum progresses through introductions and core grammar; shopping, food
 
 ### Direct contradictions
 
-- None identified in the requirements.
+- **When *möchten* is introduced.** REQUIREMENTS.md introduces *möchten* on Day 4 together with *können* („Modal Verb 1: können (Können Sie...?) ও möchten (Ich möchte...)“) and revisits it on Day 12 („Modal Verb 2: möchten in Bestellung ও Wunsch“). The agent file (Section 5, rule 7) says *möchten* comes on Day 12. Under the agent file’s own precedence rule, the requirements win: *möchten* may appear from Day 4. Step 1 missed this; the post-Step-6 project review found it.
+
+### Fixed chunks that look like later grammar
+
+- Day 2 (*Ich komme aus …*, *Ich wohne in Wien*) and Day 9 (*Mit Karte, bitte*) use prepositions that Day 15 later teaches as dative prepositions. Before Day 15 they are taught as fixed chunks, without case explanation. “No Dativ before Day 15” means no dative case *teaching* and no dative article forms (*dem/der*) before Day 15. It does not forbid these chunks, which the requirements list explicitly.
 
 ### Ambiguities
 
@@ -125,3 +129,20 @@ The builder instructions are not treated as conflicting requirements.
 - **Speaking check** uses `SpeechRecognition`/`webkitSpeechRecognition` with `de-AT`, retrying once with `de-DE` on `language-not-supported`. Output lists target words not found in the transcript and shows the target sentence and what was heard; there is no score. If the API is missing, the activity shows only "Speaking check is not supported in this browser." The UI notes that the browser may send audio to its own speech service: the app makes no network call itself, but Chrome's implementation is server-based.
 - Answer-checking logic lives in `js/practice-utils.js` (no DOM), so `scripts/test-practice.js` can test it in Node. `index.html` loads it before `js/app.js`.
 - Practice state is not saved; it resets when the day is re-rendered (for example after Mark as Completed).
+
+## Project review fixes (after Step 6)
+
+- **One data path for the browser.** The hand-copied Day 1 fallback in `js/app.js` and the `fetch('data/days.json')` call are gone. `scripts/build-data.js` generates `js/days-data.js` from `data/days.json`, and `index.html` loads it with a script tag, so the app works the same from `file://` and from GitHub Pages. `data/days.json` stays the only file people edit. The validator fails if `js/days-data.js` is stale. This prevents drift when Step 8 fills all 30 days.
+- **Validation before deploy.** The Pages workflow runs `scripts/validate-days.js` and `scripts/test-practice.js` before uploading. It uses only `run:` steps, no new actions.
+- **Tailwind CSS is not loaded.** It was added in Step 2 and removed in Step 3. No Tailwind classes are used; all styles are hand-written in `index.html`, which keeps styling working offline without a CDN. The requirements name Tailwind via CDN as the stack, so the owner should confirm whether it must be re-added. The README no longer claims it is loaded.
+- Mark as Completed updates the button, sidebar, and progress bar in place instead of re-rendering the day. Practice answers and keyboard focus are kept.
+- Day navigation renders once: the `hashchange` handler skips the day `selectDay` already rendered. Navigation also moves focus to the new lesson title.
+- While the Quick Reference drawer is open, it handles all keys. Escape no longer also closes a word breakdown behind it.
+- The lesson card is no longer one large `aria-live` region. Feedback regions and the progress label keep their own polite live regions.
+- The closed mobile sidebar is `visibility: hidden`, so its 30 off-screen buttons are not in the Tab order.
+- German text in vocabulary cards, survival chunks, and the sidebar has `lang="de"`. The sidebar also shows `titleBn` (Step 3 requirement).
+- The Austrian badge reads “🇦🇹 In Österreich” (Step 4 requirement).
+- Dialogue lines with `needsReview` now show the “Needs review” tag, like vocabulary and practice items.
+- Speaking check: after a de-AT → de-DE retry, the first recogniser’s late `end` event no longer overwrites “Listening…” or re-enables the button.
+- Answered MCQ options keep full text contrast (CSS specificity fix).
+- The validator also checks vocabulary `de`/`en`/`bnNote` and survival-chunk `de`/`en`/`bn`.

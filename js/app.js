@@ -2,163 +2,6 @@
   'use strict';
 
   const STORAGE_KEY = 'austriaA1.completed';
-  const fallbackDays = [
-    ['Begrüßung & Vorstellung', 'অভিবাদন ও পরিচয়', 'Greetings and introductions|Formal and informal address'],
-    ['Herkunft & Wohnort', 'উৎপত্তি ও বাসস্থান', 'Origin and residence|Country articles|Present-tense verbs'],
-    ['Zahlen, Uhrzeit & Termine', 'সংখ্যা, সময় ও সাক্ষাৎ', 'Numbers and clock time|Appointments|Half-hour and quarter-hour expressions'],
-    ['Fragen & Antworten', 'প্রশ্ন ও উত্তর', 'Question forms|Verb-second word order|Ability and polite requests'],
-    ['Familie & Possessive', 'পরিবার ও অধিকারসূচক শব্দ', 'Family relationships|Possessive words|Negation'],
-    ['Tagesablauf: Trennbare Verben, Reflexiv & Perfekt', 'দৈনন্দিন রুটিন: বিভাজ্য ক্রিয়া, আত্মবাচক ক্রিয়া ও অতীত কাল', 'Daily routines|Separable and reflexive verbs|Conversational past tense'],
-    ['Week 1 Review & Roleplay', 'সপ্তাহ ১ পুনরালোচনা ও ভূমিকাভিনয়', 'Review of Week 1|Greeting and introduction roleplay'],
-    ['Im Supermarkt (Billa, Spar, Hofer)', 'সুপারমার্কেটে (Billa, Spar, Hofer)', 'Groceries and Austrian food words|Accusative objects'],
-    ['Mengen, Preise & Bezahlen', 'পরিমাণ, দাম ও অর্থ পরিশোধ', 'Weights and quantities|Prices and payment'],
-    ['Bäckerei & Greißler', 'বেকারি ও পাড়ার মুদি দোকান', 'Bakery and neighborhood shop vocabulary|Polite requests'],
-    ['Kaffeehaus & Beisl', 'কফিহাউস ও ছোট পানশালা', 'Café and restaurant vocabulary|Ordering and paying'],
-    ['Vorlieben & Abneigungen', 'পছন্দ ও অপছন্দ', 'Likes and dislikes|Preferences and polite wishes'],
-    ['Kleidung & Einkaufen', 'পোশাক ও কেনাকাটা', 'Clothing, sizes, and colors|Polite commands for trying items on'],
-    ['Week 2 Review & Shopping Simulation', 'সপ্তাহ ২ পুনরালোচনা ও কেনাকাটার অনুশীলন', 'Review of Week 2|Shopping simulation'],
-    ['In der Stadt & Dativ-Einführung', 'শহরে ও Dativ-এর পরিচিতি', 'City services and places|Dative case and prepositions'],
-    ['Nach dem Weg fragen', 'পথ জিজ্ঞাসা করা', 'Directions and route questions|Polite commands'],
-    ['Am Bahnhof (ÖBB) & Fahrkarten', 'রেলস্টেশনে (ÖBB) ও টিকিট', 'Railway and ticket vocabulary|Departure information'],
-    ['Bim, U-Bahn & Bus', 'ট্রাম, ইউ-বান ও বাস', 'Public transport vocabulary|Getting on, off, and changing'],
-    ['Wetter & Jahreszeiten', 'আবহাওয়া ও ঋতু', 'Weather and seasons|Small talk'],
-    ['Freizeit & Verabredungen', 'অবসর ও দেখা করার পরিকল্পনা', 'Free-time activities and plans|Intention and necessity'],
-    ['Week 3 Review & Travel Simulation', 'সপ্তাহ ৩ পুনরালোচনা ও ভ্রমণ অনুশীলন', 'Review of Week 3|Travel simulation'],
-    ['Meine Wohnung & Miete', 'আমার বাসা ও ভাড়া', 'Housing and furnishings|Rent and housing costs'],
-    ['Probleme in der Wohnung', 'বাসার সমস্যা', 'Describing household problems|Contacting a landlord'],
-    ['Körper & Gesundheit', 'শরীর ও স্বাস্থ্য', 'Body parts and symptoms|Describing pain'],
-    ['Beim Arzt & Apotheke', 'ডাক্তার ও ফার্মেসিতে', 'Medical appointments and pharmacy|Expressing necessity'],
-    ['Arbeit, Studium & Behörden', 'কাজ, পড়াশোনা ও সরকারি দপ্তর', 'Work, study, and official forms|Academic titles|Professions without articles'],
-    ['Telefonieren & E-Mails', 'ফোন করা ও ইমেইল', 'Phone calls|Formal and informal email conventions'],
-    ['Gefühle, Entschuldigungen & Höflichkeit', 'অনুভূতি, ক্ষমা চাওয়া ও ভদ্রতা', 'Feelings and apologies|Polite expressions and context'],
-    ['Notfälle & Hilfe', 'জরুরি অবস্থা ও সাহায্য', 'Emergency services|Asking for urgent help'],
-    ['Grand Finale', 'চূড়ান্ত সমন্বিত অনুশীলন', 'Review of the full roadmap|Mixed survival challenge']
-  ];
-  const fallbackDayOne = {
-    vocabulary: [
-      { de: 'Name', article: 'der', plural: 'die Namen', en: 'name', bnNote: 'নাম', austrianNote: null },
-      { de: 'Vorname', article: 'der', plural: 'die Vornamen', en: 'first name', bnNote: 'নামের প্রথম অংশ', austrianNote: null },
-      { de: 'Familienname', article: 'der', plural: 'die Familiennamen', en: 'family name', bnNote: 'পারিবারিক নাম', austrianNote: null },
-      { de: 'Sprache', article: 'die', plural: 'die Sprachen', en: 'language', bnNote: 'ভাষা', austrianNote: null },
-      { de: 'Land', article: 'das', plural: 'die Länder', en: 'country', bnNote: 'দেশ', austrianNote: null },
-      { de: 'Stadt', article: 'die', plural: 'die Städte', en: 'city', bnNote: 'শহর', austrianNote: null },
-      { de: 'Herr', article: 'der', plural: 'die Herren', en: 'Mr.; gentleman', bnNote: 'জনাব; ভদ্রলোক', austrianNote: null },
-      { de: 'Frau', article: 'die', plural: 'die Frauen', en: 'Ms.; woman', bnNote: 'মিসেস; নারী', austrianNote: null },
-      { de: 'Servus', article: null, plural: null, en: 'hello; goodbye (informal)', bnNote: 'হ্যালো; বিদায় (অনানুষ্ঠানিক)', austrianNote: 'An informal greeting or farewell commonly heard in Austria.', needsReview: true }
-    ],
-    survivalChunks: [
-      { de: 'Grüß Gott!', en: 'Hello! (polite)', bn: 'নমস্কার! (ভদ্রভাবে)' },
-      { de: 'Servus!', en: 'Hi! / Bye! (informal)', bn: 'হ্যালো! / বিদায়! (অনানুষ্ঠানিক)' },
-      { de: 'Guten Tag!', en: 'Good day!', bn: 'নমস্কার!' }
-    ],
-    dialogue: [
-      {
-        speaker: 'A', de: 'Grüß Gott! Wie heißen Sie?', en: 'Hello! What is your name? (formal)',
-        bn: 'নমস্কার! আপনার নাম কী?', breakdown: [
-          { word: 'Grüß', en: 'greet', grammar: 'greeting expression' },
-          { word: 'Gott', article: 'der', en: 'God', grammar: 'masculine noun; used in this greeting' },
-          { word: 'Wie', en: 'how; what', grammar: 'question word' },
-          { word: 'heißen', en: 'are called', grammar: 'verb, formal form' },
-          { word: 'Sie', en: 'you', grammar: 'formal pronoun' }
-        ]
-      },
-      {
-        speaker: 'B', de: 'Guten Tag! Ich heiße Anna. Und Sie?', en: 'Good day! My name is Anna. And yours? (formal)',
-        bn: 'শুভদিন! আমার নাম আন্না। আর আপনার?', breakdown: [
-          { word: 'Guten', en: 'good', grammar: 'adjective, accusative masculine form' },
-          { word: 'Tag', article: 'der', en: 'day', grammar: 'masculine noun' },
-          { word: 'Ich', en: 'I', grammar: 'personal pronoun' },
-          { word: 'heiße', en: 'am called; my name is', grammar: 'verb, ich form' },
-          { word: 'Anna', en: 'Anna', grammar: 'first name' },
-          { word: 'Und', en: 'and', grammar: 'conjunction' },
-          { word: 'Sie', en: 'you', grammar: 'formal pronoun' }
-        ]
-      },
-      {
-        speaker: 'A', de: 'Ich heiße Paul. Sagen wir du?', en: 'My name is Paul. Shall we use du (the informal form of address)?',
-        bn: 'আমার নাম পল। আমরা কি du বলে সম্বোধন করব?', needsReview: true, breakdown: [
-          { word: 'Ich', en: 'I', grammar: 'personal pronoun' },
-          { word: 'heiße', en: 'am called; my name is', grammar: 'verb, ich form' },
-          { word: 'Paul', en: 'Paul', grammar: 'first name' },
-          { word: 'Sagen', en: 'say', grammar: 'verb, here used to suggest a form of address' },
-          { word: 'wir', en: 'we', grammar: 'personal pronoun' },
-          { word: 'du', en: 'you', grammar: 'informal pronoun' }
-        ]
-      },
-      {
-        speaker: 'B', de: 'Ja, gern. Ich heiße Anna. Und du?', en: 'Yes, gladly. My name is Anna. And you? (informal)',
-        bn: 'হ্যাঁ, অবশ্যই। আমার নাম আন্না। আর তুমি?', breakdown: [
-          { word: 'Ja', en: 'yes', grammar: 'affirmative response' },
-          { word: 'gern', en: 'gladly', grammar: 'adverb' },
-          { word: 'Ich', en: 'I', grammar: 'personal pronoun' },
-          { word: 'heiße', en: 'am called; my name is', grammar: 'verb, ich form' },
-          { word: 'Anna', en: 'Anna', grammar: 'first name' },
-          { word: 'Und', en: 'and', grammar: 'conjunction' },
-          { word: 'du', en: 'you', grammar: 'informal pronoun' }
-        ]
-      },
-      {
-        speaker: 'A', de: 'Ich heiße Paul. Servus, Anna!', en: 'My name is Paul. Bye, Anna! (informal)',
-        bn: 'আমার নাম পল। বিদায়, আন্না! (অনানুষ্ঠানিক)', breakdown: [
-          { word: 'Ich', en: 'I', grammar: 'personal pronoun' },
-          { word: 'heiße', en: 'am called; my name is', grammar: 'verb, ich form' },
-          { word: 'Paul', en: 'Paul', grammar: 'first name' },
-          { word: 'Servus', en: 'hi; bye', grammar: 'informal greeting or farewell' },
-          { word: 'Anna', en: 'Anna', grammar: 'first name' }
-        ]
-      },
-      {
-        speaker: 'B', de: 'Servus, Paul!', en: 'Bye, Paul! (informal)',
-        bn: 'বিদায়, পল! (অনানুষ্ঠানিক)', breakdown: [
-          { word: 'Servus', en: 'hi; bye', grammar: 'informal greeting or farewell' },
-          { word: 'Paul', en: 'Paul', grammar: 'first name' }
-        ]
-      }
-    ],
-    microGrammar: [
-      {
-        point: '„Grüß Gott!“ – höfliche Begrüßung',
-        en: '“Grüß Gott!” is a polite greeting used in Austria.',
-        example: 'Grüß Gott, Frau Huber!',
-        bnExplanation: 'অস্ট্রিয়ায় এটি ভদ্রভাবে অভিবাদন জানানোর একটি প্রচলিত উপায়।'
-      },
-      {
-        point: 'Sie = formell; du = informell',
-        en: 'Use Sie for formal address and du for informal address.',
-        example: 'Wie heißen Sie? / Wie heißt du?',
-        bnExplanation: 'আনুষ্ঠানিকভাবে Sie, আর পরিচিত বা অনানুষ্ঠানিক কথায় du ব্যবহার হয়।'
-      }
-    ],
-    practice: {
-      warmupFromDay: 0,
-      mcq: [
-        { question: 'You walk into a small shop in Vienna and greet the shopkeeper, whom you do not know. What do you say?', options: ['Grüß Gott!', 'Servus, Paul!', 'Und du?'], answer: 0, explanation: '„Grüß Gott!“ is a polite greeting in Austria. „Servus“ is informal, and „Und du?“ uses the informal du.' },
-        { question: 'You want to ask a stranger\'s name politely (formal). Which question fits?', options: ['Wie heißt du?', 'Wie heißen Sie?', 'Und du?'], answer: 1, explanation: 'With Sie (formal) the verb is „heißen“: „Wie heißen Sie?“. „Wie heißt du?“ is informal.' },
-        { question: 'Complete the sentence: Ich ___ Anna.', options: ['heißen', 'heißt', 'heiße'], answer: 2, explanation: 'With ich the verb ends in -e: „Ich heiße Anna.“' },
-        { question: 'Anna and Paul have agreed to use du. Paul says goodbye informally. What fits?', options: ['Servus, Anna!', 'Grüß Gott, Frau Huber!', 'Wie heißen Sie?'], answer: 0, explanation: '„Servus“ can be an informal goodbye between people who use du.', needsReview: true },
-        { question: 'Which German word means “family name”?', options: ['der Vorname', 'die Sprache', 'der Familienname'], answer: 2, explanation: '„der Familienname“ is the family name; „der Vorname“ is the first name.' },
-        { question: 'What is the plural of „die Stadt“?', options: ['die Städte', 'die Stadten', 'die Stadts'], answer: 0, explanation: '„die Stadt“ → „die Städte“: the plural adds an umlaut and -e.' }
-      ],
-      articleMatch: [
-        { noun: 'Name', article: 'der' },
-        { noun: 'Sprache', article: 'die' },
-        { noun: 'Land', article: 'das' },
-        { noun: 'Stadt', article: 'die' }
-      ],
-      sentenceBuilder: [
-        { words: ['Ich', 'heiße', 'Anna'], answer: 'Ich heiße Anna.' },
-        { words: ['Wie', 'heißen', 'Sie'], answer: 'Wie heißen Sie?' }
-      ],
-      typedProduction: [
-        { prompt: 'Translate: Hello! (the polite Austrian greeting)', promptBn: 'অনুবাদ করুন: নমস্কার! (অস্ট্রিয়ার ভদ্র অভিবাদন)', answer: 'Grüß Gott!', acceptable: ['Grüß Gott'] },
-        { prompt: 'Fill in the blank (formal): Wie ___ Sie?', promptBn: 'শূন্যস্থান পূরণ করুন (আনুষ্ঠানিক): Wie ___ Sie?', answer: 'heißen', acceptable: [] },
-        { prompt: 'Translate: My name is Anna.', promptBn: 'অনুবাদ করুন: আমার নাম আন্না।', answer: 'Ich heiße Anna.', acceptable: ['Mein Name ist Anna.'] },
-        { prompt: 'Write the noun with its article: city', promptBn: 'আর্টিকেলসহ বিশেষ্যটি লিখুন: শহর', answer: 'die Stadt', acceptable: [] }
-      ],
-      speakingPrompts: ['Grüß Gott! Wie heißen Sie?', 'Ich heiße Anna. Und Sie?']
-    }
-  };
-
   const dayView = document.getElementById('day-view');
   const sidebar = document.getElementById('day-sidebar');
   const menuButton = document.getElementById('menu-button');
@@ -171,28 +14,8 @@
   const referenceBackdrop = document.getElementById('reference-backdrop');
   const referenceDrawer = document.getElementById('reference-drawer');
   const referenceClose = document.getElementById('reference-close');
-  let days = fallbackDays.map(function (entry, index) {
-    return {
-      day: index + 1,
-      week: index < 7 ? 1 : index < 14 ? 2 : index < 21 ? 3 : 4,
-      title: entry[0],
-      titleBn: entry[1],
-      grammarFocus: entry[2].split('|'),
-      vocabulary: index === 0 ? fallbackDayOne.vocabulary : [],
-      survivalChunks: index === 0 ? fallbackDayOne.survivalChunks : [],
-      dialogue: index === 0 ? fallbackDayOne.dialogue : [],
-      microGrammar: index === 0 ? fallbackDayOne.microGrammar : [],
-      practice: index === 0 ? fallbackDayOne.practice : {
-        warmupFromDay: index,
-        mcq: [],
-        articleMatch: [],
-        sentenceBuilder: [],
-        typedProduction: [],
-        speakingPrompts: []
-      },
-      review: [7, 14, 21, 30].includes(index + 1)
-    };
-  });
+  // Curriculum data comes from js/days-data.js, generated from data/days.json by scripts/build-data.js.
+  const days = Array.isArray(window.AustriaA1Days) && window.AustriaA1Days.length === 30 ? window.AustriaA1Days : null;
   let currentDay = 1;
   let completedDays = [];
   let storageNoticeTimer;
@@ -273,7 +96,14 @@
         number.textContent = String(day.day).padStart(2, '0');
         const title = document.createElement('span');
         title.className = 'day-title';
-        title.textContent = day.title;
+        const titleDe = document.createElement('span');
+        titleDe.lang = 'de';
+        titleDe.textContent = day.title;
+        const titleBn = document.createElement('span');
+        titleBn.className = 'day-title-bn';
+        titleBn.lang = 'bn';
+        titleBn.textContent = day.titleBn;
+        title.append(titleDe, titleBn);
         const status = document.createElement('span');
         status.className = 'completion-state';
         status.hidden = !completedDays.includes(day.day);
@@ -332,6 +162,7 @@
       if (word.article === 'das') card.classList.add('gender-das-border');
 
       const german = document.createElement('h3');
+      german.lang = 'de';
       if (word.article) {
         const article = document.createElement('span');
         article.className = 'gender-chip gender-' + word.article;
@@ -356,7 +187,7 @@
       if (word.austrianNote) {
         const variant = document.createElement('span');
         variant.className = 'variant-badge';
-        variant.textContent = '🇦🇹 Austrian variant';
+        variant.textContent = '🇦🇹 In Österreich';
         const note = document.createElement('p');
         note.textContent = word.austrianNote;
         card.append(variant, note);
@@ -645,7 +476,14 @@
       panel.setAttribute('aria-live', 'polite');
       panel.tabIndex = -1;
       panel.hidden = true;
-      item.append(german, speakerButton, english, bengali, panel);
+      item.append(german, speakerButton, english, bengali);
+      if (line.needsReview) {
+        const review = document.createElement('span');
+        review.className = 'review-tag';
+        review.textContent = 'Needs review';
+        item.append(document.createTextNode(' '), review);
+      }
+      item.append(panel);
       list.append(item);
     });
     section.append(list);
@@ -711,6 +549,7 @@
       card.className = 'chunk-card';
       const german = document.createElement('p');
       german.className = 'chunk-german';
+      german.lang = 'de';
       const strong = document.createElement('strong');
       strong.textContent = chunk.de;
       german.append(strong);
@@ -1153,6 +992,7 @@
       return;
     }
     let gotResult = false;
+    let handedOff = false;
     recognition.lang = recognitionLang;
     recognition.interimResults = false;
     recognition.maxAlternatives = 1;
@@ -1176,9 +1016,11 @@
     recognition.onerror = function (event) {
       const code = event && event.error;
       if (code === 'language-not-supported' && recognitionLang === 'de-AT') {
+        // Retry in de-DE. This recogniser's own "end" event still fires
+        // afterwards and must not touch the button or feedback.
+        handedOff = true;
         recognitionLang = 'de-DE';
         activeRecognition = null;
-        button.disabled = false;
         startRecognition(target, button, feedback);
         return;
       }
@@ -1194,6 +1036,7 @@
       }
     };
     recognition.onend = function () {
+      if (handedOff) return;
       if (activeRecognition === recognition) activeRecognition = null;
       button.disabled = false;
       if (!gotResult) setFeedback(feedback, 'info', 'Nothing was recognised. Try again.');
@@ -1321,16 +1164,20 @@
     completeButton.type = 'button';
     completeButton.textContent = completed ? 'Unmark as Completed' : 'Mark as Completed';
     completeButton.setAttribute('aria-pressed', String(completed));
+    // Update in place: re-rendering the day would wipe practice answers and drop focus.
     completeButton.addEventListener('click', function () {
-      if (completedDays.includes(day.day)) {
-        completedDays = completedDays.filter(function (number) { return number !== day.day; });
-      } else {
+      const nowCompleted = !completedDays.includes(day.day);
+      if (nowCompleted) {
         completedDays = completedDays.concat(day.day).sort(function (a, b) { return a - b; });
+      } else {
+        completedDays = completedDays.filter(function (number) { return number !== day.day; });
       }
       saveProgress();
-      renderSidebar();
+      completeButton.textContent = nowCompleted ? 'Unmark as Completed' : 'Mark as Completed';
+      completeButton.setAttribute('aria-pressed', String(nowCompleted));
+      const status = sidebar.querySelector('.day-link[data-day="' + day.day + '"] .completion-state');
+      if (status) status.hidden = !nowCompleted;
       updateProgress();
-      renderDay();
     });
 
     const navigation = document.createElement('div');
@@ -1354,12 +1201,24 @@
     updateChunkAudioAvailability();
     updateDialogueAudioAvailability();
     updateTranslationVisibility();
+    markCurrentDay();
+  }
 
+  function markCurrentDay() {
     sidebar.querySelectorAll('.day-link').forEach(function (button) {
       const isCurrent = Number(button.dataset.day) === currentDay;
       if (isCurrent) button.setAttribute('aria-current', 'page');
       else button.removeAttribute('aria-current');
     });
+  }
+
+  // After navigation, move focus to the new lesson title so keyboard and
+  // screen-reader users land on the new content instead of a removed button.
+  function focusLessonTitle() {
+    const title = dayView.querySelector('.lesson-title');
+    if (!title) return;
+    title.tabIndex = -1;
+    title.focus();
   }
 
   function isMobile() {
@@ -1374,11 +1233,11 @@
   }
 
   function selectDay(dayNumber) {
-    stopPlayback();
     currentDay = Math.max(1, Math.min(30, dayNumber));
     renderDay();
     setHash(currentDay, false);
     if (isMobile()) closeMenu(false);
+    focusLessonTitle();
   }
 
   function openReference() {
@@ -1427,7 +1286,11 @@
   referenceButton.addEventListener('click', openReference);
   referenceClose.addEventListener('click', function () { closeReference(true); });
   document.addEventListener('keydown', function (event) {
-    trapReferenceFocus(event);
+    if (!referenceBackdrop.hidden) {
+      // While the modal drawer is open, keys belong to it only.
+      trapReferenceFocus(event);
+      return;
+    }
     if (event.key === 'Escape' && activeBreakdown) {
       event.preventDefault();
       activeBreakdown.close(true);
@@ -1436,8 +1299,12 @@
     if (event.key === 'Escape' && sidebar.classList.contains('is-open')) closeMenu(true);
   });
   window.addEventListener('hashchange', function () {
-    currentDay = getDayFromHash();
-    if (window.location.hash !== '#day-' + currentDay) setHash(currentDay, true);
+    if (!days) return;
+    const requested = getDayFromHash();
+    if (window.location.hash !== '#day-' + requested) setHash(requested, true);
+    // selectDay already rendered this day; only render for back/forward or manual hash edits.
+    if (requested === currentDay && dayView.querySelector('.lesson-title')) return;
+    currentDay = requested;
     renderDay();
   });
 
@@ -1457,6 +1324,14 @@
     updateDialogueAudioAvailability();
   }
 
+  if (!days) {
+    const message = document.createElement('p');
+    message.className = 'section-empty';
+    message.textContent = 'The lesson data could not be loaded. Check that js/days-data.js is present next to index.html.';
+    dayView.replaceChildren(message);
+    return;
+  }
+
   completedDays = readProgress();
   renderSidebar();
   updateProgress();
@@ -1469,19 +1344,4 @@
   } else if (window.speechSynthesis) {
     window.speechSynthesis.onvoiceschanged = refreshVoice;
   }
-
-  fetch('data/days.json')
-    .then(function (response) {
-      if (!response.ok) throw new Error('Curriculum data is unavailable.');
-      return response.json();
-    })
-    .then(function (loadedDays) {
-      if (!Array.isArray(loadedDays) || loadedDays.length !== 30) return;
-      days = loadedDays;
-      renderSidebar();
-      renderDay();
-    })
-    .catch(function () {
-      // The compact curriculum fallback supports direct file:// use when fetch is restricted.
-    });
 }());
