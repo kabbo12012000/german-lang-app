@@ -2,7 +2,9 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.resolve(__dirname, '..');
-const daysPath = path.join(root, 'data', 'days.json');
+// Optional argument: another days JSON file to check (used while drafting content).
+const customPath = process.argv[2] && !process.argv[2].startsWith('--') ? path.resolve(process.argv[2]) : null;
+const daysPath = customPath || path.join(root, 'data', 'days.json');
 const decisionsPath = path.join(root, 'docs', 'DECISIONS.md');
 const errors = [];
 const requiredDayFields = [
@@ -41,6 +43,9 @@ const practiceArrayFields = [
   'speakingPrompts'
 ];
 const reviewDays = new Set([7, 14, 21, 30]);
+// Shared with js/app.js: letters incl. umlauts, hyphenated words kept whole (E-Mail, U-Bahn).
+const WORD_PATTERN = /[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*/g;
+
 
 let days;
 try {
@@ -228,7 +233,57 @@ if (!Array.isArray(days)) {
     }
 
     validatePractice(entry.practice, expectedDay);
+    validateFilledDay(entry, expectedDay, days.slice(0, index + 1));
   }
+}
+
+function validateFilledDay(entry, dayNumber, daysSoFar) {
+  if (!Array.isArray(entry.vocabulary) || entry.vocabulary.length === 0) return;
+  const label = `day ${dayNumber}`;
+  const p = entry.practice || {};
+  const ranges = [
+    ['vocabulary', entry.vocabulary, 8, 12],
+    ['survivalChunks', entry.survivalChunks, 2, 3],
+    ['dialogue lines', entry.dialogue, 4, 10],
+    ['microGrammar points', entry.microGrammar, 2, 3],
+    ['practice.mcq', p.mcq, 6, 10],
+    ['practice.articleMatch', p.articleMatch, 4, 8],
+    ['practice.sentenceBuilder', p.sentenceBuilder, 2, 4],
+    ['practice.typedProduction', p.typedProduction, 4, 8],
+    ['practice.speakingPrompts', p.speakingPrompts, 2, 4]
+  ];
+  for (const [name, list, min, max] of ranges) {
+    const count = Array.isArray(list) ? list.length : 0;
+    if (count < min || count > max) errors.push(`${label} needs ${min}–${max} ${name}; found ${count}.`);
+  }
+
+  // Article Match nouns must be taught (this day or earlier) with the same article.
+  const taught = new Map();
+  daysSoFar.forEach((day) => (day.vocabulary || []).forEach((word) => {
+    if (word && word.article) taught.set(word.de, word.article);
+  }));
+  (p.articleMatch || []).forEach((item, i) => {
+    if (!item) return;
+    if (!taught.has(item.noun)) errors.push(`${label} articleMatch ${i + 1} "${item.noun}" is not in the vocabulary of this or an earlier day.`);
+    else if (taught.get(item.noun) !== item.article) errors.push(`${label} articleMatch ${i + 1} "${item.noun}" has article "${item.article}" but the vocabulary says "${taught.get(item.noun)}".`);
+  });
+
+  // Every dialogue word has a breakdown entry.
+  (entry.dialogue || []).forEach((line, i) => {
+    if (!line || typeof line.de !== 'string') return;
+    const known = new Set((Array.isArray(line.breakdown) ? line.breakdown : []).map((b) => String(b.word).toLocaleLowerCase('de')));
+    const missing = (line.de.match(WORD_PATTERN) || []).filter((w) => !known.has(w.toLocaleLowerCase('de')));
+    if (missing.length) errors.push(`${label} dialogue line ${i + 1} has no breakdown for: ${[...new Set(missing)].join(', ')}.`);
+  });
+
+  // Flagged items must say what to review.
+  (function walk(value, where) {
+    if (Array.isArray(value)) value.forEach((v, i) => walk(v, `${where}[${i}]`));
+    else if (value && typeof value === 'object') {
+      if (value.needsReview === true && !isNonEmptyString(value.reviewNote)) errors.push(`${label} ${where} has needsReview but no "reviewNote".`);
+      Object.entries(value).forEach(([k, v]) => { if (k !== 'breakdown') walk(v, where ? `${where}.${k}` : k); });
+    }
+  }(entry, ''));
 }
 
 function isNonEmptyString(value) {
@@ -310,10 +365,11 @@ function validatePractice(practice, dayNumber) {
 }
 
 // js/days-data.js is generated from data/days.json and is what the browser loads.
-try {
+if (!customPath) try {
   const generated = fs.readFileSync(path.join(root, 'js', 'days-data.js'), 'utf8');
   const start = generated.indexOf('window.AustriaA1Days = ');
-  const end = generated.lastIndexOf(';');
+  const wordlistAt = generated.indexOf('window.AustriaA1Wordlist = ');
+  const end = generated.lastIndexOf(';', wordlistAt === -1 ? generated.length : wordlistAt);
   if (start === -1 || end <= start) throw new Error('unexpected file format');
   const embedded = JSON.parse(generated.slice(start + 'window.AustriaA1Days = '.length, end));
   if (JSON.stringify(embedded) !== JSON.stringify(days)) {
@@ -335,4 +391,4 @@ console.log('PASS: review flags match days 7, 14, 21, and 30.');
 console.log('PASS: all required day and practice schema fields are present.');
 console.log('PASS: every mcq has options and an in-range answer index; every typed item has an answer.');
 console.log('PASS: article-match, sentence-builder, and speaking-prompt items are well formed.');
-console.log('PASS: js/days-data.js matches data/days.json.');
+if (!customPath) console.log('PASS: js/days-data.js matches data/days.json.');

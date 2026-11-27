@@ -420,9 +420,10 @@
       speakerLabel.textContent = line.speaker + ':';
       german.append(speakerLabel, document.createTextNode(' '));
       const breakdowns = Array.isArray(line.breakdown) ? line.breakdown : [];
-      const tokens = line.de.match(/[A-Za-zÄÖÜäöüß]+|[^A-Za-zÄÖÜäöüß]+/g) || [];
+      // Same word pattern as scripts/validate-days.js: hyphenated words (E-Mail, U-Bahn) stay whole.
+      const tokens = line.de.match(/[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*|[^A-Za-zÄÖÜäöüß]+/g) || [];
       tokens.forEach(function (token) {
-        if (/^[A-Za-zÄÖÜäöüß]+$/.test(token)) {
+        if (/^[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*$/.test(token)) {
           const button = document.createElement('button');
           button.type = 'button';
           button.className = 'word-button';

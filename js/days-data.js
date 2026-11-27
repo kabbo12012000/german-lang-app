@@ -81,7 +81,8 @@ window.AustriaA1Days = [
         "en": "hello; goodbye (informal)",
         "bnNote": "হ্যালো; বিদায় (অনানুষ্ঠানিক)",
         "austrianNote": "An informal greeting or farewell commonly heard in Austria.",
-        "needsReview": true
+        "needsReview": true,
+        "reviewNote": "Verify the regional scope of Servus and its use as both greeting and farewell."
       }
     ],
     "survivalChunks": [
@@ -186,6 +187,7 @@ window.AustriaA1Days = [
         "en": "My name is Paul. Shall we use du (the informal form of address)?",
         "bn": "আমার নাম পল। আমরা কি du বলে সম্বোধন করব?",
         "needsReview": true,
+        "reviewNote": "Check that „Sagen wir du?“ is a natural informal way to propose switching from Sie to du.",
         "breakdown": [
           {
             "word": "Ich",
@@ -225,6 +227,7 @@ window.AustriaA1Days = [
         "en": "Yes, gladly. My name is Anna. And you? (informal)",
         "bn": "হ্যাঁ, অবশ্যই। আমার নাম আন্না। আর তুমি?",
         "needsReview": true,
+        "reviewNote": "Lines 4–5 repeat both names already given in lines 2–3; decide whether to drop the repeated introductions.",
         "breakdown": [
           {
             "word": "Ja",
@@ -371,7 +374,8 @@ window.AustriaA1Days = [
           ],
           "answer": 0,
           "explanation": "„Servus“ can be an informal goodbye between people who use du.",
-          "needsReview": true
+          "needsReview": true,
+          "reviewNote": "Depends on the same Servus greeting/farewell usage as the Day 1 vocabulary item."
         },
         {
           "question": "Which German word means “family name”?",
@@ -1141,3 +1145,4 @@ window.AustriaA1Days = [
     "review": true
   }
 ];
+window.AustriaA1Wordlist = [];
