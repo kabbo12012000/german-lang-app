@@ -429,9 +429,11 @@
           button.className = 'word-button';
           button.textContent = token;
           button.setAttribute('aria-label', 'Break down ' + token);
-          const breakdown = breakdowns.find(function (entry) {
-            return entry.word.toLocaleLowerCase() === token.toLocaleLowerCase();
-          });
+          // Exact case first, so "Sie" (you) and "sie" (she/it) in one line keep their own entries.
+          const breakdown = breakdowns.find(function (entry) { return entry.word === token; })
+            || breakdowns.find(function (entry) {
+              return entry.word.toLocaleLowerCase() === token.toLocaleLowerCase();
+            });
           button.addEventListener('click', function () {
             renderBreakdown(item.querySelector('.breakdown-panel'), button, token, breakdown);
           });
@@ -1269,7 +1271,38 @@
     return;
   }
 
+  // Quick Reference wordlist, generated from vocabulary items with a germanyTerm.
+  function renderWordlist() {
+    const container = document.getElementById('wordlist');
+    if (!container) return;
+    const entries = Array.isArray(window.AustriaA1Wordlist) ? window.AustriaA1Wordlist : [];
+    if (!entries.length) {
+      const empty = document.createElement('p');
+      empty.textContent = 'No entries yet.';
+      container.replaceChildren(empty);
+      return;
+    }
+    const table = document.createElement('table');
+    table.className = 'wordlist-table';
+    const head = document.createElement('thead');
+    head.innerHTML = '<tr><th scope="col">🇦🇹 Austria</th><th scope="col">Germany</th><th scope="col">English</th><th scope="col">Day</th></tr>';
+    const body = document.createElement('tbody');
+    entries.forEach(function (entry) {
+      const row = document.createElement('tr');
+      [[entry.austria, 'de'], [entry.germany, 'de'], [entry.en, 'en'], [String(entry.day), null]].forEach(function (cell) {
+        const td = document.createElement('td');
+        td.textContent = cell[0];
+        if (cell[1]) td.lang = cell[1];
+        row.append(td);
+      });
+      body.append(row);
+    });
+    table.append(head, body);
+    container.replaceChildren(table);
+  }
+
   completedDays = readProgress();
+  renderWordlist();
   renderSidebar();
   updateProgress();
   currentDay = getDayFromHash();

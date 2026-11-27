@@ -26,6 +26,8 @@ check('"Hallo" gets generic feedback with the expected answer', practice.checkTy
 check('"heissen" matches "heißen"', practice.isAccepted('heissen', heissen), true);
 check('"ICH HEISSE ANNA" matches', practice.isAccepted('ICH HEISSE ANNA', name), true);
 check('acceptable variant "mein name ist anna" matches', practice.isAccepted('mein name ist anna', name), true);
+check('inner comma ignored: "Ja gern" matches "Ja, gern."', practice.isAccepted('Ja gern', { answer: 'Ja, gern.' }), true);
+check('sentence builder with inner comma matches', practice.sentenceMatches(['Ja', 'gern'], { answer: 'Ja, gern.' }), true);
 check('empty input is not accepted', practice.checkTyped('   ', name).kind, 'empty');
 
 console.log('\nTargeted feedback:');
@@ -53,7 +55,7 @@ const warmup = practice.buildWarmup(days[0]);
 check('Day 2 warm-up has 1–2 questions', warmup.length >= 1 && warmup.length <= 2, true);
 const covered = warmup.reduce((sum, q) => sum + (q.type === 'article' ? q.items.length : 1), 0);
 check('Day 2 warm-up covers 3–5 Day 1 items', covered >= 3 && covered <= 5, true);
-check('empty previous day gives no warm-up', practice.buildWarmup(days[1]).length, 0);
+check('empty previous day gives no warm-up', practice.buildWarmup({ day: 99, vocabulary: [] }).length, 0);
 
 if (failures) {
   console.error(`\n${failures} check(s) failed.`);

@@ -15,15 +15,14 @@
     'ein', 'eine', 'einen', 'einem', 'einer', 'eines'
   ]);
 
-  // Lower-case, trim, collapse spaces, drop trailing punctuation.
+  // Lower-case, ignore punctuation (trailing and inner, e.g. commas), collapse spaces.
   function basicForm(text) {
     return String(text == null ? '' : text)
       .normalize('NFC')
       .toLocaleLowerCase('de')
       .replace(/[„“”"']/g, '')
+      .replace(/[.!?,;:…]/gu, ' ')
       .replace(/\s+/g, ' ')
-      .trim()
-      .replace(/[\s.!?,;:…]+$/u, '')
       .trim();
   }
 

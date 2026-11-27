@@ -83,7 +83,10 @@ function checkContent(days, options = {}) {
 
     // Forbidden facts (any language).
     every.forEach(({ where, text }) => {
-      if (/Deka\s*(=|is|equals|ist|means)\s*100\s*g/i.test(text) || /\b(1|ein|one)\s+Deka\s*(=|is|equals|ist)\s*100/i.test(text)) err(n, `Deka given as 100 g in ${where}: "${text}"`);
+      // "Deka = 100 g" is wrong unless the amount is ten (zehn Deka = 100 g is correct).
+      for (const match of text.matchAll(/(\S+)?\s*Deka\s*(=|is|equals|ist|means|sind|are)\s*100\s*g/gi)) {
+        if (!/^(zehn|10|ten)$/i.test((match[1] || '').replace(/[^\p{L}\d]/gu, ''))) err(n, `Deka given as 100 g in ${where}: "${text}"`);
+      }
       if (/Topfen/i.test(text) && /cream cheese|Frischkäse/i.test(text) && !NEGATION.test(text)) err(n, `Topfen paired with cream cheese/Frischkäse in ${where}: "${text}"`);
       if (/halb drei/i.test(text) && /3[:.]30/.test(text) && !NEGATION.test(text)) err(n, `"halb drei" paired with 3:30 in ${where}: "${text}"`);
       if (/\b110\b/.test(text)) err(n, `110 (German police number) appears in ${where}: "${text}"`);
