@@ -213,6 +213,28 @@
         background: #fff7da;
         box-shadow: 0 6px 24px #17202a22;
       }
+      .voice-notice {
+        position: fixed;
+        z-index: 19;
+        left: 1rem;
+        bottom: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: .6rem 1rem;
+        max-width: min(34rem, calc(100vw - 2rem));
+        padding: .8rem 1rem;
+        border: 1px solid #93c5fd;
+        border-radius: .6rem;
+        color: #1e3a5f;
+        background: #eff6ff;
+        box-shadow: 0 6px 24px #17202a22;
+      }
+      .voice-notice[hidden] { display: none; }
+      .voice-notice p { flex: 1 1 16rem; margin: 0; line-height: 1.5; }
+      .audio-bar { display: grid; gap: .35rem; margin: 1.25rem 0; padding: .75rem 1rem; border: 1px solid #dfe5eb; border-radius: .65rem; background: #f9fbfd; }
+      .audio-bar .audio-note { margin: 0 !important; }
+      .audio-note[hidden] { display: none; }
       .drawer-backdrop {
         position: fixed;
         z-index: 10;
@@ -303,6 +325,10 @@
     <div class="storage-notice" id="storage-notice" role="status" aria-live="polite" hidden>
       Progress is available for this visit, but could not be saved in this browser.
     </div>
+    <div class="voice-notice" id="voice-notice" role="status" lang="bn" hidden>
+      <p>এই ভয়েসটি Deutschland-Deutsch; অস্ট্রিয়ান উচ্চারণ (বিশেষ করে ei/ai ও vowel-length-এর পার্থক্য) আলাদা হতে পারে।</p>
+      <button class="button" id="voice-notice-close" type="button" lang="en">Close</button>
+    </div>
     <div class="drawer-backdrop" id="reference-backdrop" hidden>
       <section class="reference-drawer" id="reference-drawer" role="dialog" aria-modal="true" aria-labelledby="reference-title" tabindex="-1">
         <div class="drawer-header">
@@ -329,6 +355,7 @@
       </section>
     </div>
     <script src="js/days-data.js"></script>
+    <script src="js/audio.js"></script>
     <script src="js/practice-utils.js"></script>
     <script src="js/app.js"></script>
   </body>

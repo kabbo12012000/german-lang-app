@@ -19,13 +19,13 @@
   let currentDay = 1;
   let completedDays = [];
   let storageNoticeTimer;
-  let selectedVoice = null;
-  let selectedPlaybackRate = 1;
+  // All speech playback goes through js/audio.js.
+  const audio = window.AustriaA1Audio;
+  const voiceNotice = document.getElementById('voice-notice');
+  const voiceNoticeClose = document.getElementById('voice-notice-close');
+  const VOICE_NOTICE_KEY = 'austriaA1.voiceNoticeShown';
+  let voiceNoticeShownInMemory = false;
   const translationVisibility = { en: false, bn: false };
-  const voiceFallbackNotice = 'এই ভয়েসটি Deutschland-Deutsch; অস্ট্রিয়ান উচ্চারণ (বিশেষ করে ei/ai ও vowel-length-এর পার্থক্য) আলাদা হতে পারে।';
-  let dialogueSequenceToken = 0;
-  let dialoguePauseTimer = null;
-  let dialogueSequenceActive = false;
   let activeBreakdown = null;
 
   function showStorageNotice() {
@@ -176,7 +176,8 @@
       const bengali = document.createElement('p');
       bengali.lang = 'bn';
       bengali.textContent = word.bnNote;
-      card.append(german, english, bengali);
+      const spoken = (word.article ? word.article + ' ' : '') + word.de;
+      card.append(german, english, bengali, makeSpeakerButton(spoken, 'Play ' + spoken));
 
       if (word.article) {
         const plural = document.createElement('p');
@@ -204,82 +205,103 @@
     return section;
   }
 
-  function makeUtterance(text) {
-    if (!selectedVoice || !window.speechSynthesis || !window.SpeechSynthesisUtterance) return null;
-    const utterance = new window.SpeechSynthesisUtterance(text);
-    utterance.voice = selectedVoice;
-    utterance.lang = selectedVoice.lang;
-    utterance.rate = selectedPlaybackRate;
-    return utterance;
-  }
-
-  function updateDialoguePlaybackControls() {
-    const playButton = dayView.querySelector('#play-full-dialogue');
-    const stopButton = dayView.querySelector('#stop-dialogue');
-    if (playButton) playButton.disabled = !selectedVoice;
-    if (stopButton) stopButton.disabled = !dialogueSequenceActive;
-  }
-
   function stopPlayback() {
-    dialogueSequenceToken += 1;
-    if (dialoguePauseTimer !== null) {
-      window.clearTimeout(dialoguePauseTimer);
-      dialoguePauseTimer = null;
-    }
-    dialogueSequenceActive = false;
-    if (window.speechSynthesis && typeof window.speechSynthesis.cancel === 'function') {
-      window.speechSynthesis.cancel();
-    }
-    updateDialoguePlaybackControls();
+    audio.stop();
+    updateAudioControls();
   }
 
   function speakText(text) {
-    stopPlayback();
-    const utterance = makeUtterance(text);
-    if (utterance) window.speechSynthesis.speak(utterance);
+    audio.speak(text);
+    updateAudioControls();
   }
 
   function playFullDialogue() {
     const lines = days[currentDay - 1].dialogue;
-    if (!selectedVoice || !lines.length) return;
-    stopPlayback();
-    const sequenceToken = dialogueSequenceToken;
-    dialogueSequenceActive = true;
-    updateDialoguePlaybackControls();
+    if (!lines.length) return;
+    audio.speakSequence(lines.map(function (line) { return line.de; }), { onDone: updateAudioControls });
+    updateAudioControls();
+  }
 
-    function playLine(index) {
-      if (sequenceToken !== dialogueSequenceToken || !dialogueSequenceActive) return;
-      if (index >= lines.length) {
-        dialogueSequenceActive = false;
-        dialogueSequenceToken += 1;
-        updateDialoguePlaybackControls();
-        return;
-      }
-      const utterance = makeUtterance(lines[index].de);
-      if (!utterance) {
-        stopPlayback();
-        return;
-      }
-      utterance.onend = function () {
-        if (sequenceToken !== dialogueSequenceToken || !dialogueSequenceActive) return;
-        if (index + 1 === lines.length) {
-          dialogueSequenceActive = false;
-          dialogueSequenceToken += 1;
-          updateDialoguePlaybackControls();
-          return;
-        }
-        dialoguePauseTimer = window.setTimeout(function () {
-          dialoguePauseTimer = null;
-          playLine(index + 1);
-        }, 350);
-      };
-      utterance.onerror = function () {
-        if (sequenceToken === dialogueSequenceToken) stopPlayback();
-      };
-      window.speechSynthesis.speak(utterance);
+  // One place that syncs every audio control with the audio module's state.
+  function updateAudioControls() {
+    const available = audio.isAvailable();
+    dayView.querySelectorAll('[data-audio]').forEach(function (button) { button.hidden = !available; });
+    dayView.querySelectorAll('.audio-unavailable').forEach(function (note) { note.hidden = available; });
+    const playButton = dayView.querySelector('#play-full-dialogue');
+    const stopButton = dayView.querySelector('#stop-dialogue');
+    if (playButton) playButton.disabled = !available;
+    if (stopButton) stopButton.disabled = !audio.isSequenceActive();
+    dayView.querySelectorAll('[data-rate]').forEach(function (button) {
+      button.setAttribute('aria-pressed', String(Number(button.dataset.rate) === audio.getRate()));
+    });
+  }
+
+  function hasSeenVoiceNotice() {
+    try {
+      return window.sessionStorage.getItem(VOICE_NOTICE_KEY) === '1' || voiceNoticeShownInMemory;
+    } catch (error) {
+      return voiceNoticeShownInMemory;
     }
+  }
 
-    playLine(0);
+  function rememberVoiceNotice() {
+    voiceNoticeShownInMemory = true;
+    try { window.sessionStorage.setItem(VOICE_NOTICE_KEY, '1'); } catch (error) { /* memory only */ }
+  }
+
+  // Shown once per session, only when the best voice is de-DE or de-CH.
+  function maybeShowVoiceNotice() {
+    if (!voiceNotice || audio.voiceKind() !== 'non-austrian' || hasSeenVoiceNotice()) return;
+    rememberVoiceNotice();
+    voiceNotice.hidden = false;
+  }
+
+  function makeSpeakerButton(text, label, visibleText) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'speaker-button';
+    button.dataset.audio = 'true';
+    button.setAttribute('aria-label', label);
+    button.textContent = visibleText || '🔊 Play';
+    button.hidden = !audio.isAvailable();
+    button.addEventListener('click', function () { speakText(text); });
+    return button;
+  }
+
+  function renderAudioBar() {
+    const bar = document.createElement('section');
+    bar.className = 'audio-bar';
+    bar.setAttribute('aria-label', 'Audio settings');
+    const speed = document.createElement('div');
+    speed.className = 'speed-controls';
+    speed.setAttribute('role', 'group');
+    speed.setAttribute('aria-label', 'Playback speed for all audio');
+    const label = document.createElement('span');
+    label.textContent = 'Audio speed:';
+    speed.append(label);
+    [{ rate: 1, label: '1.0x' }, { rate: 0.75, label: '0.75x' }].forEach(function (option) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'button toggle-button';
+      button.textContent = option.label;
+      button.dataset.rate = String(option.rate);
+      button.setAttribute('aria-label', 'Playback speed ' + option.label);
+      button.setAttribute('aria-pressed', String(audio.getRate() === option.rate));
+      button.addEventListener('click', function () {
+        audio.setRate(option.rate);
+        updateAudioControls();
+      });
+      speed.append(button);
+    });
+    const note = document.createElement('p');
+    note.className = 'audio-note';
+    note.textContent = 'Audio uses the German voices installed on your device, so availability and quality vary by browser.';
+    const unavailable = document.createElement('p');
+    unavailable.className = 'audio-note audio-unavailable';
+    unavailable.textContent = 'No German voice is available in this browser, so the play buttons are hidden.';
+    unavailable.hidden = audio.isAvailable();
+    bar.append(speed, note, unavailable);
+    return bar;
   }
 
   function updateTranslationVisibility() {
@@ -337,14 +359,6 @@
     heading.textContent = 'Dialogue';
     section.append(heading);
 
-    const voiceNotice = document.createElement('p');
-    voiceNotice.className = 'audio-note voice-fallback-notice';
-    voiceNotice.setAttribute('role', 'status');
-    voiceNotice.setAttribute('aria-live', 'polite');
-    voiceNotice.textContent = voiceFallbackNotice;
-    voiceNotice.hidden = true;
-    section.append(voiceNotice);
-
     if (!Array.isArray(day.dialogue) || day.dialogue.length === 0) {
       section.append(createEmptyMessage());
       return section;
@@ -373,32 +387,7 @@
       translationControls.append(button);
     });
 
-    const speedControls = document.createElement('div');
-    speedControls.className = 'speed-controls';
-    speedControls.setAttribute('role', 'group');
-    speedControls.setAttribute('aria-label', 'Playback speed');
-    const speedLabel = document.createElement('span');
-    speedLabel.textContent = 'Speed:';
-    speedControls.append(speedLabel);
-    [
-      { rate: 1, label: '1.0x' },
-      { rate: 0.75, label: '0.75x' }
-    ].forEach(function (speed) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'button toggle-button';
-      button.textContent = speed.label;
-      button.setAttribute('aria-label', 'Playback speed ' + speed.label);
-      button.setAttribute('aria-pressed', String(selectedPlaybackRate === speed.rate));
-      button.addEventListener('click', function () {
-        selectedPlaybackRate = speed.rate;
-        speedControls.querySelectorAll('button').forEach(function (control) {
-          control.setAttribute('aria-pressed', String(Number(control.textContent.replace('x', '')) === selectedPlaybackRate));
-        });
-      });
-      speedControls.append(button);
-    });
-    toolbar.append(translationControls, speedControls);
+    toolbar.append(translationControls);
 
     const actions = document.createElement('div');
     actions.className = 'dialogue-actions';
@@ -451,12 +440,7 @@
         }
       });
 
-      const speakerButton = document.createElement('button');
-      speakerButton.type = 'button';
-      speakerButton.className = 'speaker-button';
-      speakerButton.setAttribute('aria-label', 'Play line ' + (index + 1) + ', Speaker ' + line.speaker);
-      speakerButton.textContent = '🔊 Play line ' + (index + 1);
-      speakerButton.addEventListener('click', function () { speakText(line.de); });
+      const speakerButton = makeSpeakerButton(line.de, 'Play line ' + (index + 1) + ', Speaker ' + line.speaker, '🔊 Play line ' + (index + 1));
       const english = document.createElement('p');
       english.className = 'line-translation';
       english.dataset.translation = 'en';
@@ -487,7 +471,7 @@
       list.append(item);
     });
     section.append(list);
-    updateDialoguePlaybackControls();
+    updateAudioControls();
     return section;
   }
 
@@ -558,44 +542,13 @@
       const bengali = document.createElement('p');
       bengali.lang = 'bn';
       bengali.textContent = chunk.bn;
-      const speaker = document.createElement('button');
-      speaker.className = 'speaker-button';
-      speaker.type = 'button';
-      speaker.setAttribute('aria-label', 'Play German audio: ' + chunk.de);
-      speaker.textContent = '🔊 Play';
-      speaker.hidden = !selectedVoice;
-      speaker.addEventListener('click', function () {
-        speakText(chunk.de);
-      });
-      const audioNote = document.createElement('p');
-      audioNote.className = 'audio-note';
-      audioNote.textContent = 'Speaker playback is unavailable: no German voice is installed.';
-      audioNote.hidden = Boolean(selectedVoice);
-      card.append(german, english, bengali, speaker, audioNote);
+      const speaker = makeSpeakerButton(chunk.de, 'Play ' + chunk.de);
+      card.append(german, english, bengali, speaker);
       item.append(card);
       list.append(item);
     });
     section.append(list);
     return section;
-  }
-
-  function updateChunkAudioAvailability() {
-    const voice = selectedVoice;
-    dayView.querySelectorAll('.chunk-card .speaker-button').forEach(function (button) {
-      button.hidden = !voice;
-      const note = button.parentElement.querySelector('.audio-note');
-      if (note) note.hidden = Boolean(voice);
-    });
-  }
-
-  function updateDialogueAudioAvailability() {
-    dayView.querySelectorAll('.dialogue-line .speaker-button').forEach(function (button) {
-      button.hidden = !selectedVoice;
-    });
-    dayView.querySelectorAll('.voice-fallback-notice').forEach(function (notice) {
-      notice.hidden = !selectedVoice || /^de-AT$/i.test(selectedVoice.lang);
-    });
-    updateDialoguePlaybackControls();
   }
 
   /* ---------- Practice modes ---------- */
@@ -1196,10 +1149,9 @@
     next.addEventListener('click', function () { selectDay(day.day + 1); });
     navigation.append(previous, next);
     actions.append(completeButton, navigation);
-    dayView.append(focusSection, renderVocabulary(day), renderSurvivalChunks(day), renderDialogue(day), renderMicroGrammar(day), renderPractice(day));
+    dayView.append(focusSection, renderAudioBar(), renderVocabulary(day), renderSurvivalChunks(day), renderDialogue(day), renderMicroGrammar(day), renderPractice(day));
     dayView.append(actions);
-    updateChunkAudioAvailability();
-    updateDialogueAudioAvailability();
+    updateAudioControls();
     updateTranslationVisibility();
     markCurrentDay();
   }
@@ -1308,22 +1260,6 @@
     renderDay();
   });
 
-  function refreshVoice() {
-    if (!window.speechSynthesis || typeof window.speechSynthesis.getVoices !== 'function') {
-      selectedVoice = null;
-      updateChunkAudioAvailability();
-      updateDialogueAudioAvailability();
-      return;
-    }
-    const voices = window.speechSynthesis.getVoices();
-    selectedVoice = voices.find(function (voice) { return /^de-AT$/i.test(voice.lang); })
-      || voices.find(function (voice) { return /^de-DE$/i.test(voice.lang); })
-      || voices.find(function (voice) { return /^de-CH$/i.test(voice.lang); })
-      || null;
-    updateChunkAudioAvailability();
-    updateDialogueAudioAvailability();
-  }
-
   if (!days) {
     const message = document.createElement('p');
     message.className = 'section-empty';
@@ -1338,10 +1274,12 @@
   currentDay = getDayFromHash();
   if (window.location.hash !== '#day-' + currentDay) setHash(currentDay, true);
   renderDay();
-  refreshVoice();
-  if (window.speechSynthesis && typeof window.speechSynthesis.addEventListener === 'function') {
-    window.speechSynthesis.addEventListener('voiceschanged', refreshVoice);
-  } else if (window.speechSynthesis) {
-    window.speechSynthesis.onvoiceschanged = refreshVoice;
+  if (voiceNoticeClose) {
+    voiceNoticeClose.addEventListener('click', function () { voiceNotice.hidden = true; });
   }
+  audio.onVoiceChange(function () {
+    updateAudioControls();
+    maybeShowVoiceNotice();
+  });
+  audio.init();
 }());

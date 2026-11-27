@@ -146,3 +146,13 @@ The builder instructions are not treated as conflicting requirements.
 - Speaking check: after a de-AT → de-DE retry, the first recogniser’s late `end` event no longer overwrites “Listening…” or re-enables the button.
 - Answered MCQ options keep full text contrast (CSS specificity fix).
 - The validator also checks vocabulary `de`/`en`/`bnNote` and survival-chunk `de`/`en`/`bn`.
+
+## Build Step 7 decisions
+
+- `js/audio.js` (`window.AustriaA1Audio`) is the only code that touches `speechSynthesis`. It waits for `voiceschanged`, picks de-AT → de-DE → de-CH (also matching underscore spellings such as `de_AT`), cancels current speech before new speech, and runs Full Dialogue as a cancellable sequence. The old voice logic in `js/app.js` was removed.
+- Every playback control uses it: vocabulary cards (new speaker button that says the article and noun, e.g. "der Name"), survival chunks, dialogue lines, and Full Dialogue.
+- One "Audio speed" control (1.0x / 0.75x) sits at the top of the day view and applies to every button. It is kept in memory for the page session, so it survives day changes but not a reload.
+- With no German voice, every play button is hidden and the audio bar shows one note, instead of a note on every card.
+- The Bengali voice notice is a dismissible banner shown at most once per browser session (`sessionStorage` key `austriaA1.voiceNoticeShown`, with an in-memory fallback). The per-dialogue copy from Step 5 was removed.
+- The audio bar says audio depends on installed voices. There is no offline-audio claim.
+
