@@ -156,3 +156,27 @@ The builder instructions are not treated as conflicting requirements.
 - The Bengali voice notice is a dismissible banner shown at most once per browser session (`sessionStorage` key `austriaA1.voiceNoticeShown`, with an in-memory fallback). The per-dialogue copy from Step 5 was removed.
 - The audio bar says audio depends on installed voices. There is no offline-audio claim.
 
+## Build Step 8 decisions (content)
+
+- All 30 days were written in four batches (Week 1: Days 2–7; Week 2: 8–14; Week 3: 15–21; Week 4: 22–30), each merged and committed separately after passing every check. Day 1 was kept from the pilot. Day 30 was written last so its review vocabulary could draw on the whole course. The user's request for Steps 7–10 in one go was treated as approval to continue between batches; each batch was still checked and committed on its own.
+- Quotas per day (enforced by the validator): 8–12 vocabulary items, 2–3 survival chunks, one dialogue of 4–10 lines, 2–3 micro-grammar points, 6–10 MCQs, 4–8 article-match nouns, 2–4 sentence-builder items, 4–8 typed items, and 2–4 speaking prompts.
+- `scripts/check-content.js` automates the Step 8 grep checks and the sequencing rule. Modals: können/möchten from Day 4, mögen from Day 12, wollen/müssen from Day 20. Perfekt from Day 6. Dative forms from Day 15. Sie-imperative from Day 13. Masculine accusative before Day 8 is a warning. It also checks the required items for Days 2, 3, 4, 6, 9, 10, 12, 13, 15, 16, 20, 25, 26, 27, and 29, and that review-day vocabulary is copied from earlier days.
+- Before Day 8, content avoids the masculine accusative (e.g. „Der Termin ist um drei.“ rather than „Ich habe einen Termin.“).
+- Before Day 15, country articles appear only in the nominative („Die Schweiz ist schön.“); „aus der Schweiz“ waits for the Dativ lesson. „Mit Karte, bitte“ (Day 9) is a fixed chunk, and the full form „mit der Karte“ is explained on Day 15.
+- Nouns normally used without a plural have `plural: "— (usually no plural)"`. Plural-only nouns (die Eltern, die Alpen, die Möbel, die USA, die Betriebskosten) say so in the plural field.
+- Austrian words that differ from Germany carry `germanyTerm`. `scripts/build-data.js` turns them into `data/wordlist.json` and `window.AustriaA1Wordlist` for the Quick Reference drawer (20 entries).
+- Quick Reference: the pronunciation rules (standard German, with a note that Austrian pronunciation differs in places) and the gender hints (endings as hints, not rules) were written as static content in `index.html`.
+- Answer normalisation now ignores all punctuation, not only trailing punctuation, so answers with inner commas can match. Word breakdowns prefer an exact-case match (e.g. „Sie“ vs. „sie“).
+- Every `needsReview` item must have a `reviewNote` (validator). `scripts/review-list.js` generates the review table in `docs/CONTENT_REVIEW.md` from the data, and the deploy workflow fails if the table is stale.
+- One email convention was corrected during review: closings („Mit freundlichen Grüßen“, „Liebe Grüße“) take no comma, and the name goes on the next line.
+
+## Build Step 9 decisions (acceptance)
+
+- `scripts/browser-check.js` (with `scripts/browser/harness.js`) drives headless Chrome over the DevTools protocol using only Node built-ins (Node 22+ for the global WebSocket). It is a developer tool, not a runtime dependency. It is not run in the Pages workflow, because Chrome's path differs on the CI runner.
+- The "Pages URL" and "phone" acceptance items cannot be run locally: there is no git remote yet. They are listed as open in DEPLOY.md.
+
+## Build Step 10 decisions (documentation)
+
+- README covers purpose, learning scope, running locally, adding or editing a day (with the generate-and-check steps), clearing progress, deployment, and limitations (voices, speech recognition, offline).
+- DEPLOY.md documents the workflow's checks, the one-time setup, and the public URL format `https://<user>.github.io/<repo>/`. The real URL depends on the repository you create.
+

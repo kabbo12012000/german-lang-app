@@ -30,7 +30,9 @@ jobs:
       - name: Validate lesson data
         run: |
           node scripts/validate-days.js
+          node scripts/check-content.js --require-all
           node scripts/test-practice.js
+          node scripts/review-list.js --check
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
