@@ -104,3 +104,11 @@ The builder instructions are not treated as conflicting requirements.
 - Week groups use the curriculum's established 7/7/7/9-day split, so Days 22–30 remain together in Week 4.
 - Completed-day persistence is one JSON array of unique day numbers at `austriaA1.completed`. Invalid saved entries are ignored; storage errors leave the current session's in-memory progress usable and trigger a transient notice.
 - Lesson body content and all non-gender reference guidance remain placeholders until their later build steps; this shell only renders the existing title, Bengali title, grammar-focus fields, review flag, and the specified article-color legend.
+
+## Build Step 4 decisions
+
+- The day view reads the selected day object from `data/days.json` when available. A matching small in-script Day 1/empty-days fallback keeps the current pilot view usable when browser `file://` security blocks JSON fetches.
+- Day 1 is the only populated day in this step: vocabulary and survival chunks are rendered, while Dialogue, Micro-grammar, and Practice remain explicit empty placeholders. Empty Vocabulary and Survival Chunks sections show the same “No content yet for this day” message on days without entries. All other days' content arrays remain empty.
+- Vocabulary uses semantic lists and responsive cards; article text remains visible alongside the noun, in addition to the colored gender label and matching left border. Austrian notes are visibly paired with an Austrian-flag badge. `article: null` marks a non-noun and receives no gender styling or plural display.
+- Speaker playback is available only on survival chunks. It selects a `de-AT` system voice first and falls back to `de-DE`; when neither exists, the speaker control is hidden and an availability note is shown. No voice-rate controls or other audio controls are included in this step.
+- “Servus” is included as a non-noun greeting entry and marked `needsReview` because its regional distribution and greeting/farewell use should be checked by a German-language reviewer.

@@ -1,16 +1,16 @@
 # Everyday German for Austria (A1)
 
-A mobile-first, 30-day learning app project for practical German in Austria. The current project skeleton contains the roadmap schema; lesson content and app behavior have not been implemented yet.
+A mobile-first, 30-day learning app project for practical German in Austria. The navigation shell and day view are implemented; Day 1 is a vocabulary and survival-chunk pilot, while later lesson content remains intentionally empty.
 
 ## Run locally
 
-Open `index.html` in a modern browser. It currently provides an empty app shell. Tailwind CSS is loaded from its CDN, so styling provided by Tailwind requires an internet connection.
+Open `index.html` in a modern browser. For the JSON curriculum to load consistently, serve the project folder with a local static web server; browsers may block `fetch()` from `file://`. The app has an in-script fallback for Day 1 content if direct-file JSON loading is blocked. Tailwind CSS is loaded from its CDN, so styling provided by Tailwind requires an internet connection.
 
 As lesson content is added, browsers may block loading `data/*.json` when the page is opened directly from `file://`. If so, serve the folder with a local static web server or embed the data in `index.html` as described in the project instructions.
 
 ## Add a day
 
-Edit the corresponding object in `data/days.json`. Keep its `day`, `week`, and title aligned with `docs/DECISIONS.md`, preserve every schema field, and set `review` to `true` only for review days 7, 14, 21, and 30. Add lesson content only after checking it against `docs/CONTENT_REVIEW.md`. Run `node scripts/validate-days.js` to validate the roadmap structure.
+Edit the corresponding object in `data/days.json`. Keep its `day`, `week`, and title aligned with `docs/DECISIONS.md`, preserve every schema field, and set `review` to `true` only for review days 7, 14, 21, and 30. Add lesson content only after checking it against `docs/CONTENT_REVIEW.md`. Every vocabulary entry needs an article (`der`, `die`, `das`, or `null`); entries with an article also need a plural. Run `node scripts/validate-days.js` to validate the roadmap structure.
 
 ## Deploy to GitHub Pages
 
@@ -20,7 +20,7 @@ On a phone, open the deployed URL in the browser and use its menu's **Add to Hom
 
 ## Known limitations
 
-- The HTML shell is empty; navigation, lessons, audio, practice, and progress persistence are not implemented yet.
-- Day objects contain structural fields only; lesson content arrays are intentionally empty.
+- Only Day 1 vocabulary and survival chunks are populated; Dialogue, Micro-grammar, Practice, and all later-day content remain placeholders.
+- Speaker playback depends on an installed German browser voice; the control is hidden when no suitable voice is available.
 - Tailwind is loaded from a CDN and is not available offline unless separately cached by the browser.
 - No PWA manifest or service worker is included.

@@ -5,8 +5,98 @@
     "title": "Begrüßung & Vorstellung",
     "titleBn": "অভিবাদন ও পরিচয়",
     "grammarFocus": ["Greetings and introductions", "Formal and informal address"],
-    "vocabulary": [],
-    "survivalChunks": [],
+    "vocabulary": [
+      {
+        "de": "Name",
+        "article": "der",
+        "plural": "die Namen",
+        "en": "name",
+        "bnNote": "নাম",
+        "austrianNote": null
+      },
+      {
+        "de": "Vorname",
+        "article": "der",
+        "plural": "die Vornamen",
+        "en": "first name",
+        "bnNote": "নামের প্রথম অংশ",
+        "austrianNote": null
+      },
+      {
+        "de": "Familienname",
+        "article": "der",
+        "plural": "die Familiennamen",
+        "en": "family name",
+        "bnNote": "পারিবারিক নাম",
+        "austrianNote": null
+      },
+      {
+        "de": "Sprache",
+        "article": "die",
+        "plural": "die Sprachen",
+        "en": "language",
+        "bnNote": "ভাষা",
+        "austrianNote": null
+      },
+      {
+        "de": "Land",
+        "article": "das",
+        "plural": "die Länder",
+        "en": "country",
+        "bnNote": "দেশ",
+        "austrianNote": null
+      },
+      {
+        "de": "Stadt",
+        "article": "die",
+        "plural": "die Städte",
+        "en": "city",
+        "bnNote": "শহর",
+        "austrianNote": null
+      },
+      {
+        "de": "Herr",
+        "article": "der",
+        "plural": "die Herren",
+        "en": "Mr.; gentleman",
+        "bnNote": "জনাব; ভদ্রলোক",
+        "austrianNote": null
+      },
+      {
+        "de": "Frau",
+        "article": "die",
+        "plural": "die Frauen",
+        "en": "Ms.; woman",
+        "bnNote": "মিসেস; নারী",
+        "austrianNote": null
+      },
+      {
+        "de": "Servus",
+        "article": null,
+        "plural": null,
+        "en": "hello; goodbye (informal)",
+        "bnNote": "হ্যালো; বিদায় (অনানুষ্ঠানিক)",
+        "austrianNote": "An informal greeting or farewell commonly heard in Austria.",
+        "needsReview": true
+      }
+    ],
+    "survivalChunks": [
+      {
+        "de": "Grüß Gott!",
+        "en": "Hello! (polite)",
+        "bn": "নমস্কার! (ভদ্রভাবে)"
+      },
+      {
+        "de": "Servus!",
+        "en": "Hi! / Bye! (informal)",
+        "bn": "হ্যালো! / বিদায়! (অনানুষ্ঠানিক)"
+      },
+      {
+        "de": "Guten Tag!",
+        "en": "Good day!",
+        "bn": "নমস্কার!"
+      }
+    ],
     "dialogue": [],
     "microGrammar": [],
     "practice": {

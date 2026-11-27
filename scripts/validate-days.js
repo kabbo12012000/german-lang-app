@@ -139,6 +139,21 @@ if (!Array.isArray(days)) {
       }
     }
 
+    if (Array.isArray(entry.vocabulary)) {
+      entry.vocabulary.forEach((word, wordIndex) => {
+        const label = `day ${expectedDay} vocabulary entry ${wordIndex + 1}`;
+        if (!word || typeof word !== 'object' || Array.isArray(word)) {
+          errors.push(`${label} must be an object.`);
+          return;
+        }
+        if (!['der', 'die', 'das', null].includes(word.article)) {
+          errors.push(`${label} article must be "der", "die", "das", or null.`);
+        } else if (word.article !== null && (typeof word.plural !== 'string' || word.plural.trim() === '')) {
+          errors.push(`${label} with an article must have a non-empty plural.`);
+        }
+      });
+    }
+
     if (typeof entry.review !== 'boolean') {
       errors.push(`day ${expectedDay} field "review" must be a boolean.`);
     } else if (entry.review !== reviewDays.has(expectedDay)) {

@@ -34,6 +34,24 @@
     ['Notfälle & Hilfe', 'জরুরি অবস্থা ও সাহায্য', 'Emergency services|Asking for urgent help'],
     ['Grand Finale', 'চূড়ান্ত সমন্বিত অনুশীলন', 'Review of the full roadmap|Mixed survival challenge']
   ];
+  const fallbackDayOne = {
+    vocabulary: [
+      { de: 'Name', article: 'der', plural: 'die Namen', en: 'name', bnNote: 'নাম', austrianNote: null },
+      { de: 'Vorname', article: 'der', plural: 'die Vornamen', en: 'first name', bnNote: 'নামের প্রথম অংশ', austrianNote: null },
+      { de: 'Familienname', article: 'der', plural: 'die Familiennamen', en: 'family name', bnNote: 'পারিবারিক নাম', austrianNote: null },
+      { de: 'Sprache', article: 'die', plural: 'die Sprachen', en: 'language', bnNote: 'ভাষা', austrianNote: null },
+      { de: 'Land', article: 'das', plural: 'die Länder', en: 'country', bnNote: 'দেশ', austrianNote: null },
+      { de: 'Stadt', article: 'die', plural: 'die Städte', en: 'city', bnNote: 'শহর', austrianNote: null },
+      { de: 'Herr', article: 'der', plural: 'die Herren', en: 'Mr.; gentleman', bnNote: 'জনাব; ভদ্রলোক', austrianNote: null },
+      { de: 'Frau', article: 'die', plural: 'die Frauen', en: 'Ms.; woman', bnNote: 'মিসেস; নারী', austrianNote: null },
+      { de: 'Servus', article: null, plural: null, en: 'hello; goodbye (informal)', bnNote: 'হ্যালো; বিদায় (অনানুষ্ঠানিক)', austrianNote: 'An informal greeting or farewell commonly heard in Austria.', needsReview: true }
+    ],
+    survivalChunks: [
+      { de: 'Grüß Gott!', en: 'Hello! (polite)', bn: 'নমস্কার! (ভদ্রভাবে)' },
+      { de: 'Servus!', en: 'Hi! / Bye! (informal)', bn: 'হ্যালো! / বিদায়! (অনানুষ্ঠানিক)' },
+      { de: 'Guten Tag!', en: 'Good day!', bn: 'নমস্কার!' }
+    ]
+  };
 
   const dayView = document.getElementById('day-view');
   const sidebar = document.getElementById('day-sidebar');
@@ -54,12 +72,25 @@
       title: entry[0],
       titleBn: entry[1],
       grammarFocus: entry[2].split('|'),
+      vocabulary: index === 0 ? fallbackDayOne.vocabulary : [],
+      survivalChunks: index === 0 ? fallbackDayOne.survivalChunks : [],
+      dialogue: [],
+      microGrammar: [],
+      practice: {
+        warmupFromDay: index,
+        mcq: [],
+        articleMatch: [],
+        sentenceBuilder: [],
+        typedProduction: [],
+        speakingPrompts: []
+      },
       review: [7, 14, 21, 30].includes(index + 1)
     };
   });
   let currentDay = 1;
   let completedDays = [];
   let storageNoticeTimer;
+  let selectedVoice = null;
 
   function showStorageNotice() {
     storageNotice.hidden = false;
@@ -159,6 +190,148 @@
     progressFill.style.width = (count / 30 * 100) + '%';
   }
 
+  function createEmptyMessage() {
+    const message = document.createElement('p');
+    message.className = 'section-empty';
+    message.textContent = 'No content yet for this day.';
+    return message;
+  }
+
+  function appendEmptySection(container, headingText) {
+    const section = document.createElement('section');
+    section.className = 'lesson-section';
+    const heading = document.createElement('h2');
+    heading.textContent = headingText;
+    section.append(heading, createEmptyMessage());
+    container.append(section);
+  }
+
+  function renderVocabulary(day) {
+    const section = document.createElement('section');
+    section.className = 'lesson-section';
+    const heading = document.createElement('h2');
+    heading.textContent = 'Vocabulary';
+    section.append(heading);
+
+    if (!Array.isArray(day.vocabulary) || day.vocabulary.length === 0) {
+      section.append(createEmptyMessage());
+      return section;
+    }
+
+    const list = document.createElement('ul');
+    list.className = 'vocabulary-grid';
+    day.vocabulary.forEach(function (word) {
+      const card = document.createElement('li');
+      card.className = 'vocabulary-card';
+      if (word.article === 'der') card.classList.add('gender-der-border');
+      if (word.article === 'die') card.classList.add('gender-die-border');
+      if (word.article === 'das') card.classList.add('gender-das-border');
+
+      const german = document.createElement('h3');
+      if (word.article) {
+        const article = document.createElement('span');
+        article.className = 'gender-chip gender-' + word.article;
+        article.textContent = word.article;
+        german.append(article);
+      }
+      german.append(document.createTextNode(word.de));
+
+      const english = document.createElement('p');
+      english.textContent = word.en;
+      const bengali = document.createElement('p');
+      bengali.lang = 'bn';
+      bengali.textContent = word.bnNote;
+      card.append(german, english, bengali);
+
+      if (word.article) {
+        const plural = document.createElement('p');
+        plural.className = 'vocabulary-plural';
+        plural.textContent = 'Plural: ' + word.plural;
+        card.append(plural);
+      }
+      if (word.austrianNote) {
+        const variant = document.createElement('span');
+        variant.className = 'variant-badge';
+        variant.textContent = '🇦🇹 Austrian variant';
+        const note = document.createElement('p');
+        note.textContent = word.austrianNote;
+        card.append(variant, note);
+      }
+      if (word.needsReview) {
+        const review = document.createElement('span');
+        review.className = 'review-tag';
+        review.textContent = 'Needs review';
+        card.append(review);
+      }
+      list.append(card);
+    });
+    section.append(list);
+    return section;
+  }
+
+  function renderSurvivalChunks(day) {
+    const section = document.createElement('section');
+    section.className = 'lesson-section';
+    const heading = document.createElement('h2');
+    heading.textContent = 'Survival Chunks';
+    section.append(heading);
+
+    if (!Array.isArray(day.survivalChunks) || day.survivalChunks.length === 0) {
+      section.append(createEmptyMessage());
+      return section;
+    }
+
+    const list = document.createElement('ul');
+    list.className = 'chunk-list';
+    day.survivalChunks.forEach(function (chunk) {
+      const item = document.createElement('li');
+      const card = document.createElement('div');
+      card.className = 'chunk-card';
+      const german = document.createElement('p');
+      german.className = 'chunk-german';
+      const strong = document.createElement('strong');
+      strong.textContent = chunk.de;
+      german.append(strong);
+      const english = document.createElement('p');
+      english.textContent = chunk.en;
+      const bengali = document.createElement('p');
+      bengali.lang = 'bn';
+      bengali.textContent = chunk.bn;
+      const speaker = document.createElement('button');
+      speaker.className = 'speaker-button';
+      speaker.type = 'button';
+      speaker.setAttribute('aria-label', 'Play German audio: ' + chunk.de);
+      speaker.textContent = '🔊 Play';
+      speaker.hidden = !selectedVoice;
+      speaker.addEventListener('click', function () {
+        if (!selectedVoice || !window.speechSynthesis || !window.SpeechSynthesisUtterance) return;
+        window.speechSynthesis.cancel();
+        const utterance = new window.SpeechSynthesisUtterance(chunk.de);
+        utterance.voice = selectedVoice;
+        utterance.lang = selectedVoice.lang;
+        window.speechSynthesis.speak(utterance);
+      });
+      const audioNote = document.createElement('p');
+      audioNote.className = 'audio-note';
+      audioNote.textContent = 'Speaker playback is unavailable: no German voice is installed.';
+      audioNote.hidden = Boolean(selectedVoice);
+      card.append(german, english, bengali, speaker, audioNote);
+      item.append(card);
+      list.append(item);
+    });
+    section.append(list);
+    return section;
+  }
+
+  function updateChunkAudioAvailability() {
+    const voice = selectedVoice;
+    dayView.querySelectorAll('.speaker-button').forEach(function (button) {
+      button.hidden = !voice;
+      const note = button.parentElement.querySelector('.audio-note');
+      if (note) note.hidden = Boolean(voice);
+    });
+  }
+
   function renderDay() {
     const day = days[currentDay - 1];
     dayView.replaceChildren();
@@ -194,15 +367,6 @@
       focusList.append(item);
     });
     focusSection.append(focusHeading, focusList);
-
-    const placeholderSection = document.createElement('section');
-    placeholderSection.className = 'lesson-section';
-    const placeholderHeading = document.createElement('h2');
-    placeholderHeading.textContent = 'Lesson';
-    const placeholder = document.createElement('p');
-    placeholder.className = 'lesson-placeholder';
-    placeholder.textContent = 'Lesson content will be added in a later build step. This step includes navigation and progress only.';
-    placeholderSection.append(placeholderHeading, placeholder);
 
     const actions = document.createElement('div');
     actions.className = 'lesson-actions';
@@ -240,7 +404,11 @@
     next.addEventListener('click', function () { selectDay(day.day + 1); });
     navigation.append(previous, next);
     actions.append(completeButton, navigation);
-    dayView.append(focusSection, placeholderSection, actions);
+    dayView.append(focusSection, renderVocabulary(day), renderSurvivalChunks(day));
+    appendEmptySection(dayView, 'Dialogue');
+    appendEmptySection(dayView, 'Micro-grammar');
+    appendEmptySection(dayView, 'Practice');
+    dayView.append(actions);
 
     sidebar.querySelectorAll('.day-link').forEach(function (button) {
       const isCurrent = Number(button.dataset.day) === currentDay;
@@ -322,12 +490,31 @@
     renderDay();
   });
 
+  function refreshVoice() {
+    if (!window.speechSynthesis || typeof window.speechSynthesis.getVoices !== 'function') {
+      selectedVoice = null;
+      updateChunkAudioAvailability();
+      return;
+    }
+    const voices = window.speechSynthesis.getVoices();
+    selectedVoice = voices.find(function (voice) { return /^de-AT$/i.test(voice.lang); })
+      || voices.find(function (voice) { return /^de-DE$/i.test(voice.lang); })
+      || null;
+    updateChunkAudioAvailability();
+  }
+
   completedDays = readProgress();
   renderSidebar();
   updateProgress();
   currentDay = getDayFromHash();
   if (window.location.hash !== '#day-' + currentDay) setHash(currentDay, true);
   renderDay();
+  refreshVoice();
+  if (window.speechSynthesis && typeof window.speechSynthesis.addEventListener === 'function') {
+    window.speechSynthesis.addEventListener('voiceschanged', refreshVoice);
+  } else if (window.speechSynthesis) {
+    window.speechSynthesis.onvoiceschanged = refreshVoice;
+  }
 
   fetch('data/days.json')
     .then(function (response) {

@@ -103,7 +103,30 @@
       .lesson-section h2 { margin: 0 0 .65rem; font-size: 1.1rem; }
       .focus-list { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
       .focus-list li { padding: .45rem .65rem; border-radius: .45rem; color: #35485b; background: #eef3f8; font-size: .9rem; }
-      .lesson-placeholder { padding: 1rem; border-left: 4px solid #d59b23; border-radius: .35rem; background: #fff9e9; line-height: 1.6; }
+      .vocabulary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .8rem; margin: 0; padding: 0; list-style: none; }
+      .vocabulary-card { min-width: 0; padding: .9rem 1rem; border: 1px solid #dfe5eb; border-left: 5px solid #64748b; border-radius: .65rem; background: #fff; }
+      .vocabulary-card.gender-der-border { border-left-color: #1d4ed8; }
+      .vocabulary-card.gender-die-border { border-left-color: #be123c; }
+      .vocabulary-card.gender-das-border { border-left-color: #15803d; }
+      .vocabulary-card h3 { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin: 0; font-size: 1.05rem; line-height: 1.4; overflow-wrap: anywhere; }
+      .vocabulary-card p { margin: .45rem 0 0; line-height: 1.45; }
+      .vocabulary-plural { color: #465568; font-size: .9rem; }
+      .gender-chip { display: inline-block; min-width: 3.1rem; padding: .18rem .4rem; border-radius: .35rem; text-align: center; font-size: .85rem; font-weight: 750; }
+      .gender-der { color: #124a96; background: #dceaff; }
+      .gender-die { color: #9d243b; background: #ffe0e6; }
+      .gender-das { color: #17613e; background: #dff4e8; }
+      .variant-badge, .review-tag { display: inline-flex; align-items: center; gap: .25rem; width: fit-content; margin-top: .55rem; padding: .22rem .45rem; border-radius: .35rem; font-size: .78rem; font-weight: 700; }
+      .variant-badge { color: #563c05; background: #fff1c2; }
+      .review-tag { color: #7c2d12; background: #ffedd5; }
+      .chunk-list { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
+      .chunk-card { padding: 1rem; border: 1px solid #dfe5eb; border-radius: .65rem; background: #f9fbfd; }
+      .chunk-german { margin: 0; font-size: 1.2rem; line-height: 1.4; }
+      .chunk-card p { margin: .35rem 0 0; line-height: 1.5; }
+      .speaker-button { min-height: 44px; margin-top: .7rem; padding: .55rem .8rem; border: 1px solid #aeb9c5; border-radius: .5rem; color: #243444; background: #fff; font-weight: 650; cursor: pointer; }
+      .speaker-button:hover { background: #eef2f6; }
+      .speaker-button[hidden], .audio-note[hidden] { display: none; }
+      .audio-note { margin-top: .6rem !important; color: #4b5563; font-size: .85rem; }
+      .section-empty { margin: 0; padding: .85rem 1rem; border-left: 4px solid #b7791f; border-radius: .35rem; color: #3f351c; background: #fff8e6; line-height: 1.5; }
       .lesson-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #e6ebf0; }
       .button {
         min-height: 44px;
@@ -159,10 +182,6 @@
       .reference-section p { margin: 0; color: #5c6978; line-height: 1.55; }
       .gender-list { display: grid; gap: .55rem; margin: .85rem 0 0; padding: 0; list-style: none; }
       .gender-list li { display: flex; align-items: center; gap: .65rem; }
-      .gender-chip { display: inline-block; min-width: 3.8rem; padding: .2rem .45rem; border-radius: .35rem; text-align: center; font-weight: 750; }
-      .gender-der { color: #124a96; background: #dceaff; }
-      .gender-die { color: #9d243b; background: #ffe0e6; }
-      .gender-das { color: #17613e; background: #dff4e8; }
       .mobile-scrim { display: none; padding: 0; border: 0; cursor: pointer; }
 
       @media (max-width: 767px) {
