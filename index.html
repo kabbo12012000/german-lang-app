@@ -261,6 +261,14 @@
       .reference-section p { margin: 0; color: #5c6978; line-height: 1.55; }
       .gender-list { display: grid; gap: .55rem; margin: .85rem 0 0; padding: 0; list-style: none; }
       .gender-list li { display: flex; align-items: center; gap: .65rem; }
+      .rule-list { display: grid; gap: .55rem; margin: .85rem 0 0; padding: 0; list-style: none; line-height: 1.5; }
+      .rule-list li { display: grid; grid-template-columns: 5.5rem 1fr; align-items: baseline; gap: .65rem; }
+      .rule-sound { font-weight: 750; }
+      .rule-examples { color: #465568; font-style: italic; }
+      .reference-subhead { margin-top: 1rem !important; }
+      .wordlist-table { width: 100%; margin-top: .75rem; border-collapse: collapse; font-size: .92rem; }
+      .wordlist-table th, .wordlist-table td { padding: .45rem .4rem; border-bottom: 1px solid #e8edf2; text-align: left; vertical-align: top; }
+      .wordlist-table th { color: #465568; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
       .mobile-scrim { display: none; padding: 0; border: 0; cursor: pointer; }
 
       @media (max-width: 767px) {
@@ -337,11 +345,36 @@
         </div>
         <section class="reference-section">
           <h3>German Pronunciation Rules</h3>
-          <p>Reference notes will be added with the relevant lesson content.</p>
+          <p>Standard German spelling is regular. Austrian speakers sound different in places (for example ei/ai and vowel length), so listen to Austrians where you can.</p>
+          <ul class="rule-list">
+            <li><span class="rule-sound" lang="de">ei / ai</span><span>like English “eye”: <span class="rule-examples" lang="de">mein, Wein, Mai</span></span></li>
+            <li><span class="rule-sound" lang="de">ie</span><span>long “ee”: <span class="rule-examples" lang="de">Bier, sie, vier</span></span></li>
+            <li><span class="rule-sound" lang="de">eu / äu</span><span>like “oy” in “boy”: <span class="rule-examples" lang="de">heute, neun, Häuser</span></span></li>
+            <li><span class="rule-sound" lang="de">ä</span><span>like “e” in “bed”: <span class="rule-examples" lang="de">Äpfel, Käse</span></span></li>
+            <li><span class="rule-sound" lang="de">ö</span><span>say “e”, then round your lips: <span class="rule-examples" lang="de">schön, Österreich</span></span></li>
+            <li><span class="rule-sound" lang="de">ü</span><span>say “ee”, then round your lips: <span class="rule-examples" lang="de">Tür, grüß, fünf</span></span></li>
+            <li><span class="rule-sound" lang="de">ß</span><span>a sharp “ss”: <span class="rule-examples" lang="de">Straße, groß</span></span></li>
+            <li><span class="rule-sound" lang="de">sch</span><span>like “sh”: <span class="rule-examples" lang="de">Schule, schön</span></span></li>
+            <li><span class="rule-sound" lang="de">sp- / st-</span><span>at the start of a word: “shp” / “sht”: <span class="rule-examples" lang="de">sprechen, Straße</span></span></li>
+            <li><span class="rule-sound" lang="de">ch</span><span>after a, o, u, au: a throat sound; after other letters: a soft hiss (as in “huge”): <span class="rule-examples" lang="de">acht, auch · ich, Milch</span></span></li>
+            <li><span class="rule-sound" lang="de">w</span><span>like English “v”: <span class="rule-examples" lang="de">Wien, wohnen</span></span></li>
+            <li><span class="rule-sound" lang="de">v</span><span>usually like “f”: <span class="rule-examples" lang="de">Vater, viel</span></span></li>
+            <li><span class="rule-sound" lang="de">z</span><span>like “ts”: <span class="rule-examples" lang="de">zehn, Zimmer</span></span></li>
+            <li><span class="rule-sound" lang="de">j</span><span>like English “y”: <span class="rule-examples" lang="de">ja, Juni</span></span></li>
+            <li><span class="rule-sound" lang="de">-b, -d, -g</span><span>at the end of a word: like p, t, k: <span class="rule-examples" lang="de">Tag, und, gelb</span></span></li>
+            <li><span class="rule-sound" lang="de">-er</span><span>at the end of a word: a short, open “a”-like sound: <span class="rule-examples" lang="de">Vater, aber</span></span></li>
+          </ul>
         </section>
         <section class="reference-section">
           <h3>Basic Gender Rules</h3>
-          <p>Gender hints will be added with the relevant lesson content.</p>
+          <p>Always learn a noun together with its article. These endings are reliable hints, not complete rules.</p>
+          <ul class="rule-list">
+            <li><span class="gender-chip gender-die">die</span><span>-ung, -heit, -keit, -schaft, -ion, -tät; most nouns ending in -e (exceptions exist: <span lang="de">der Name</span>). <span class="rule-examples" lang="de">die Zeitung, die Station, die Sprache</span></span></li>
+            <li><span class="gender-chip gender-das">das</span><span>-chen, -lein, and the Austrian -erl; most nouns ending in -um and -ment. <span class="rule-examples" lang="de">das Mädchen, das Sackerl, das Museum</span></span></li>
+            <li><span class="gender-chip gender-der">der</span><span>days, months, seasons; -ismus, -ling. <span class="rule-examples" lang="de">der Montag, der Mai, der Winter</span></span></li>
+            <li><span class="gender-chip gender-die">die</span><span>All plurals use <span lang="de">die</span>. <span class="rule-examples" lang="de">der Tag → die Tage</span></span></li>
+          </ul>
+          <p class="reference-subhead">Article colours in this app (the article is always written too):</p>
           <ul class="gender-list" aria-label="Noun article colors">
             <li><span class="gender-chip gender-der">der</span><span>Blue</span></li>
             <li><span class="gender-chip gender-die">die</span><span>Red / rose</span></li>
@@ -350,7 +383,8 @@
         </section>
         <section class="reference-section">
           <h3>Austria vs. Germany Wordlist</h3>
-          <p>Wordlist entries will be added with the relevant lesson content.</p>
+          <p>Austrian words from the lessons, with the word used in Germany.</p>
+          <div id="wordlist"></div>
         </section>
       </section>
     </div>
