@@ -128,7 +128,35 @@
         example: 'Wie heißen Sie? / Wie heißt du?',
         bnExplanation: 'আনুষ্ঠানিকভাবে Sie, আর পরিচিত বা অনানুষ্ঠানিক কথায় du ব্যবহার হয়।'
       }
-    ]
+    ],
+    practice: {
+      warmupFromDay: 0,
+      mcq: [
+        { question: 'You walk into a small shop in Vienna and greet the shopkeeper, whom you do not know. What do you say?', options: ['Grüß Gott!', 'Servus, Paul!', 'Und du?'], answer: 0, explanation: '„Grüß Gott!“ is a polite greeting in Austria. „Servus“ is informal, and „Und du?“ uses the informal du.' },
+        { question: 'You want to ask a stranger\'s name politely (formal). Which question fits?', options: ['Wie heißt du?', 'Wie heißen Sie?', 'Und du?'], answer: 1, explanation: 'With Sie (formal) the verb is „heißen“: „Wie heißen Sie?“. „Wie heißt du?“ is informal.' },
+        { question: 'Complete the sentence: Ich ___ Anna.', options: ['heißen', 'heißt', 'heiße'], answer: 2, explanation: 'With ich the verb ends in -e: „Ich heiße Anna.“' },
+        { question: 'Anna and Paul have agreed to use du. Paul says goodbye informally. What fits?', options: ['Servus, Anna!', 'Grüß Gott, Frau Huber!', 'Wie heißen Sie?'], answer: 0, explanation: '„Servus“ can be an informal goodbye between people who use du.', needsReview: true },
+        { question: 'Which German word means “family name”?', options: ['der Vorname', 'die Sprache', 'der Familienname'], answer: 2, explanation: '„der Familienname“ is the family name; „der Vorname“ is the first name.' },
+        { question: 'What is the plural of „die Stadt“?', options: ['die Städte', 'die Stadten', 'die Stadts'], answer: 0, explanation: '„die Stadt“ → „die Städte“: the plural adds an umlaut and -e.' }
+      ],
+      articleMatch: [
+        { noun: 'Name', article: 'der' },
+        { noun: 'Sprache', article: 'die' },
+        { noun: 'Land', article: 'das' },
+        { noun: 'Stadt', article: 'die' }
+      ],
+      sentenceBuilder: [
+        { words: ['Ich', 'heiße', 'Anna'], answer: 'Ich heiße Anna.' },
+        { words: ['Wie', 'heißen', 'Sie'], answer: 'Wie heißen Sie?' }
+      ],
+      typedProduction: [
+        { prompt: 'Translate: Hello! (the polite Austrian greeting)', promptBn: 'অনুবাদ করুন: নমস্কার! (অস্ট্রিয়ার ভদ্র অভিবাদন)', answer: 'Grüß Gott!', acceptable: ['Grüß Gott'] },
+        { prompt: 'Fill in the blank (formal): Wie ___ Sie?', promptBn: 'শূন্যস্থান পূরণ করুন (আনুষ্ঠানিক): Wie ___ Sie?', answer: 'heißen', acceptable: [] },
+        { prompt: 'Translate: My name is Anna.', promptBn: 'অনুবাদ করুন: আমার নাম আন্না।', answer: 'Ich heiße Anna.', acceptable: ['Mein Name ist Anna.'] },
+        { prompt: 'Write the noun with its article: city', promptBn: 'আর্টিকেলসহ বিশেষ্যটি লিখুন: শহর', answer: 'die Stadt', acceptable: [] }
+      ],
+      speakingPrompts: ['Grüß Gott! Wie heißen Sie?', 'Ich heiße Anna. Und Sie?']
+    }
   };
 
   const dayView = document.getElementById('day-view');
@@ -154,7 +182,7 @@
       survivalChunks: index === 0 ? fallbackDayOne.survivalChunks : [],
       dialogue: index === 0 ? fallbackDayOne.dialogue : [],
       microGrammar: index === 0 ? fallbackDayOne.microGrammar : [],
-      practice: {
+      practice: index === 0 ? fallbackDayOne.practice : {
         warmupFromDay: index,
         mcq: [],
         articleMatch: [],
@@ -280,15 +308,6 @@
     message.className = 'section-empty';
     message.textContent = 'No content yet for this day.';
     return message;
-  }
-
-  function appendEmptySection(container, headingText) {
-    const section = document.createElement('section');
-    section.className = 'lesson-section';
-    const heading = document.createElement('h2');
-    heading.textContent = headingText;
-    section.append(heading, createEmptyMessage());
-    container.append(section);
   }
 
   function renderVocabulary(day) {
@@ -740,9 +759,525 @@
     updateDialoguePlaybackControls();
   }
 
+  /* ---------- Practice modes ---------- */
+
+  const practiceUtils = window.AustriaA1Practice;
+  let practiceIdCounter = 0;
+  let activeRecognition = null;
+  let recognitionLang = 'de-AT';
+
+  function practiceId(prefix) {
+    practiceIdCounter += 1;
+    return prefix + '-' + practiceIdCounter;
+  }
+
+  function makeFeedback() {
+    const feedback = document.createElement('p');
+    feedback.className = 'practice-feedback';
+    feedback.setAttribute('aria-live', 'polite');
+    feedback.hidden = true;
+    return feedback;
+  }
+
+  function setFeedback(feedback, state, text) {
+    feedback.hidden = false;
+    feedback.dataset.state = state;
+    const prefix = state === 'correct' ? '✓ ' : state === 'incorrect' ? '✗ ' : '';
+    feedback.textContent = prefix + text;
+  }
+
+  function makeActivity(titleText, introText) {
+    const activity = document.createElement('section');
+    activity.className = 'practice-activity';
+    const heading = document.createElement('h3');
+    heading.textContent = titleText;
+    activity.append(heading);
+    if (introText) {
+      const intro = document.createElement('p');
+      intro.className = 'practice-intro';
+      intro.textContent = introText;
+      activity.append(intro);
+    }
+    return activity;
+  }
+
+  function makeReviewTag() {
+    const tag = document.createElement('span');
+    tag.className = 'review-tag';
+    tag.textContent = 'Needs review';
+    return tag;
+  }
+
+  // A single multiple-choice question rendered as a group of buttons.
+  function renderChoiceQuestion(question, number) {
+    const wrapper = document.createElement('div');
+    wrapper.className = 'practice-item';
+    const promptId = practiceId('mcq-prompt');
+    const prompt = document.createElement('p');
+    prompt.className = 'practice-prompt';
+    prompt.id = promptId;
+    prompt.textContent = (number ? number + '. ' : '') + question.question;
+    const options = document.createElement('div');
+    options.className = 'choice-options';
+    options.setAttribute('role', 'group');
+    options.setAttribute('aria-labelledby', promptId);
+    const feedback = makeFeedback();
+
+    question.options.forEach(function (optionText, optionIndex) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'button choice-button';
+      button.lang = 'de';
+      button.textContent = optionText;
+      button.addEventListener('click', function () {
+        const correct = optionIndex === question.answer;
+        options.querySelectorAll('button').forEach(function (control, index) {
+          control.disabled = true;
+          if (index === question.answer) {
+            control.dataset.result = 'correct';
+            control.append(' (correct answer)');
+          } else if (index === optionIndex) {
+            control.dataset.result = 'incorrect';
+            control.append(' (your answer)');
+          }
+        });
+        setFeedback(feedback, correct ? 'correct' : 'incorrect',
+          (correct ? 'Correct. ' : 'Not quite. ') + (question.explanation || ''));
+      });
+      options.append(button);
+    });
+
+    wrapper.append(prompt);
+    if (question.needsReview) wrapper.append(makeReviewTag());
+    wrapper.append(options, feedback);
+    return wrapper;
+  }
+
+  // One noun with der / die / das buttons; feedback on every attempt.
+  function renderArticleRow(item) {
+    const row = document.createElement('li');
+    row.className = 'article-row';
+    const nounId = practiceId('article-noun');
+    const noun = document.createElement('span');
+    noun.className = 'article-noun';
+    noun.id = nounId;
+    noun.lang = 'de';
+    noun.textContent = item.noun;
+    const choices = document.createElement('div');
+    choices.className = 'article-choices';
+    choices.setAttribute('role', 'group');
+    choices.setAttribute('aria-labelledby', nounId);
+    const feedback = makeFeedback();
+
+    ['der', 'die', 'das'].forEach(function (article) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'button article-button gender-option-' + article;
+      button.lang = 'de';
+      button.textContent = article;
+      button.setAttribute('aria-label', article + ' ' + item.noun);
+      button.addEventListener('click', function () {
+        if (article === item.article) {
+          choices.querySelectorAll('button').forEach(function (control) { control.disabled = true; });
+          button.dataset.result = 'correct';
+          setFeedback(feedback, 'correct', 'Correct: ' + item.article + ' ' + item.noun + '.');
+        } else {
+          button.dataset.result = 'incorrect';
+          setFeedback(feedback, 'incorrect', 'Not „' + article + ' ' + item.noun + '“. Try again.');
+        }
+      });
+      choices.append(button);
+    });
+    row.append(noun, choices, feedback);
+    return row;
+  }
+
+  function renderArticleList(items) {
+    const list = document.createElement('ul');
+    list.className = 'article-list';
+    items.forEach(function (item) { list.append(renderArticleRow(item)); });
+    return list;
+  }
+
+  function renderWarmup(day) {
+    const activity = makeActivity('Quick Warm-up', 'Spaced review of the previous day.');
+    const fromDay = day.practice && day.practice.warmupFromDay;
+    if (day.day === 1 || !fromDay) {
+      const message = document.createElement('p');
+      message.className = 'section-empty';
+      message.textContent = 'Warm-up starts from Day 2.';
+      activity.append(message);
+      return activity;
+    }
+    const questions = practiceUtils.buildWarmup(days[fromDay - 1]);
+    if (!questions.length) {
+      const message = document.createElement('p');
+      message.className = 'section-empty';
+      message.textContent = 'No review items yet from Day ' + fromDay + '.';
+      activity.append(message);
+      return activity;
+    }
+    questions.forEach(function (question, index) {
+      if (question.type === 'article') {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'practice-item';
+        const prompt = document.createElement('p');
+        prompt.className = 'practice-prompt';
+        prompt.textContent = (index + 1) + '. ' + question.prompt;
+        wrapper.append(prompt, renderArticleList(question.items));
+        activity.append(wrapper);
+      } else {
+        activity.append(renderChoiceQuestion({
+          question: question.prompt,
+          options: question.options,
+          answer: question.answer,
+          explanation: question.explanation
+        }, index + 1));
+      }
+    });
+    return activity;
+  }
+
+  function renderMcq(day) {
+    const activity = makeActivity('Context Quiz', 'Choose the best answer for each situation.');
+    const items = day.practice.mcq;
+    if (!items.length) {
+      activity.append(createEmptyMessage());
+      return activity;
+    }
+    items.forEach(function (question, index) {
+      activity.append(renderChoiceQuestion(question, index + 1));
+    });
+    return activity;
+  }
+
+  function renderArticleMatch(day) {
+    const activity = makeActivity('Article Match', 'Choose der, die, or das for each noun.');
+    const items = day.practice.articleMatch;
+    if (!items.length) {
+      activity.append(createEmptyMessage());
+      return activity;
+    }
+    activity.append(renderArticleList(items));
+    return activity;
+  }
+
+  function renderSentenceItem(item, index, dayNumber) {
+    const wrapper = document.createElement('div');
+    wrapper.className = 'practice-item sentence-item';
+    const prompt = document.createElement('p');
+    prompt.className = 'practice-prompt';
+    prompt.textContent = (index + 1) + '. Tap the words in the correct order.';
+    const built = document.createElement('div');
+    built.className = 'sentence-built';
+    built.setAttribute('role', 'group');
+    built.setAttribute('aria-label', 'Your sentence. Tap a word to remove it.');
+    built.lang = 'de';
+    const bank = document.createElement('div');
+    bank.className = 'sentence-bank';
+    bank.setAttribute('role', 'group');
+    bank.setAttribute('aria-label', 'Available words');
+    bank.lang = 'de';
+    const feedback = makeFeedback();
+    const scrambled = practiceUtils.scramble(item.words, dayNumber * 31 + index);
+    let placed = [];
+
+    function draw() {
+      built.replaceChildren();
+      bank.replaceChildren();
+      if (!placed.length) {
+        const placeholder = document.createElement('span');
+        placeholder.className = 'sentence-placeholder';
+        placeholder.textContent = 'Your sentence appears here.';
+        built.append(placeholder);
+      }
+      placed.forEach(function (slot, position) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'button word-chip word-chip-placed';
+        button.textContent = scrambled[slot];
+        button.setAttribute('aria-label', 'Remove ' + scrambled[slot]);
+        button.addEventListener('click', function () {
+          placed.splice(position, 1);
+          draw();
+          const first = bank.querySelector('button');
+          if (first) first.focus();
+        });
+        built.append(button);
+      });
+      scrambled.forEach(function (word, slot) {
+        if (placed.includes(slot)) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'button word-chip';
+        button.textContent = word;
+        button.setAttribute('aria-label', 'Add ' + word);
+        button.addEventListener('click', function () {
+          placed.push(slot);
+          draw();
+          const next = bank.querySelector('button') || check;
+          next.focus();
+        });
+        bank.append(button);
+      });
+    }
+
+    const actions = document.createElement('div');
+    actions.className = 'practice-actions';
+    const check = document.createElement('button');
+    check.type = 'button';
+    check.className = 'button button-primary';
+    check.textContent = 'Check';
+    check.addEventListener('click', function () {
+      if (placed.length < scrambled.length) {
+        setFeedback(feedback, 'info', 'Use all the words first.');
+        return;
+      }
+      const words = placed.map(function (slot) { return scrambled[slot]; });
+      if (practiceUtils.sentenceMatches(words, item)) {
+        setFeedback(feedback, 'correct', 'Correct: „' + item.answer + '“');
+      } else {
+        setFeedback(feedback, 'incorrect', 'Not quite. Check the word order and try again (Reset starts over).');
+      }
+    });
+    const reset = document.createElement('button');
+    reset.type = 'button';
+    reset.className = 'button';
+    reset.textContent = 'Reset';
+    reset.addEventListener('click', function () {
+      placed = [];
+      feedback.hidden = true;
+      draw();
+      const first = bank.querySelector('button');
+      if (first) first.focus();
+    });
+    actions.append(check, reset);
+    draw();
+    wrapper.append(prompt, built, bank, actions, feedback);
+    return wrapper;
+  }
+
+  function renderSentenceBuilder(day) {
+    const activity = makeActivity('Sentence Builder', 'Build the sentence by tapping words in order.');
+    const items = day.practice.sentenceBuilder;
+    if (!items.length) {
+      activity.append(createEmptyMessage());
+      return activity;
+    }
+    items.forEach(function (item, index) { activity.append(renderSentenceItem(item, index, day.day)); });
+    return activity;
+  }
+
+  function renderTypedProduction(day) {
+    const activity = makeActivity('Typed Production', 'Type the German. You can write ae, oe, ue, ss for ä, ö, ü, ß.');
+    const items = day.practice.typedProduction;
+    if (!items.length) {
+      activity.append(createEmptyMessage());
+      return activity;
+    }
+    items.forEach(function (item, index) {
+      const form = document.createElement('form');
+      form.className = 'practice-item typed-item';
+      form.noValidate = true;
+      const inputId = practiceId('typed-input');
+      const label = document.createElement('label');
+      label.className = 'practice-prompt';
+      label.htmlFor = inputId;
+      label.textContent = (index + 1) + '. ' + item.prompt;
+      form.append(label);
+      if (item.promptBn) {
+        const bengali = document.createElement('p');
+        bengali.className = 'practice-prompt-bn';
+        bengali.lang = 'bn';
+        bengali.textContent = item.promptBn;
+        form.append(bengali);
+      }
+      if (item.needsReview) form.append(makeReviewTag());
+      const row = document.createElement('div');
+      row.className = 'typed-row';
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.id = inputId;
+      input.className = 'typed-input';
+      input.lang = 'de';
+      input.autocomplete = 'off';
+      input.spellcheck = false;
+      input.setAttribute('autocapitalize', 'off');
+      input.setAttribute('autocorrect', 'off');
+      const submit = document.createElement('button');
+      submit.type = 'submit';
+      submit.className = 'button button-primary';
+      submit.textContent = 'Check';
+      const feedback = makeFeedback();
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const result = practiceUtils.checkTyped(input.value, item);
+        if (result.kind === 'empty') {
+          setFeedback(feedback, 'info', result.message);
+        } else if (result.correct) {
+          const shown = practiceUtils.normalizeAnswer(input.value) === practiceUtils.normalizeAnswer(item.answer)
+            ? '' : ' Model answer: „' + item.answer + '“';
+          setFeedback(feedback, 'correct', 'Correct!' + shown);
+        } else {
+          setFeedback(feedback, 'incorrect', result.message);
+        }
+      });
+      row.append(input, submit);
+      form.append(row, feedback);
+      activity.append(form);
+    });
+    return activity;
+  }
+
+  function getRecognitionConstructor() {
+    return window.SpeechRecognition || window.webkitSpeechRecognition || null;
+  }
+
+  function stopRecognition() {
+    if (!activeRecognition) return;
+    const recognition = activeRecognition;
+    activeRecognition = null;
+    try { recognition.abort(); } catch (error) { /* already stopped */ }
+  }
+
+  function startRecognition(target, button, feedback) {
+    const Recognition = getRecognitionConstructor();
+    if (!Recognition) return;
+    stopRecognition();
+    stopPlayback();
+    let recognition;
+    try {
+      recognition = new Recognition();
+    } catch (error) {
+      setFeedback(feedback, 'info', 'Speech recognition could not start in this browser.');
+      return;
+    }
+    let gotResult = false;
+    recognition.lang = recognitionLang;
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 1;
+    recognition.continuous = false;
+    activeRecognition = recognition;
+    button.disabled = true;
+    setFeedback(feedback, 'info', 'Listening… say the sentence now.');
+
+    recognition.onresult = function (event) {
+      gotResult = true;
+      const result = event.results && event.results[0] && event.results[0][0];
+      const transcript = result ? result.transcript : '';
+      const comparison = practiceUtils.compareSpeech(transcript, target);
+      const heard = 'Heard: „' + (transcript || '…') + '“. Target: „' + target + '“. ';
+      if (comparison.missing.length) {
+        setFeedback(feedback, 'info', heard + 'Unclear or not recognised: ' + comparison.missing.join(', ') + '.');
+      } else {
+        setFeedback(feedback, 'info', heard + 'Every target word was recognised.');
+      }
+    };
+    recognition.onerror = function (event) {
+      const code = event && event.error;
+      if (code === 'language-not-supported' && recognitionLang === 'de-AT') {
+        recognitionLang = 'de-DE';
+        activeRecognition = null;
+        button.disabled = false;
+        startRecognition(target, button, feedback);
+        return;
+      }
+      gotResult = true;
+      if (code === 'not-allowed' || code === 'service-not-allowed') {
+        setFeedback(feedback, 'info', 'Microphone access was not allowed. The rest of the lesson still works.');
+      } else if (code === 'no-speech') {
+        setFeedback(feedback, 'info', 'No speech was detected. Try again.');
+      } else if (code === 'aborted') {
+        feedback.hidden = true;
+      } else {
+        setFeedback(feedback, 'info', 'Speech recognition stopped. Try again later.');
+      }
+    };
+    recognition.onend = function () {
+      if (activeRecognition === recognition) activeRecognition = null;
+      button.disabled = false;
+      if (!gotResult) setFeedback(feedback, 'info', 'Nothing was recognised. Try again.');
+    };
+    try {
+      recognition.start();
+    } catch (error) {
+      activeRecognition = null;
+      button.disabled = false;
+      setFeedback(feedback, 'info', 'Speech recognition could not start in this browser.');
+    }
+  }
+
+  function renderSpeakingCheck(day) {
+    const activity = makeActivity('Speaking Check (optional)');
+    activity.classList.add('speaking-check');
+    if (!getRecognitionConstructor()) {
+      const message = document.createElement('p');
+      message.className = 'section-empty speaking-unsupported';
+      message.textContent = 'Speaking check is not supported in this browser.';
+      activity.append(message);
+      return activity;
+    }
+    const items = day.practice.speakingPrompts;
+    if (!items.length) {
+      activity.append(createEmptyMessage());
+      return activity;
+    }
+    const intro = document.createElement('p');
+    intro.className = 'practice-intro';
+    intro.textContent = 'Say each sentence aloud. This is not a score: it lists words that were unclear or not recognised. Your browser may send the audio to its own speech service.';
+    activity.append(intro);
+    items.forEach(function (target, index) {
+      const wrapper = document.createElement('div');
+      wrapper.className = 'practice-item';
+      const sentence = document.createElement('p');
+      sentence.className = 'practice-prompt';
+      sentence.lang = 'de';
+      sentence.textContent = (index + 1) + '. ' + target;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'button';
+      button.textContent = '🎙 Speak';
+      button.setAttribute('aria-label', 'Speak sentence ' + (index + 1) + ': ' + target);
+      const feedback = makeFeedback();
+      button.addEventListener('click', function () { startRecognition(target, button, feedback); });
+      wrapper.append(sentence, button, feedback);
+      activity.append(wrapper);
+    });
+    return activity;
+  }
+
+  function renderPractice(day) {
+    const section = document.createElement('section');
+    section.className = 'lesson-section practice-section';
+    const heading = document.createElement('h2');
+    heading.textContent = 'Practice';
+    section.append(heading);
+    if (!day.practice || typeof day.practice !== 'object') {
+      section.append(createEmptyMessage());
+      return section;
+    }
+    const practice = day.practice;
+    ['mcq', 'articleMatch', 'sentenceBuilder', 'typedProduction', 'speakingPrompts'].forEach(function (key) {
+      if (!Array.isArray(practice[key])) practice[key] = [];
+    });
+    [renderWarmup, renderMcq, renderArticleMatch, renderSentenceBuilder, renderTypedProduction, renderSpeakingCheck]
+      .forEach(function (render) {
+        try {
+          section.append(render(day));
+        } catch (error) {
+          const message = document.createElement('p');
+          message.className = 'section-empty';
+          message.textContent = 'This activity could not be shown.';
+          section.append(message);
+        }
+      });
+    return section;
+  }
+
   function renderDay() {
     if (activeBreakdown) activeBreakdown.close(false);
     stopPlayback();
+    stopRecognition();
     const day = days[currentDay - 1];
     dayView.replaceChildren();
 
@@ -814,8 +1349,7 @@
     next.addEventListener('click', function () { selectDay(day.day + 1); });
     navigation.append(previous, next);
     actions.append(completeButton, navigation);
-    dayView.append(focusSection, renderVocabulary(day), renderSurvivalChunks(day), renderDialogue(day), renderMicroGrammar(day));
-    appendEmptySection(dayView, 'Practice');
+    dayView.append(focusSection, renderVocabulary(day), renderSurvivalChunks(day), renderDialogue(day), renderMicroGrammar(day), renderPractice(day));
     dayView.append(actions);
     updateChunkAudioAvailability();
     updateDialogueAudioAvailability();

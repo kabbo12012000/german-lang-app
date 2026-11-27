@@ -213,6 +213,86 @@ if (!Array.isArray(days)) {
         errors.push(`day ${expectedDay} practice field "${field}" must be an array.`);
       }
     }
+
+    validatePractice(entry.practice, expectedDay);
+  }
+}
+
+function isNonEmptyString(value) {
+  return typeof value === 'string' && value.trim() !== '';
+}
+
+function validatePractice(practice, dayNumber) {
+  const prefix = `day ${dayNumber} practice`;
+
+  if (Array.isArray(practice.mcq)) {
+    practice.mcq.forEach((item, index) => {
+      const label = `${prefix} mcq ${index + 1}`;
+      if (!item || typeof item !== 'object') {
+        errors.push(`${label} must be an object.`);
+        return;
+      }
+      if (!isNonEmptyString(item.question)) errors.push(`${label} must have a non-empty "question".`);
+      if (!Array.isArray(item.options) || item.options.length < 2 || !item.options.every(isNonEmptyString)) {
+        errors.push(`${label} must have an "options" array of at least 2 non-empty strings.`);
+      } else if (!Number.isInteger(item.answer) || item.answer < 0 || item.answer >= item.options.length) {
+        errors.push(`${label} "answer" must be an integer index within options (0–${item.options.length - 1}).`);
+      }
+      if (!isNonEmptyString(item.explanation)) errors.push(`${label} must have a non-empty "explanation".`);
+    });
+  }
+
+  if (Array.isArray(practice.articleMatch)) {
+    practice.articleMatch.forEach((item, index) => {
+      const label = `${prefix} articleMatch ${index + 1}`;
+      if (!item || !isNonEmptyString(item.noun)) errors.push(`${label} must have a non-empty "noun".`);
+      if (!item || !['der', 'die', 'das'].includes(item.article)) {
+        errors.push(`${label} article must be "der", "die", or "das".`);
+      }
+    });
+  }
+
+  if (Array.isArray(practice.sentenceBuilder)) {
+    practice.sentenceBuilder.forEach((item, index) => {
+      const label = `${prefix} sentenceBuilder ${index + 1}`;
+      if (!item || !Array.isArray(item.words) || item.words.length < 2 || !item.words.every(isNonEmptyString)) {
+        errors.push(`${label} must have a "words" array of at least 2 non-empty strings.`);
+        return;
+      }
+      if (!isNonEmptyString(item.answer)) {
+        errors.push(`${label} must have a non-empty "answer".`);
+        return;
+      }
+      const strip = (text) => text.replace(/[.!?,;:]/g, ' ').split(/\s+/).filter(Boolean).join(' ');
+      if (strip(item.words.join(' ')) !== strip(item.answer)) {
+        errors.push(`${label} "words" in order must spell the "answer" (punctuation ignored).`);
+      }
+    });
+  }
+
+  if (Array.isArray(practice.typedProduction)) {
+    practice.typedProduction.forEach((item, index) => {
+      const label = `${prefix} typedProduction ${index + 1}`;
+      if (!item || !isNonEmptyString(item.prompt)) errors.push(`${label} must have a non-empty "prompt".`);
+      if (!item || !isNonEmptyString(item.answer)) errors.push(`${label} must have a non-empty "answer".`);
+      if (item && item.acceptable !== undefined
+        && (!Array.isArray(item.acceptable) || !item.acceptable.every(isNonEmptyString))) {
+        errors.push(`${label} "acceptable" must be an array of non-empty strings.`);
+      }
+    });
+  }
+
+  if (Array.isArray(practice.speakingPrompts)) {
+    practice.speakingPrompts.forEach((item, index) => {
+      if (!isNonEmptyString(item)) errors.push(`${prefix} speakingPrompts ${index + 1} must be a non-empty string.`);
+    });
+  }
+
+  if (typeof practice.warmupFromDay === 'number') {
+    const expectedWarmup = dayNumber - 1;
+    if (practice.warmupFromDay !== expectedWarmup) {
+      errors.push(`${prefix}.warmupFromDay must be ${expectedWarmup} (the previous day).`);
+    }
   }
 }
 
@@ -226,3 +306,5 @@ if (errors.length > 0) {
 console.log('PASS: all 30 days match the titles and week groups in docs/DECISIONS.md.');
 console.log('PASS: review flags match days 7, 14, 21, and 30.');
 console.log('PASS: all required day and practice schema fields are present.');
+console.log('PASS: every mcq has options and an in-range answer index; every typed item has an answer.');
+console.log('PASS: article-match, sentence-builder, and speaking-prompt items are well formed.');

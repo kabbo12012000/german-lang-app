@@ -196,11 +196,85 @@
     ],
     "practice": {
       "warmupFromDay": 0,
-      "mcq": [],
-      "articleMatch": [],
-      "sentenceBuilder": [],
-      "typedProduction": [],
-      "speakingPrompts": []
+      "mcq": [
+        {
+          "question": "You walk into a small shop in Vienna and greet the shopkeeper, whom you do not know. What do you say?",
+          "options": ["Grüß Gott!", "Servus, Paul!", "Und du?"],
+          "answer": 0,
+          "explanation": "„Grüß Gott!“ is a polite greeting in Austria. „Servus“ is informal, and „Und du?“ uses the informal du."
+        },
+        {
+          "question": "You want to ask a stranger's name politely (formal). Which question fits?",
+          "options": ["Wie heißt du?", "Wie heißen Sie?", "Und du?"],
+          "answer": 1,
+          "explanation": "With Sie (formal) the verb is „heißen“: „Wie heißen Sie?“. „Wie heißt du?“ is informal."
+        },
+        {
+          "question": "Complete the sentence: Ich ___ Anna.",
+          "options": ["heißen", "heißt", "heiße"],
+          "answer": 2,
+          "explanation": "With ich the verb ends in -e: „Ich heiße Anna.“"
+        },
+        {
+          "question": "Anna and Paul have agreed to use du. Paul says goodbye informally. What fits?",
+          "options": ["Servus, Anna!", "Grüß Gott, Frau Huber!", "Wie heißen Sie?"],
+          "answer": 0,
+          "explanation": "„Servus“ can be an informal goodbye between people who use du.",
+          "needsReview": true
+        },
+        {
+          "question": "Which German word means “family name”?",
+          "options": ["der Vorname", "die Sprache", "der Familienname"],
+          "answer": 2,
+          "explanation": "„der Familienname“ is the family name; „der Vorname“ is the first name."
+        },
+        {
+          "question": "What is the plural of „die Stadt“?",
+          "options": ["die Städte", "die Stadten", "die Stadts"],
+          "answer": 0,
+          "explanation": "„die Stadt“ → „die Städte“: the plural adds an umlaut and -e."
+        }
+      ],
+      "articleMatch": [
+        { "noun": "Name", "article": "der" },
+        { "noun": "Sprache", "article": "die" },
+        { "noun": "Land", "article": "das" },
+        { "noun": "Stadt", "article": "die" }
+      ],
+      "sentenceBuilder": [
+        { "words": ["Ich", "heiße", "Anna"], "answer": "Ich heiße Anna." },
+        { "words": ["Wie", "heißen", "Sie"], "answer": "Wie heißen Sie?" }
+      ],
+      "typedProduction": [
+        {
+          "prompt": "Translate: Hello! (the polite Austrian greeting)",
+          "promptBn": "অনুবাদ করুন: নমস্কার! (অস্ট্রিয়ার ভদ্র অভিবাদন)",
+          "answer": "Grüß Gott!",
+          "acceptable": ["Grüß Gott"]
+        },
+        {
+          "prompt": "Fill in the blank (formal): Wie ___ Sie?",
+          "promptBn": "শূন্যস্থান পূরণ করুন (আনুষ্ঠানিক): Wie ___ Sie?",
+          "answer": "heißen",
+          "acceptable": []
+        },
+        {
+          "prompt": "Translate: My name is Anna.",
+          "promptBn": "অনুবাদ করুন: আমার নাম আন্না।",
+          "answer": "Ich heiße Anna.",
+          "acceptable": ["Mein Name ist Anna."]
+        },
+        {
+          "prompt": "Write the noun with its article: city",
+          "promptBn": "আর্টিকেলসহ বিশেষ্যটি লিখুন: শহর",
+          "answer": "die Stadt",
+          "acceptable": []
+        }
+      ],
+      "speakingPrompts": [
+        "Grüß Gott! Wie heißen Sie?",
+        "Ich heiße Anna. Und Sie?"
+      ]
     },
     "review": false
   },

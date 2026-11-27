@@ -15,3 +15,4 @@ Day 1's vocabulary, survival chunks, dialogue, and micro-grammar are the content
 
 - [ ] Day 1 vocabulary, “Servus” (non-noun; Austrian note: “An informal greeting or farewell commonly heard in Austria.”): verify the note's regional scope and greeting/farewell use. It is marked `"needsReview": true` in `data/days.json`.
 - [ ] Day 1 dialogue, line 3, “Sagen wir du?”: verify that this is a natural and appropriate informal way to propose switching from *Sie* to *du*. It is marked `"needsReview": true` in `data/days.json`.
+- [ ] Day 1 practice, MCQ 4 (“Anna and Paul have agreed to use du. Paul says goodbye informally.” → „Servus, Anna!“): depends on the same *Servus* greeting/farewell usage as the vocabulary item above. It is marked `"needsReview": true` in `data/days.json`.

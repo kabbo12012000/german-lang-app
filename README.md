@@ -1,6 +1,6 @@
 # Everyday German for Austria (A1)
 
-A mobile-first, 30-day learning app project for practical German in Austria. Day 1 includes a vocabulary and survival-chunk pilot, a dialogue reader with playback, independent English and Bengali translations, word breakdowns, and micro-grammar. Later days' lesson content remains intentionally empty.
+A mobile-first, 30-day learning app project for practical German in Austria. Day 1 includes a vocabulary and survival-chunk pilot, a dialogue reader with playback, independent English and Bengali translations, word breakdowns, micro-grammar, and the practice modes (warm-up, context quiz, article match, sentence builder, typed production, optional speaking check). Later days' lesson content remains intentionally empty.
 
 ## Run locally
 
@@ -10,7 +10,7 @@ As lesson content is added, browsers may block loading `data/*.json` when the pa
 
 ## Add a day
 
-Edit the corresponding object in `data/days.json`. Keep its `day`, `week`, and title aligned with `docs/DECISIONS.md`, preserve every schema field, and set `review` to `true` only for review days 7, 14, 21, and 30. Add lesson content only after checking it against `docs/CONTENT_REVIEW.md`. Every vocabulary entry needs an article (`der`, `die`, `das`, or `null`); entries with an article also need a plural. Run `node scripts/validate-days.js` to validate the roadmap structure.
+Edit the corresponding object in `data/days.json`. Keep its `day`, `week`, and title aligned with `docs/DECISIONS.md`, preserve every schema field, and set `review` to `true` only for review days 7, 14, 21, and 30. Add lesson content only after checking it against `docs/CONTENT_REVIEW.md`. Every vocabulary entry needs an article (`der`, `die`, `das`, or `null`); entries with an article also need a plural. Run `node scripts/validate-days.js` to validate the roadmap structure and practice items, and `node scripts/test-practice.js` to test answer normalisation and feedback.
 
 ## Deploy to GitHub Pages
 
@@ -20,7 +20,8 @@ On a phone, open the deployed URL in the browser and use its menu's **Add to Hom
 
 ## Known limitations
 
-- Only Day 1 vocabulary, survival chunks, dialogue, and micro-grammar are populated; Practice and all later-day lesson content remain placeholders.
+- Only Day 1 content (including practice) is populated; later days show placeholders, except that Day 2's warm-up already reviews Day 1 vocabulary.
+- The speaking check needs browser speech recognition (for example Chrome or Edge). Where it is missing, the activity shows a short message and the rest of the lesson works. Some browsers process this audio on their own servers.
 - Speaker playback depends on an installed German browser voice. Playback offers 1.0x and 0.75x speeds, prefers de-AT, and warns when only de-DE or de-CH is available.
 - Tailwind is loaded from a CDN and is not available offline unless separately cached by the browser.
 - No PWA manifest or service worker is included.

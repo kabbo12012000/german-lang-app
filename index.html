@@ -151,6 +151,35 @@
       .microgrammar-english, .microgrammar-example, .microgrammar-bn { margin: .4rem 0 0; line-height: 1.5; }
       .microgrammar-example { color: #243444; }
       .microgrammar-bn { color: #465568; }
+      .practice-activity { margin: 1rem 0 1.5rem; padding: 1rem; border: 1px solid #dfe5eb; border-radius: .75rem; background: #fcfdfe; }
+      .practice-activity h3 { margin: 0 0 .35rem; font-size: 1.02rem; }
+      .practice-intro { margin: 0 0 .75rem; color: #465568; font-size: .92rem; line-height: 1.5; }
+      .practice-item { margin: .9rem 0 0; padding-top: .9rem; border-top: 1px solid #e8edf2; }
+      .practice-intro + .practice-item, h3 + .practice-item { margin-top: .5rem; padding-top: 0; border-top: 0; }
+      .practice-prompt { display: block; margin: 0 0 .55rem; font-weight: 650; line-height: 1.45; }
+      .practice-prompt-bn { margin: -.3rem 0 .55rem; color: #465568; line-height: 1.5; }
+      .choice-options, .article-choices, .practice-actions, .sentence-bank, .sentence-built { display: flex; flex-wrap: wrap; gap: .5rem; }
+      .choice-button { text-align: left; }
+      .choice-button:disabled, .article-button:disabled { color: #273747; background: #fff; cursor: default; }
+      .button[data-result="correct"], .button[data-result="correct"]:disabled { border-color: #15803d; color: #14532d; background: #dcfce7; }
+      .button[data-result="incorrect"], .button[data-result="incorrect"]:disabled { border-color: #be123c; color: #881337; background: #ffe4e6; }
+      .article-list { display: grid; gap: .65rem; margin: 0; padding: 0; list-style: none; }
+      .article-row { display: grid; grid-template-columns: minmax(6rem, 10rem) 1fr; align-items: center; gap: .5rem .9rem; }
+      .article-row .practice-feedback { grid-column: 1 / -1; }
+      .article-noun { font-size: 1.05rem; font-weight: 700; }
+      .article-button { min-width: 4rem; }
+      .sentence-built { min-height: 52px; margin-bottom: .6rem; padding: .45rem; border: 2px dashed #bdc7d2; border-radius: .55rem; background: #fff; }
+      .sentence-placeholder { align-self: center; padding: 0 .35rem; color: #5c6978; font-size: .9rem; }
+      .sentence-bank { margin-bottom: .7rem; }
+      .word-chip { min-width: 44px; }
+      .word-chip-placed { border-color: #1d4ed8; background: #eef4ff; }
+      .typed-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+      .typed-input { flex: 1 1 14rem; min-width: 0; min-height: 44px; padding: .55rem .75rem; border: 1px solid #94a3b8; border-radius: .55rem; font: inherit; }
+      .typed-input:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+      .practice-feedback { margin: .6rem 0 0; padding: .55rem .75rem; border-left: 4px solid #64748b; border-radius: .35rem; color: #273747; background: #f1f5f9; line-height: 1.5; }
+      .practice-feedback[hidden] { display: none; }
+      .practice-feedback[data-state="correct"] { border-left-color: #15803d; color: #14532d; background: #ecfdf3; }
+      .practice-feedback[data-state="incorrect"] { border-left-color: #be123c; color: #881337; background: #fff1f2; }
       .section-empty { margin: 0; padding: .85rem 1rem; border-left: 4px solid #b7791f; border-radius: .35rem; color: #3f351c; background: #fff8e6; line-height: 1.5; }
       .lesson-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #e6ebf0; }
       .button {
@@ -237,6 +266,9 @@
         .nav-actions { justify-content: space-between; margin-left: 0; }
         .dialogue-toolbar { align-items: flex-start; }
         .dialogue-line { padding: .75rem; }
+        .practice-activity { padding: .8rem; }
+        .article-row { grid-template-columns: 1fr; }
+        .article-button { flex: 1 1 0; min-width: 0; }
       }
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
@@ -292,6 +324,7 @@
         </section>
       </section>
     </div>
+    <script src="js/practice-utils.js"></script>
     <script src="js/app.js"></script>
   </body>
 </html>
