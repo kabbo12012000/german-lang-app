@@ -79,9 +79,12 @@
   function renderSidebar() {
     sidebar.innerHTML = '<h2>30-day roadmap</h2>';
     for (let weekNumber = 1; weekNumber <= 4; weekNumber += 1) {
-      const week = document.createElement('section');
+      const week = document.createElement('details');
       week.className = 'week-group';
-      const heading = document.createElement('h3');
+      week.dataset.week = String(weekNumber);
+      week.open = days[currentDay - 1].week === weekNumber;
+      const heading = document.createElement('summary');
+      heading.className = 'week-heading';
       heading.textContent = 'Week ' + weekNumber;
       const list = document.createElement('div');
       list.className = 'day-list';
@@ -1160,6 +1163,8 @@
   }
 
   function markCurrentDay() {
+    const activeWeek = sidebar.querySelector('.week-group[data-week="' + days[currentDay - 1].week + '"]');
+    if (activeWeek) activeWeek.open = true;
     sidebar.querySelectorAll('.day-link').forEach(function (button) {
       const isCurrent = Number(button.dataset.day) === currentDay;
       if (isCurrent) button.setAttribute('aria-current', 'page');
@@ -1302,10 +1307,10 @@
   }
 
   completedDays = readProgress();
+  currentDay = getDayFromHash();
   renderWordlist();
   renderSidebar();
   updateProgress();
-  currentDay = getDayFromHash();
   if (window.location.hash !== '#day-' + currentDay) setHash(currentDay, true);
   renderDay();
   if (voiceNoticeClose) {

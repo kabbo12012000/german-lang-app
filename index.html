@@ -69,8 +69,20 @@
         background: #fff;
       }
       .sidebar h2 { margin: .25rem .55rem 1rem; font-size: 1rem; }
-      .week-group { margin: 0 0 1.15rem; }
-      .week-group h3 { margin: 0 .55rem .35rem; color: #667383; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+      .week-group { margin: 0 0 .6rem; }
+      .week-heading {
+        padding: .55rem;
+        border-radius: .45rem;
+        color: #526172;
+        font-size: .78rem;
+        font-weight: 750;
+        letter-spacing: .06em;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+      .week-heading:hover { background: #f0f3f7; }
+      .week-heading:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+      .week-group[open] > .day-list { margin-top: .25rem; }
       .day-list { display: grid; gap: .2rem; }
       .day-link {
         display: flex;

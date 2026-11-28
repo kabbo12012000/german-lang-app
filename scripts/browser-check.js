@@ -16,6 +16,16 @@ const deVoice = fakeSynthesis([{ name: 'DE', lang: 'de-DE' }]);
   await h.load(h.fileBase + '#day-1', noRecognition + deVoice);
   const weeks = await h.evaluate(`[...document.querySelectorAll('.week-group')].map(w => w.querySelectorAll('.day-link').length)`);
   h.check('sidebar groups 7/7/7/9 days', JSON.stringify(weeks) === '[7,7,7,9]', weeks);
+  const dropdowns = await h.evaluate(`(() => {
+    const groups = [...document.querySelectorAll('.week-group')];
+    const initial = groups.map(group => group.open);
+    const second = groups[1];
+    second.querySelector('summary').click();
+    const opened = second.open && [...second.querySelectorAll('.day-link')].every(link => link.offsetParent !== null);
+    second.querySelector('summary').click();
+    return { initial, opened, closed: !second.open };
+  })()`);
+  h.check('week dropdowns start with the active week open and expand/collapse', JSON.stringify(dropdowns.initial) === '[true,false,false,false]' && dropdowns.opened && dropdowns.closed, dropdowns);
   const perDay = await h.evaluate(`(async () => {
     const out = [];
     for (let d = 1; d <= 30; d += 1) {
@@ -120,7 +130,7 @@ const deVoice = fakeSynthesis([{ name: 'DE', lang: 'de-DE' }]);
   section('Keyboard reach and visible focus (Day 1, desktop)');
   await h.load(h.base + '#day-1', noRecognition + deVoice, 1280);
   await h.evaluate(`document.activeElement && document.activeElement.blur(); window.scrollTo(0, 0);`);
-  const total = await h.evaluate(`[...document.querySelectorAll('button, input, [href]')].filter(e => !e.disabled && e.offsetParent !== null && !e.closest('[hidden]') && !e.closest('#reference-backdrop') && !e.closest('#voice-notice')).length`);
+  const total = await h.evaluate(`[...document.querySelectorAll('button, input, [href]')].filter(e => !e.disabled && e.offsetParent !== null && !e.closest('[hidden]') && !e.closest('details:not([open])') && !e.closest('#reference-backdrop') && !e.closest('#voice-notice')).length`);
   const reached = new Set();
   let unfocusedOutline = 0;
   for (let i = 0; i < total + 20; i += 1) {
@@ -136,7 +146,7 @@ const deVoice = fakeSynthesis([{ name: 'DE', lang: 'de-DE' }]);
     reached.add(info.id);
     if (!info.outline) unfocusedOutline += 1;
   }
-  const notReached = await h.evaluate(`[...document.querySelectorAll('button, input, [href]')].filter(e => !e.disabled && e.offsetParent !== null && !e.closest('[hidden]') && !e.closest('#reference-backdrop') && !e.closest('#voice-notice') && !e.dataset.kbId).map(e => e.className + ':' + e.textContent.slice(0, 20))`);
+  const notReached = await h.evaluate(`[...document.querySelectorAll('button, input, [href]')].filter(e => !e.disabled && e.offsetParent !== null && !e.closest('[hidden]') && !e.closest('details:not([open])') && !e.closest('#reference-backdrop') && !e.closest('#voice-notice') && !e.dataset.kbId).map(e => e.className + ':' + e.textContent.slice(0, 20))`);
   h.check(`Tab reaches every visible control (${total})`, notReached.length === 0, notReached.length ? notReached.slice(0, 8) : undefined);
   h.check('every focused control shows a focus outline', unfocusedOutline === 0, unfocusedOutline);
 
