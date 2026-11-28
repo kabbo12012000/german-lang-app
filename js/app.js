@@ -2,8 +2,10 @@
   'use strict';
 
   const STORAGE_KEY = 'austriaA1.completed';
+  const SIDEBAR_STORAGE_KEY = 'austriaA1.sidebarCollapsed';
   const dayView = document.getElementById('day-view');
   const sidebar = document.getElementById('day-sidebar');
+  const appLayout = document.getElementById('app-layout');
   const menuButton = document.getElementById('menu-button');
   const mobileScrim = document.getElementById('mobile-scrim');
   const progressLabel = document.getElementById('progress-label');
@@ -18,6 +20,7 @@
   const days = Array.isArray(window.AustriaA1Days) && window.AustriaA1Days.length === 30 ? window.AustriaA1Days : null;
   let currentDay = 1;
   let completedDays = [];
+  let sidebarCollapsed = false;
   let storageNoticeTimer;
   // All speech playback goes through js/audio.js.
   const audio = window.AustriaA1Audio;
@@ -34,6 +37,34 @@
     storageNoticeTimer = window.setTimeout(function () {
       storageNotice.hidden = true;
     }, 4500);
+  }
+
+  function readSidebarCollapsed() {
+    try {
+      return window.localStorage.getItem(SIDEBAR_STORAGE_KEY) === 'true';
+    } catch (error) {
+      showStorageNotice();
+      return false;
+    }
+  }
+
+  function saveSidebarCollapsed() {
+    try {
+      window.localStorage.setItem(SIDEBAR_STORAGE_KEY, String(sidebarCollapsed));
+    } catch (error) {
+      showStorageNotice();
+    }
+  }
+
+  function updateSidebarCollapseControl() {
+    appLayout.classList.toggle('sidebar-collapsed', sidebarCollapsed);
+    const control = document.getElementById('sidebar-collapse-toggle');
+    if (!control) return;
+    const label = sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar';
+    control.setAttribute('aria-label', label);
+    control.title = label;
+    control.setAttribute('aria-expanded', String(!sidebarCollapsed));
+    control.querySelector('.sidebar-collapse-icon').textContent = sidebarCollapsed ? '›' : '‹';
   }
 
   function readProgress() {
@@ -77,7 +108,30 @@
   }
 
   function renderSidebar() {
-    sidebar.innerHTML = '<h2>30-day roadmap</h2>';
+    sidebar.replaceChildren();
+    const header = document.createElement('div');
+    header.className = 'sidebar-header';
+    const sidebarTitle = document.createElement('h2');
+    sidebarTitle.textContent = '30-day roadmap';
+    const collapseButton = document.createElement('button');
+    collapseButton.className = 'sidebar-collapse-toggle';
+    collapseButton.id = 'sidebar-collapse-toggle';
+    collapseButton.type = 'button';
+    collapseButton.setAttribute('aria-controls', 'sidebar-content');
+    const collapseIcon = document.createElement('span');
+    collapseIcon.className = 'sidebar-collapse-icon';
+    collapseIcon.setAttribute('aria-hidden', 'true');
+    collapseButton.append(collapseIcon);
+    collapseButton.addEventListener('click', function () {
+      sidebarCollapsed = !sidebarCollapsed;
+      updateSidebarCollapseControl();
+      saveSidebarCollapsed();
+    });
+    header.append(sidebarTitle, collapseButton);
+
+    const content = document.createElement('div');
+    content.className = 'sidebar-content';
+    content.id = 'sidebar-content';
     for (let weekNumber = 1; weekNumber <= 4; weekNumber += 1) {
       const week = document.createElement('details');
       week.className = 'week-group';
@@ -124,8 +178,33 @@
       });
 
       week.append(heading, list);
-      sidebar.append(week);
+      content.append(week);
     }
+
+    const wordsCard = document.createElement('section');
+    wordsCard.className = 'words-learnt-card';
+    wordsCard.setAttribute('aria-labelledby', 'words-learnt-title');
+    const wordsTitle = document.createElement('h3');
+    wordsTitle.id = 'words-learnt-title';
+    wordsTitle.textContent = 'Words Learnt';
+    const wordsCount = document.createElement('p');
+    wordsCount.className = 'words-learnt-count';
+    wordsCount.id = 'words-learnt-count';
+    wordsCount.setAttribute('aria-live', 'polite');
+    const wordsTrack = document.createElement('div');
+    wordsTrack.className = 'words-progress-track';
+    wordsTrack.id = 'words-progress-track';
+    wordsTrack.setAttribute('role', 'progressbar');
+    wordsTrack.setAttribute('aria-label', 'Words learnt');
+    wordsTrack.setAttribute('aria-valuemin', '0');
+    const wordsFill = document.createElement('div');
+    wordsFill.className = 'words-progress-fill';
+    wordsFill.id = 'words-progress-fill';
+    wordsTrack.append(wordsFill);
+    wordsCard.append(wordsTitle, wordsCount, wordsTrack);
+    content.append(wordsCard);
+    sidebar.append(header, content);
+    updateSidebarCollapseControl();
   }
 
   function updateProgress() {
@@ -134,6 +213,32 @@
     progressTrack.setAttribute('aria-valuenow', String(count));
     progressTrack.setAttribute('aria-valuetext', count + ' of 30 days completed');
     progressFill.style.width = (count / 30 * 100) + '%';
+    updateWordsLearnt();
+  }
+
+  function updateWordsLearnt() {
+    const allWords = new Set();
+    const learntWords = new Set();
+    days.forEach(function (day) {
+      day.vocabulary.forEach(function (word) {
+        const key = (word.article || '') + '|' + word.de.normalize('NFC').trim().toLocaleLowerCase();
+        allWords.add(key);
+        if (completedDays.includes(day.day)) learntWords.add(key);
+      });
+    });
+
+    const count = Array.from(learntWords).filter(function (word) { return allWords.has(word); }).length;
+    const total = allWords.size;
+    const label = count + ' of ' + total + ' words learnt';
+    const countText = document.getElementById('words-learnt-count');
+    const track = document.getElementById('words-progress-track');
+    const fill = document.getElementById('words-progress-fill');
+    if (!countText || !track || !fill) return;
+    countText.textContent = label;
+    track.setAttribute('aria-valuemax', String(total));
+    track.setAttribute('aria-valuenow', String(count));
+    track.setAttribute('aria-valuetext', label);
+    fill.style.width = (total ? count / total * 100 : 0) + '%';
   }
 
   function createEmptyMessage() {
@@ -1307,6 +1412,7 @@
   }
 
   completedDays = readProgress();
+  sidebarCollapsed = readSidebarCollapsed();
   currentDay = getDayFromHash();
   renderWordlist();
   renderSidebar();

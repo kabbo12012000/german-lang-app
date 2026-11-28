@@ -95,6 +95,52 @@ const deVoice = fakeSynthesis([{ name: 'DE', lang: 'de-DE' }]);
   h.check('clearing localStorage resets progress', progress === '0 of 30 days completed', progress);
   h.noErrors();
 
+  section('Words learnt tracker and sidebar collapse persistence');
+  await h.load(h.base + '#day-1', noRecognition + deVoice, 1280);
+  await h.evaluate('localStorage.clear()');
+  await h.reload();
+  const initialWords = await h.evaluate(`(() => {
+    const key = v => (v.article || '') + '|' + v.de.normalize('NFC').trim().toLocaleLowerCase();
+    const total = new Set(window.AustriaA1Days.flatMap(d => d.vocabulary.map(key))).size;
+    const dayOne = new Set(window.AustriaA1Days[0].vocabulary.map(key)).size;
+    return { label: document.getElementById('words-learnt-count').textContent, total, dayOne };
+  })()`);
+  h.check('words tracker starts at zero and counts distinct vocabulary', initialWords.label === `0 of ${initialWords.total} words learnt` && initialWords.total > 0, initialWords);
+  await h.evaluate(`[...document.querySelectorAll('.lesson-actions button')].find(b => /Mark as Completed/.test(b.textContent)).click()`);
+  const learntAfterComplete = await h.evaluate(`document.getElementById('words-learnt-count').textContent`);
+  h.check('completing a day adds its words to the tracker', learntAfterComplete === initialWords.dayOne + ' of ' + initialWords.total + ' words learnt', learntAfterComplete);
+  await h.reload();
+  const learntAfterReload = await h.evaluate(`document.getElementById('words-learnt-count').textContent`);
+  h.check('words learnt count persists with completed-day progress', learntAfterReload === learntAfterComplete, learntAfterReload);
+
+  await h.evaluate(`document.getElementById('sidebar-collapse-toggle').click()`);
+  let sidebarState = await h.evaluate(`(() => {
+    const button = document.getElementById('sidebar-collapse-toggle');
+    return {
+      collapsed: document.getElementById('app-layout').classList.contains('sidebar-collapsed'),
+      label: button.getAttribute('aria-label'),
+      title: button.title,
+      expanded: button.getAttribute('aria-expanded'),
+      stored: localStorage.getItem('austriaA1.sidebarCollapsed')
+    };
+  })()`);
+  h.check('sidebar collapse updates accessible state and is saved', sidebarState.collapsed && sidebarState.label === 'Expand sidebar' && sidebarState.title === sidebarState.label && sidebarState.expanded === 'false' && sidebarState.stored === 'true', sidebarState);
+  await h.reload();
+  sidebarState = await h.evaluate(`(() => ({
+    collapsed: document.getElementById('app-layout').classList.contains('sidebar-collapsed'),
+    label: document.getElementById('sidebar-collapse-toggle').getAttribute('aria-label')
+  }))()`);
+  h.check('collapsed sidebar state restores after reload', sidebarState.collapsed && sidebarState.label === 'Expand sidebar', sidebarState);
+  await h.evaluate(`document.getElementById('sidebar-collapse-toggle').click()`);
+  sidebarState = await h.evaluate(`(() => ({
+    expanded: !document.getElementById('app-layout').classList.contains('sidebar-collapsed'),
+    label: document.getElementById('sidebar-collapse-toggle').getAttribute('aria-label'),
+    stored: localStorage.getItem('austriaA1.sidebarCollapsed')
+  }))()`);
+  h.check('sidebar expands again and persists the expanded preference', sidebarState.expanded && sidebarState.label === 'Collapse sidebar' && sidebarState.stored === 'false', sidebarState);
+  await h.evaluate('localStorage.clear()');
+  h.noErrors();
+
   section('Missing browser features');
   const blocked = {
     'speech synthesis': 'Object.defineProperty(window, "speechSynthesis", {value: undefined}); window.SpeechSynthesisUtterance = undefined;',

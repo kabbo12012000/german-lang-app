@@ -69,6 +69,24 @@
         background: #fff;
       }
       .sidebar h2 { margin: .25rem .55rem 1rem; font-size: 1rem; }
+      .sidebar-header { display: flex; align-items: flex-start; justify-content: space-between; gap: .5rem; }
+      .sidebar-collapse-toggle {
+        display: inline-flex;
+        flex: 0 0 auto;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        min-height: 40px;
+        padding: .4rem;
+        border: 1px solid #bdc7d2;
+        border-radius: .5rem;
+        color: #273747;
+        background: #fff;
+        font-size: 1.15rem;
+        cursor: pointer;
+      }
+      .sidebar-collapse-toggle:hover { background: #f0f3f7; }
+      .sidebar-content { min-width: 0; }
       .week-group { margin: 0 0 .6rem; }
       .week-heading {
         padding: .55rem;
@@ -84,6 +102,17 @@
       .week-heading:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
       .week-group[open] > .day-list { margin-top: .25rem; }
       .day-list { display: grid; gap: .2rem; }
+      .words-learnt-card {
+        margin-top: 1.15rem;
+        padding: .9rem;
+        border: 1px solid #e2e8ef;
+        border-radius: .7rem;
+        background: #f9fbfd;
+      }
+      .words-learnt-card h3 { margin: 0; font-size: .92rem; }
+      .words-learnt-count { margin: .45rem 0 .65rem; color: #465568; font-size: .85rem; font-weight: 650; }
+      .words-progress-track { height: 9px; overflow: hidden; border-radius: 999px; background: #e7edf3; }
+      .words-progress-fill { width: 0; height: 100%; border-radius: inherit; background: #26815d; transition: width .2s ease; }
       .day-link {
         display: flex;
         align-items: center;
@@ -283,10 +312,20 @@
       .wordlist-table th { color: #465568; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
       .mobile-scrim { display: none; padding: 0; border: 0; cursor: pointer; }
 
+      @media (min-width: 768px) {
+        .app-layout { transition: grid-template-columns .22s ease; }
+        .app-layout.sidebar-collapsed { grid-template-columns: 64px minmax(0, 1fr); }
+        .app-layout.sidebar-collapsed .sidebar { padding: 1.25rem .55rem; }
+        .app-layout.sidebar-collapsed .sidebar-header { justify-content: center; }
+        .app-layout.sidebar-collapsed .sidebar-header h2,
+        .app-layout.sidebar-collapsed .sidebar-content { display: none; }
+      }
+
       @media (max-width: 767px) {
         .topbar { gap: .55rem; min-height: 60px; padding: .55rem .75rem; }
         .brand { font-size: .92rem; }
         .menu-button { display: inline-block; padding: .5rem .65rem; }
+        .sidebar-collapse-toggle { display: none; }
         .top-action { min-height: 40px; padding: .5rem .6rem; font-size: .8rem; }
         .progress-wrap { top: 60px; gap: .55rem; padding: .65rem .8rem; }
         .progress-label { font-size: .78rem; }
@@ -334,7 +373,7 @@
       </div>
     </section>
     <button class="mobile-scrim" id="mobile-scrim" type="button" aria-label="Close day menu"></button>
-    <div class="app-layout">
+    <div class="app-layout" id="app-layout">
       <nav class="sidebar" id="day-sidebar" aria-label="30-day roadmap"></nav>
       <main class="main-content" id="lesson-main" tabindex="-1">
         <article class="lesson-card">
