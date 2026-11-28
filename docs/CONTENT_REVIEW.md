@@ -1,6 +1,8 @@
 # German Content Review Checklist
 
-All 30 days are written. They were checked automatically: `scripts/validate-days.js` checks structure and quotas, and `scripts/check-content.js` checks the accuracy rules and grammar order. A German-language reviewer must still check them before release. Bengali should also be read by a native speaker.
+This is a checklist for human review, not a sign-off. The repository includes `scripts/validate-days.js` for data structure and quotas and `scripts/check-content.js` for selected accuracy rules and grammar sequencing; those scripts cannot judge naturalness, regional usage, or translation quality. A German-language reviewer must check the content before release, and a Bengali native speaker should review the Bengali.
+
+The generated list below currently contains 30 open `needsReview` items. The Reviewer and Status fields are blank, so none of those items is recorded as reviewed. Review the general checklist as well as each flagged item.
 
 ## How to review
 
@@ -8,6 +10,8 @@ All 30 days are written. They were checked automatically: `scripts/validate-days
 2. Fill in the **Reviewer** and **Status** columns of the table below.
 3. When an item passes, remove `"needsReview": true` and its `reviewNote` from `data/days.json`. When it fails, correct it.
 4. Run `node scripts/build-data.js`, then `node scripts/review-list.js` to update the table. Then run `node scripts/validate-days.js` and `node scripts/check-content.js --require-all`.
+
+The generated table is rebuilt from the data flags; rerunning `node scripts/review-list.js` replaces its rows and clears manually entered Reviewer/Status values. Record any sign-off elsewhere before regenerating, or re-enter the table values afterward.
 
 ## Checklist (all days)
 
